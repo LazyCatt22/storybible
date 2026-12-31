@@ -1246,7 +1246,570 @@ way and is the worst thing one Velakhar can say to another.
 
 ## Part Four — Register
 
-*To come — the register layer writes here.*
+### 4.1 The five registers
+
+No Velakhar speaks one Valkry. Five registers sit on a single grammar, and a speaker moves
+between them inside a conversation — often inside a sentence. The movement carries as much as
+the words do.
+
+**The grammar does not vary.** The particles are the same in all five, the verb lands last in
+all five, and the stress falls where Part One puts it. Four things vary, and only four:
+
+1. **Which half of a doublet the speaker reaches for.** `vesh` or `sevh`, `thar` or `tark`,
+   `sarn` or `nakh`, `kherth` or `tekh`. This is the main instrument and it is unavoidable: the
+   dictionary marks every content word high, common or sacred, and a speaker is choosing a
+   register every time he names a thing.
+2. **Whether the old inflections appear.** The genitive `-eth` and the collective `-y` attach to
+   ancient high words only, so using either correctly requires knowing which words are old.
+   Knowing that is an education.
+3. **How much is left out.** Subject, evidential, copula.
+4. **How much Imperial Standard is carried in**, and for what.
+
+| | what marks it | where it is heard |
+|---|---|---|
+| **sacred** | the held vowel; `sorkh`, `vaelvesh`, `vaellekh`; the carved form spoken aloud | the Temple, the pyre, the sekh |
+| **high** | `-eth`, `-y`, the high half of every doublet, subjects stated | the Sevhar, the Dukhar floor, the oath, the law |
+| **plain** | all the particles, nothing dropped, the common half preferred | everywhere else |
+| **cant** | fusion, subject-drop, bare-noun alarm, Standard gear-names | a wall, a squad, a deck |
+| **carved** | no apostrophe, no `te`, no particles at all | stone, liturgy, the glyph ring, a robe |
+
+Two of the five are not ways of speaking at all. The carved hand is a way of cutting, and the
+sacred register is a permission rather than a vocabulary.
+
+### 4.2 Sacred
+
+Smaller than it sounds. Three things belong to it and nothing else does.
+
+**The held vowel.** `Vaelthuun` said whole, at its written length, with a tone on it. Every other
+mouth in the order clips it, and most clip it twice — to `Vael`, out of reverence and out of the
+instinct not to sing. A layman who says `Vaelthuun` clipped has done nothing wrong (1.3). A
+layman who holds it has done with his mouth the thing the enemy does.
+
+**The rite words.** `sorkh` is the class; `korth` and `sekh` are the two particular rites and they
+are sacred when a priest performs them and plain when a soldier describes them. The same word,
+and the difference is who is standing there. `vaelvesh`, to pray, and `vaellekh`, to bless, belong
+to the Temple outright.
+
+**The carved form in the mouth.** Stone drops `te` and the apostrophe; speech restores both (3.5).
+A Vaelkar reading the old liturgy aloud is the only living voice permitted to put a verbless
+equation into the air, and the permission is the register's whole substance.
+
+    Vaelthuun drenkhar sevh.        The Quiet Lord keeps our own dead.
+    Vaeleth khar na vaelvesh.       The Kin of the Quiet are at prayer.
+    Sa nu dren.                     He does not die.
+
+The third line is the register's posture. It is not consolation and not metaphor; it is a tense
+claim, and the grammar backs it (4.9).
+
+### 4.3 High
+
+The old stratum, and the one the dictionary marks most heavily. What it holds is specific: **the
+dead, the watch, the line, naming, rule, war, and deep time.** `dren`, `vesh`, `marth`, `sarn`,
+`kherth`, `vorth`, `nolth`. The register is not a tone of voice. It is a region of the world.
+
+High Valkry takes the inflections — `Vaeleth khar`, `shurneth`, `Lan-kary` — and prefers the
+high half of every pair. It states its subjects. It does not fuse compounds on the spot. It is
+slower than plain speech and it leaves pauses where cant hurries.
+
+    Du' gan, du' vesh, du' korth.           We swear, we watch, we burn.
+    Vaeleth khar ve gan.                    The Kin of the Quiet swore.
+    Du' shurneth kherth nu dorn.            We do not carry the Empire's ruling.
+
+**`shurn` is the register's clearest case.** The Empire has a Valkry name, it is ancient, and it
+takes every high inflection — and almost nobody uses it. It lives in the Temple, in the Sevhar
+chamber, on the Dukhar floor, and in the recitation of the `Shurnhesh`. A sergeant on a wall does
+not reach for an ancient high word for the thing he hates; he swears in Imperial Standard, the way
+a soldier anywhere swears in the tongue that comes to hand. The word exists and the mouths that
+say it are counted in thousands.
+
+### 4.4 Plain
+
+What a trillion people speak. Every particle present and in order, subjects stated, nothing
+dropped. No genitive: an ordinary Velakhar may go a season without saying `-eth` and will not
+attach it to a common word on a dare. The common half of each doublet by preference — `tark` for
+the ground under a boot, `tekh` for what a man says, `nakh` for what he is called.
+
+Plain Valkry is where the greetings live, and the greetings are its portrait. `Vesh ka?` —
+*standing?* — is the everyday hello and a discipline check with the teeth filed off. `Vesh.`
+answers it, acknowledges an order, and serves as the highest praise one soldier gives another.
+
+    Vesh ka?                        Standing?
+    Sa su Nomai vad ho.             She came from Nomai; I saw her.
+    Sho vad.                        Until you come again.
+
+### 4.5 Soldiers' cant
+
+The Marthar's register, and the one an outsider hears most and understands least. Four marks.
+
+**Fusion.** Cant welds roots into one word where plain speech would not bother: `nugan`, the
+un-sworn; `drenvad`, the coming-dead; `dekhnoth`, the ten-night; `korthnoth`, the burn-night after
+an action when the pyres are lit; `nuvesh`, the flat accusation that a man did not stand.
+
+**Subject-drop.** `Vesh.` carries no `ve'`. `Sho drath.` carries no `to`. Cant leaves out whoever
+is obviously present, which in a squad is everyone.
+
+**Bare-noun alarm.** A single noun thrown into the air is a complete utterance here and in no
+other register (3.5). `Ordren!` is the attested one and it is a pattern, not a one-off. `Vol!` is
+the call that the enemy is working on minds. `Nhar!` is contact.
+
+**Standard hardware.** This is the signature and it is easy to miss. A sergeant's sentence runs
+Valkry grammar to the last particle and fills half its noun slots with Imperial Standard: Lock,
+Marlock, Wreath, Bondsense, prayer-cloth. No Velakhar finds this strange. Every outsider does.
+
+    Nugan na drath ho.              The green one is breaking. Seen.
+    Vol!                            Voice.
+    Vesh.                           Held.
+
+Cant also keeps the shortest legal report in the language. A report needs an evidential or nobody
+is standing behind it (3.13), and `Vesh ho.` is two syllables: *held, and I saw it*.
+
+### 4.6 The carved hand
+
+Not a way of speaking. `skath` is to cut and it is also to write; in this culture the two are one
+act, and `lekhskath` — a thing written by hand — covers a name on a Lock's stock and a Vaelkar's
+red line down his own robe alike.
+
+The carved form is the spoken form with the throat-stop and `te` taken away (3.5). It has no
+particles, so it has no tense, no negation and no evidence. It can state what a thing is and
+nothing else. That is why it belongs to inscriptions and to the dead.
+
+    spoken      Du' te vael, du' te vesh.
+    carved      DU VAEL, DU VESH
+
+    spoken      Du' te khar, du' te thar.
+    carved      DU KHAR, DU THAR
+
+The second pair is cut over gates and on wall-lintels across the order's ground. The Fall's two
+statues carry their own lines and share them with nothing.
+
+A layman speaking the carved form is not committing a sin; he is reading a wall out loud, and the
+correction is a stop rather than a rebuke. **What is forbidden is the stone form in the mouth, not
+the thought** — the four-word spoken sentence is said every day by everyone.
+
+### 4.7 Three lines
+
+A Vaelkar, a Sevkar and a Tharen, asked the same question on the same ground: `Thar na do sevh
+ka?` — *is the ground being held?*
+
+> **Vaelkar:** `Vaeleth khar na vesh. Vael la ha thar dalth.`
+> The Kin of the Quiet are watching. The Quiet stands on this ground.
+
+> **Sevkar:** `Vesh ho.`
+> Held. Seen.
+
+> **Tharen:** `Ve' na vesh. Da ve' du kar na vesh ho.`
+> I am watching. My soldiers are watching, and I have seen it.
+
+The priest invokes, inflects and predicates existence. The sergeant drops everything droppable and
+still carries the evidential, because a wall does not take a report without one. The administrator
+says the subject twice, marks the possessor, and signs for it. Three registers, one grammar, and
+nobody had to be named.
+
+### 4.8 How each pillar speaks
+
+Four pillars and a fleet share sixty-eight attested words and do not sound alike.
+
+**A Vaeltharn priest.** Vocabulary: the dead and the holding of them — `dren`, `drenkhar`,
+`drendorn`, `sarnvesh`, `eth`, `korth`, `sekh`, `tor`, `ordren`, `sorkh`. He uses `-eth` daily,
+which almost nobody else does. He speaks in the timeless, because doctrine has no tense, and the
+habit leaks into his ordinary speech until a young soldier hears him describing something that has
+already happened and is also about to. He says `Vael to vesh` at every parting without warmth: it
+is not a courtesy, it is a posting of the watch. He asks for a man's `sarn`, never his `nakh`. He
+takes almost nothing from Standard and the Temple means it that way; a priest reaching for Standard
+abstractions is a priest the Drevathar will hear about.
+
+**A Marthar sergeant.** Vocabulary: `marth`, `thar`, `kar`, `veln`, `dekhkar`, and the fused cant
+of 4.5. She reckons in `dekhnoth` because the watch rotates in ten-nights and she has needed no
+other unit since she was a `veln`. She gives orders with `ta` and almost never with `mo` (4.9). She
+does not praise — `Vesh.` is the whole of it — and does not repeat an instruction unless the second
+asking is better than the first. She takes all her gear-names from Standard and nothing else.
+
+    Veln, ta vesh.                  Recruit — stand watch.
+    Du' eth sevh.                   We keep the breath.        before contact
+    Eth na skar.                    The breath is stopping.    over a dying man
+
+**A Korven master.** He has almost no rank words, because the pillar has no ranks: the Korven know
+each other by the work, the `selk` on it and the lineage behind it. His proper nouns are workshop
+surnames. The characteristic Korven utterance is an attribution — asked about a thing, he names a
+person, then the workshop, then roughly the year, because that is what is engraved and that is how
+the question is properly answered. He addresses by surname alone, which in any other pillar would
+be curt to the edge of insult and here is simply correct. He is the one Velakhar who interrupts.
+He takes more from Standard than anyone but the fleet, because the salvage came with its own
+vocabulary and the Korven have never seen a reason to be precious about it.
+
+**A Kharvurn officer.** The fleet's own name for itself is a doublet made audible: the ledger says
+`Kharvurn`, the dark-host; the mess says `Nothkhar`, the night-kin. Which one a sailor reaches for
+tells you whether he is on the record. He says `vhorn` of a ship and lets the yard say `thurd` of
+the hull. `Sho vad` carries a weight here it does not carry ashore, because *until you come again*
+on a four-year tour is an estimate and everyone on the dock knows it. He names his ship and does
+not say the name aloud. And he carries Imperial naval usage home with him — the Kharvurn has been
+meeting Imperial ships on the frontier for centuries and knows some of their captains by name. A
+Marthar officer hearing it finds it distasteful and says so. The officer using it has met the enemy
+he is being accused of sounding like.
+
+**A Leadership administrator.** Vocabulary: `Dukhar`, `vhen`, `gathvhen`, `kelkvhen`, `nolth`,
+`kherth` — worlds, standings, years and rulings. The pillar's register is marked by what it
+refuses. No carved hand, no Temple formulae, nothing invoked. A Tharen opening a session invokes
+nothing and says what the session is for.
+
+**The subject is always spoken.** This is the pillar's most reliable tell and it follows its
+doctrine: the Leadership leads with its face uncovered because it signs for what it decides, and
+the grammar does the same. Where a soldier says `Vesh.`, a Tharen says `Ve' na vesh.` Where the
+Marthar uses `do` to say the ground was held, the Leadership names who held it, because `do` takes
+the actor out of the sentence and cannot put him back (3.14), and an administrator who uses it when
+he knows the name has said something about himself.
+
+Standard is the pillar's working language, because the administration runs across hundreds of
+worlds that do not all speak Valkry. Valkry comes out for ceremony and for pressure. When a Tharen
+drops into Valkry mid-session, the room knows something has stopped being negotiable.
+
+### 4.9 Address
+
+**Rank, then `nakh`, then `gansarn`** — *Marthar-thuun Halix Drath*. Any element may be dropped and
+every dropping means something. Address stands outside the clause and takes no particle (3.2).
+
+**Upward: the title alone, in full, with no name on it.** `Sevthuun.` `Marthar-thuun.` `Halvethun.`
+`Korvuun-en.` Attaching the name to the title is what a superior does to an inferior and what an
+equal does to an equal; sending it upward is a claim of standing.
+
+**No title is ever clipped downward.** `Sev` is the sergeant-tier address — `Sevkar` in the Marthar,
+`Sevvurn` in the fleet — and it is warm, and it is used by the people a sergeant actually commands.
+`Sevthuun` is never shortened, because shortening a captain to the sergeant's address collapses the
+ladder. The one word in the language that is clipped is `Vaelthuun`, and it is clipped upward, out
+of fear. Nothing else moves in that direction. `Vaelkar` is never clipped either: the `Vael-` at the
+front has already absorbed one act of reverence and there is nowhere further to go.
+
+**Downward: rank, or nothing.** `Veln.` `Kar.` Or no address at all, since the imperative already
+marks who is carrying the weight. Using a junior's `nakh` is the Velakhar equivalent of putting a
+hand on his shoulder: a Sevkar who calls a soldier by name is either about to tell him someone has
+died or has decided permanently that he is hers.
+
+**Sideways: `gansarn` alone, or nothing.** Among the Korven, surname alone is universal and carries
+no edge. Elsewhere it flattens, deliberately, and the man flattened will register it.
+
+**The imperative is an address.** `ta` is the order you are answerable for; `mo` is the order you
+are asking for (3.10). The choice states a relation before the verb arrives. A Sevkar says `ta` to
+a `veln` and `mo` to another Sevkar. A Vaelkar says `mo` to the Quiet and `ta` to a penitent. A
+junior who says `ta` upward has not been rude — he has claimed to be answerable for a superior's
+act, which is worse, and there is no way to take it back inside the sentence.
+
+**Answering.** The full answer repeats the verb with its particles and lands hard (3.11). `tha` and
+`ne` are the short forms. The split is a register one: the Marthar echoes, because an answer that
+does not land is not an answer, and civilians and the Leadership use the short words freely. Where
+the question is about standing, `Vesh.` outranks both.
+
+**The dead are named in full and take no rank.** Rank belonged to the institution and the
+institution has finished with them; the `sarn` belongs to the kin and the kin have not. `drenkhar`
+is one's own dead, `sarnvesh` is the daily recitation, and children learn the names before letters.
+
+**And the dead take no tense particle.** `ve dren` — *died* — is said once, at the `korth`, and
+after that the `sarn` is spoken in the unmarked clause, the form the language keeps for what is
+simply the case. `Sa nu dren.` The living take `na`; the dead take nothing. A man who slips and
+says `ve vesh` of his own dead has said something about his grief that he did not mean to say, and
+the room hears it.
+
+**Outsiders.** There is one word — `nukhar`, not-kin — and it covers an alien, an Imperial, a
+refugee and a stranger from the next sector without distinguishing between them. There is no
+honorific, and the absence is the system: an outsider is addressed in Imperial Standard, and the
+use of Standard is itself the marking. Warmth, when it comes, is not a word. It is the moment a
+Velakhar stops using Standard with you.
+
+This is why `khar` is heavy. It takes in absorbed worlds and war-orphans; `gankar` is the narrower
+thing. A `vadkar` family four generations under the banner is `khar` and will never be `gankar`,
+and everyone on both sides of that knows it without anybody having been rude.
+
+**The Lan-kary stand outside the ladder.** A Lan-kar is addressed by name alone — `Maugrath` —
+because no rank word exists to attach and the name, Saa-given, is itself the consecration. In the
+third person the order says *the Lan-kar* and means the office more than the man. A Lan-kary is
+addressed by his Order rather than by himself; the Order Mark on the left pauldron answers the
+question before it is asked. That is simultaneously the highest honour the Velakhar pay anyone and
+a quiet erasure, and nobody on either side of it has ever said so.
+
+**Getting it wrong.** `Sev` to a `Sevthuun` calls a captain a sergeant, and the correction is not
+gentle. `Sevthuun` to a `Sevkar` is sarcasm or foreignness, and the squad decides which. A title
+where a name belongs, between kin, puts up a wall everybody hears. `gankar` for a man who is `khar`
+is a courtesy and a lie. `khar` for a man who is `gankar` is a demotion. `kho` of anything inside
+the banner is an insult with no insulting word in it (3.8).
+
+### 4.10 Where a man's blood is audible
+
+A person's Valkry betrays where their blood comes from. There are six tells and a Velakhar notices
+them in this order.
+
+**One: the name, before anyone speaks** (4.12).
+
+**Two: a rolled `r` at the head of a word.** A flick has nothing to flick against there, so an
+initial `r` must be rolled, and the roll is audibly foreign (1.6). Every word in the language that
+begins with one is a loanword: `rakh`, `ralk`, `relk`, `relth`, `rolk`, `rond`, `rulk`, `rulth`.
+A Velakhar hears it in the first syllable, every time, and `rulth` — anger — is the one that
+matters. The Velakhar have no inherited word for anger. They have no inherited word for fear,
+grief, hatred, laughter or love either: `gurkh`, `molth`, `thurk`, `gald` and `kernsevh` are all
+common. **The only high word in the whole emotional field is `drath`, which names the failure to
+contain one.** A people who flatten the emotional life from childhood kept the Valkar word for
+breaking and borrowed every word for what breaks them.
+
+**Three: whether the inflections appear at all.** Most people never use `-eth`, and not using it
+says nothing. Using it correctly and without effort says there was an education. Attaching it to a
+common word says a man was reaching, and the judgement is not *wrong* — it is *presumptuous*.
+
+**Four: which half of a doublet comes out under pressure.** This is the slowest tell and the one
+that cannot be faked, because it fires when a man is not choosing. The pairs that do the work:
+
+| high | common | what the choice says |
+|---|---|---|
+| `vesh` the watch | `sevh` to keep | the old word is the duty; the absorbed word is the act |
+| `thar` held ground | `tark` ground underfoot | whether the dirt is a position or dirt |
+| `sarn` the recited name | `nakh` what he is called | whether a name is carried or used |
+| `kherth` to pronounce | `tekh` to speak | the office speaks; a man says |
+| `korth` the pyre | `lorn` fire in a stove | |
+| `vael` the Quiet | `keln` ordinary stillness | the sacred Quiet is not the absence of noise |
+| `vhorn` a ship | `thurd` a hull | the deck against the yard |
+| `khar` kin | `-har` worn into two old words | |
+| `dren` the dead | `drenn-` bound | |
+
+Two further pairs are register without being doublets. `Kharvurn` and `Nothkhar` are the same
+people in the ledger and in the mess. `harn` and Bone Steel are the same material on a Drennvar
+floor and everywhere else.
+
+**Five: what the dictionary marks, by region of life.** The split is not a gradient of politeness;
+it is a map of what the Valkar brought and what the absorbed peoples supplied.
+
+> **High holds** the dead, the watch, the line, naming, rule, war, the weapon, the blade, the
+> plate, the hand, the bone, the ship, the world, the void, the sky, the night, the ten-night, the
+> year, before and after, always and never.
+>
+> **Common holds** the body, the household, the ground, food, drink, sleep, tools, cloth, stone,
+> metal, water, the day, the season, the watch-shift, the wall, the shield, and every feeling a
+> person has.
+
+The consequences are sharp and worth having in hand. There is no high word for *mother*, or for
+*foot*. **The family you are born into is common and the family you swear into is high** — `mern`,
+`gorn`, `galk`, `melk`, `thevh`, `telk`, `helk` all absorbed, against `mald`, `gankar`, `gansarn`,
+`drenkhar`, `drenmald`. The hand is high where the rest of the body is common, because the hand
+signs, carries, cuts and blesses. And what a soldier strikes with is Valkar — `kald`, `khald`,
+`kalth` — where what he shelters behind is borrowed: `gelth`, a shield; `gurth`, a wall.
+
+**Six: the classifier on his own world.** `vhen` is a high word bolted onto a substrate name, which
+is the grammar of annexation in two pieces. The order's oldest ground does not carry it: nobody
+says *Therrad-Vhen*, or *Halven-Vhen*, and nobody ever has. So whether a man names his own world
+with the classifier or without it says how long his people have been under the banner, and he
+cannot avoid saying it, because sooner or later somebody asks where he is from. Frontier families
+drop it as soon as they think they can. Core families notice.
+
+### 4.11 Dialects
+
+A dialect of Valkry is not a different grammar. The machinery is too small to vary: the particles
+are the same on every world and the verb lands last everywhere. A dialect is an **accent, a
+name-stock and a set of preferences** — which half of a doublet, which greeting, how hard the
+catch in the throat, whether the classifier is spoken.
+
+Four strata are visible in the name-stock. They are described by the shape of what they left in the
+language, because that shape is in the words and can be read off them. **The absorbed peoples
+themselves have no names yet.**
+
+**The held-vowel stratum.** Names carrying a long or doubled vowel: `Maad`. No content word in the
+language may hold a vowel, and the Hardening that flattened them is dated to the frontier centuries
+(H4). A name with a held vowel in it is therefore older than the hardening — it comes from before
+Valkry stopped singing. Their descendants are not frontier people, and the irregularity costs them
+nothing, because the families carrying these names have been here long enough that nobody asks.
+They speak the highest Valkry in the order outside the Temple and use `-eth` without thinking about
+it. This stratum is the one piece of pre-hardening music the Velakhar still have, and they do not
+know that is what it is.
+
+**The place-name stratum.** Names in `-en` and `-ven`: `Belven`, `Othen`, `Halven`, `Soren`,
+`Maren`, `Kavren`, `Tessen`. The ending is unstressed, which a content word may not be, and it
+attaches to worlds and to the families named off them. This is the settled stratum — makers,
+workshops, worlds with foundries. Their Valkry is plain, unceremonious, heavy on Standard technical
+vocabulary and entirely comfortable with it. They state their subjects and would find `-eth`
+theatrical.
+
+**The open-vowel stratum.** Names ending in a vowel or a glide: `Nomai`, `Ossarai`. These also
+carry the `i` that no content word may hold (1.5), so they fail two rules rather than one. Frontier
+peoples, absorbed late, their worlds still carrying `-Vhen` in formal use. They soften the catch in
+the throat until `ve'` and `ve` are told apart by position alone, and they keep the classifier
+because they have not yet earned the right to drop it. They are over-represented in the `vadkar`,
+in the line infantry and in the casualty lists, and their standing on the Dukhar floor is earned by
+exactly that.
+
+**The hard-cluster stratum.** Names that nearly obey the rules: `Drath`, `Renth`, `Sarth`,
+`Reskar`. Short slack vowel, closed syllable, sonorant cluster, final stress — a name built like a
+content word. Because names are exempt from the rules, **a name that follows them is a statement.**
+These are the old-line soldier families, Marthar for three generations and rarely above `Sevthuun`.
+Their Valkry is the cant at its purest: fast, fused, subject-dropped, no genitive, no ornament.
+
+**A fifth shape, unassigned.** `Halix` ends on a sound the language does not otherwise use at all.
+It belongs to none of the four. Either a fifth people is in the name-stock or it is the single
+surviving word of one whose other traces are gone.
+
+Two soldiers on the same wall. One is `Sarth` and says `Vesh ho.` The other is `Nomai`-born, says
+`Ve' na vesh ho` with a soft catch, and names his world with the classifier because the habit was
+beaten into his father. Neither has said anything about where he comes from, and both have told the
+other everything.
+
+### 4.12 Names
+
+**`nakh` and `gansarn`** — what a man is called, and the line he descends in. That is the whole
+structure and it is small on purpose.
+
+`nakh` is given at birth from the family's own stock, which is to say from its stratum. The Temple
+names the children it takes; foundlings and war-orphans are named by whoever took them in, which in
+practice means the Temple, the Order or a sergeant. `gansarn` is inherited, and it is not inherited
+by one rule — Halix Drath took his wife's name at marriage, their daughter carries it, and the most
+famous soldier in the order carries a name he married into without anyone thinking it worth a
+remark. A `gansarn` passes by agreement, in either direction, and which name a marriage keeps is a
+real decision that real families make.
+
+**Rank is not part of the name.** It is prefixed in address and falls away at death.
+
+**A name changes twice.** At marriage, by the couple's choice. And at consecration, when a Lan-kar
+is given a name by Saa that is not a Velakhar name and replaces what he had. It never changes at
+death: the `sarn` is what survives, cut into a Marlock's inner plate, burned into the Register,
+inscribed on a seat in the Silence Hall, recited at `sarnvesh`.
+
+**`nakh` and `sarn` are the sharpest register pair in the language.** They are unrelated and the
+order does not treat them as related. `nakh` is what you are called; `sarn` is what is carried,
+engraved and recited. A sergeant asks a recruit his `nakh`. A Vaelkar asks a dying man for his
+`sarn`. You cannot be struck out of a `nakh` — `nusarn`, the nameless, uses the high word, because
+only the carried name can be taken away.
+
+**Workshop names** carry a family surname across master generations, and whether an incoming master
+takes the house's name or keeps his own has never been set down. It decides whether a Korven
+surname is a bloodline or a mark.
+
+**Worlds.** A world keeps its own name and Valkry adds `vhen` after it. The classifier marks
+absorption, which makes it a standing, legible on a Dukhar seating chart. A Ward world promoted to
+Full does not lose it overnight: the records change faster than the mouths do, and a generation of
+core-born administrators go on saying `-Vhen` about a world that has stopped being one. People
+notice.
+
+**Saa-given names.** `Maugrath` opens on a glide the language cannot make and closes on a cluster
+it can. The pattern — break the language at the front, obey it at the back — means the order can
+say the name, and cannot quite say it comfortably, every single time. That is the mark doing its
+work in the mouth rather than on paper.
+
+**Vanished names.** `Vesari` and `Olethan`. `Vesari` ends on a vowel, carries an `i`, has no rasp
+and no cluster, and puts its stress where no Valkry word would: it is the most un-Valkry string in
+the order's rolls and it sounds to a Velakhar like something that has not been through anything.
+`Olethan` is stranger, because buried in the middle of it is `-eth-`, the genitive that attaches to
+ancient high words only. A Velakhar hearing it hears the Temple's own ending inside a foreigner's
+surname, and nobody can say what it is doing there.
+
+**What five names tell a listener.** `Halix` — the unassigned fifth shape, a people who survived in
+names and nowhere else; paired with `Drath`, a hard-cluster soldier name he married into, it reads
+as absorbed blood married into an old-line army family, which is exactly the biography. `Maad` —
+the held vowel, from before the hardening, old enough that the irregularity costs nothing.
+`Belven` — the place-name ending; a house, a lineage of makers, as likely to belong to a building
+as to a body. `Renth` — a name built like a content word, obeying rules it is exempt from: the
+old-line spine, nothing to explain, and that is the information. `Olvar` — ends in `-var`, the one
+shape in the language nobody can account for, which sits in `Drennvar` with no source at all. It
+tells a listener nothing, and in a culture where a name is supposed to say where blood comes from,
+a name that answers with silence is its own kind of answer.
+
+### 4.13 What the language will not say
+
+**Fear.** `gurkh` names it, and it is common, and it is not what a Velakhar reaches for. The word
+for admitting it is `drath` — to break, to lose the Quiet. So a man confessing fear says `Ve' na
+drath.`, which is not an admission of feeling but a confession of failure. This is why the ordinary
+greeting is `Vesh ka?` and why the ordinary answer is one word: every hello in this language asks
+whether a man has broken yet, and they have been saying it to each other for twelve hundred years
+and have stopped hearing it.
+
+**Love.** `kernsevh` exists — to keep in the heart — and it is not said aloud. What is said instead
+is the blessing with the speaker standing where the Quiet stands:
+
+    Vael to vesh.           May the Quiet keep watch over you.      the blessing
+    Ve' to vesh.            I keep watch over you.
+    Nhar to vesh.           May the enemy keep watch over you.      never said twice
+
+The frame takes three fillers and no more. `Vael` and `Nhar` are timeless clauses whose subjects
+nobody can command, so both read as wishes (3.15). `Ve'` can be commanded, so the middle line is
+not a wish at all — it is a flat statement of fact, made in the frame where everyone is braced for
+a blessing. It is said perhaps three times in a life: to a child, to a spouse at a deployment, and
+to a man who is dying.
+
+**Praise.** There are no adjectives (3.6) and nothing can be called good, brave or well done. The
+highest thing a sergeant says to a soldier who has done well is `Vesh.` — the same word she uses to
+acknowledge an order, with nothing added, because there is nothing to add. An outsider hears
+indifference. The squad hears it correctly.
+
+**Thanks and apology.** No word for either, and formulae in both places. `Du' vesh.` — *we stand* —
+is what gets said where another language says thank you. `Ve' nuvesh.` — *I did not stand* — is the
+apology: a man names what he failed to do and then stands the next watch.
+
+**Friendship.** `tovh` exists and is rarely said. `Du' vesh.` again.
+
+**Comparison.** No more and no most. Intensity is the clause said again, which among these people
+is already an event, and comparison is two clauses side by side with one of them negated: *we
+stand; they do not stand.* That is the whole of it.
+
+**Conjunction.** Still none, and the language does not want one. Clauses are set beside each other
+and the creed is the only model.
+
+**What is simply never said.** `Vaelthuun` held, by anyone but a priest. What the Lan-kary actually
+are — the Marthar calls them a grace from Vaelthuun and has no idea what it is saying, and the
+washouts who saw the inside of the process do not speak of it. What a man did before the thing he
+is famous for; the culture does not ask, and the not-asking is the manners. And the private names:
+a captain's name for his ship, a soldier's for his Lock, what a man calls his dead when he is
+alone. All of them exist and none of them is said, and there is no social penalty for refusing to
+answer, because nobody asks.
+
+*Writer's note, not for the page: nobody says `Valkar`, because for the Velakhar the word is gone.
+`Valkry` is `Valkar` plus the collective — the Valkar manner of speaking — and `Velakhar` is
+`Vaeleth khar` worn down. These people speak a tongue whose own name says whose it is, and they
+read their own name as Kin of the Quiet and say it a hundred times a day. The buried thread is not
+a secret anyone is keeping. It is a gap already filled by a plausible wrong answer, which is the
+most durable way for anything to stay hidden.*
+
+### 4.14 How an outsider sounds
+
+Imperial intelligence trains its people well and they are still caught in a sentence. The order of
+failure is reliable.
+
+**First, before any grammar: the voice.** A learner holds vowels and rolls `r`. Either one is heard
+instantly, and a rising contour at the end of a question — which Standard supplies for free — is
+worse than both: Valkry carries nothing in its pitch (1.9), and a rise is the thing the enemy does,
+performed with a human throat. A Velakhar will stop mid-sentence on hearing one. This is also why
+the rolled `r` reads the way it does: it is the sound of a word that came in from outside, and a
+learner rolling every `r` sounds like a man speaking a language made entirely of loanwords.
+
+**First week: the classifier, everywhere.** `-Vhen` is the piece of Valkry outsiders learn first
+and they bolt it onto everything — *Therrad-Vhen*, *Halven-Vhen*. The order's oldest ground has
+never carried it. A learner doing this has told a room he thinks the homeworld is an acquisition.
+
+**First month: the verb in the middle,** and `to` read as a preposition. The first is the one error
+a Velakhar will actually correct, flatly, inside the same breath. The second is invisible to the
+learner and produces sentences a native cannot reconstruct (3.7).
+
+**First month: no evidential.** A report with nothing on the end of it is a report nobody is
+standing behind, and a Sevkar will ask for one (3.13). A foreigner who gives three reports in a row
+with no `ho`, `vo` or `ko` has not made a grammatical mistake in Velakhar terms — he has declined,
+three times, to say how he knows.
+
+**Second month: the catch goes soft.** `ve'` and `du'` lose their closure and collide with `ve` and
+`du`. Awkwardly, this is also what one absorbed stratum does, so the error does not read as foreign;
+it reads as frontier, and the learner spends a season being treated as a levy from a world nobody
+has heard of without ever working out why the temperature changed.
+
+**Third month: `-eth` on everything.** The genitive is easy, it sounds high, and the learner starts
+attaching it to common words. It goes on ancient high words only. A Velakhar hearing it on an
+absorbed word hears a man who learned the ornament without the building.
+
+**Somewhere in the first year: the carved form, aloud.** `Du' vael` with the `te` missing. The
+response is a stop rather than a correction: *that is cut into the cliff at the Fall.* The
+conversation does not easily resume.
+
+**Whenever it happens: the held vowel on the holy name.** The layman hearing it does not repeat the
+word and does not explain. *You held it. Do not. Say `Vael`.*
+
+**And the one that is never a mistake.** `Nhar to vesh.` is grammatical, it is in the lexicon, and
+a learner working from a word list can assemble it in his second week with no idea what he has
+built. It is the worst thing one Velakhar can say to another and it is never said twice. Fluency
+and competence are not the same thing, and that sentence is where the difference lives.
+
+**The last error, which outsiders rarely reach and never notice.** Perfect sound, perfect grammar,
+correct register — and the wrong relation. `gankar` for a man who is `khar`. `ta` sent upward. A
+title to someone who had decided you were kin. Standard dropped too early. The long question is not
+primarily a language test, and the people who fail it at this level are not told what they said.
 
 ---
 
@@ -1359,3 +1922,35 @@ there is, a verb taking tense, negation and the evidentials like any other. What
 the overlap at the top of 2.8 — `ma Lan-kar` against `Lan-kary`, the quantifier against the
 collective. Either they are the same statement at two registers, or `ma` is barred from the high
 words that can take `-y`.
+
+**Four register formulae were re-made against the dictionary.** Part Four was drafted before the
+lexicon landed and three of its findings have been overtaken by words that now exist. The
+circumlocution for asking a man's name is retired: `nakh` and `sarn` do that work, and the pair
+is better than the hole was. The workaround for the missing imperative is retired: `ta` and `mo`
+do it, and which one a speaker uses is now the sharpest statement of standing in 4.9. The finding
+that the Empire has no Valkry name is retired as vocabulary and kept as register, per the author's
+ruling. One compound was re-glossed rather than re-coined: `drenthar` was *dead ground* and is now
+ground the order holds because its dead are in it — `-thar` is the institution ending and the old
+gloss fought it. `korthnoth`, the burn-night, is the only wholly new compound in Part Four.
+
+**`tor` and `korth` have never been set beside each other.** The language has a pyre-rite, a word
+for a dug grave, a verb for digging and a word for the bones carried when a body cannot be —
+`korth`, `tor`, `geld`, `drenharn` — and nothing states when a body is burned and when it is
+buried. Every funerary formula in 4.2 and 4.9 depends on the answer, and the Marthar buries the
+prayer-cloth with the soldier while the Vaeltharn performs the `korth`.
+
+**The two halves of a Velakhar name sit in different registers.** `nakh` is common and `gansarn`
+is high. So what a person is called is an absorbed word and the line they descend in is a Valkar
+one, in every name in the order, including the oldest. That may be the point — the line is
+inherited and the calling is not — or it may be an accident of two coinages made in different
+passes. 4.12 states it and does not resolve it.
+
+**Only the Marthar and the Kharvurn clip a title.** `Sev` is the one address-clipping in the
+language that is not reverence, and 2.7 ties it to the two services with rank ladders. Whether a
+`Drevath`, a `Tharen` or a `Korvuun` has any short form at all is unsettled, and three of the five
+pillars currently have no familiar address for a superior who is also a colleague.
+
+**The Lan-kary have no internal address.** 4.9 settles how everyone else speaks to them — a
+Lan-kar by name alone, a Lan-kary by his Order — because they sit outside the ladder and no rank
+word exists to attach. How one Lan-kary addresses another inside an Order waits on the Order
+structure, which is pending in the bible.
