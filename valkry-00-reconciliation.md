@@ -128,3 +128,51 @@ gloss of `kar` as "soldier; one". It flagged, rather than filled, that the langu
 
 For a people trained from childhood to go quiet and obey, a tongue with no *why* may be the
 most characterful thing in it. It is also a hole, if it is not deliberate.
+
+---
+
+## The author's rulings
+
+### A. `shurn` is ancient — RULED
+
+The word for the Empire is inherited, not coined. House Valkar was an Imperial house, so
+`shurn` came down with the tongue itself and is one of the oldest words the Velakhar have.
+`shurneth` is therefore legal, and so is any other high-register inflection on it.
+
+The consequence is worth keeping in view: the word these people curse the Empire with is an
+inheritance *from* the Empire, carried out of it by ancestors they have forgotten having.
+
+### B. The Empire has a name — RULED, by consequence of A
+
+`shurn` stands, with `sald`, `Shurnhesh` and the insult-set built on them.
+
+Register's finding is not discarded — it survives as a fact about register rather than about
+vocabulary. The word exists, and it is ancient and high. A sergeant swearing on a wall does
+not reach for an ancient high word; he swears in Standard, the way a soldier anywhere swears
+in the tongue that comes to hand. So the Velakhar do curse the Imperium in Imperial Standard,
+and they do have their own word for it, and the two facts are about different mouths.
+
+### C. Valkry gets *what*, *why* and *how* — RULED
+
+The mechanism was already built and needed no change: `ke` plus a noun, in the slot where the
+answer would sit, `ka` still final. What was missing was three nouns, and two of them already
+exist.
+
+**why — `ke thar`.** Which ground. `thar` is attested and means *held ground; fortress* —
+the ground you stand on and defend. A people whose core verb is `vesh`, to stand, ask for a
+reason by asking which ground a thing stands on. No new word, and the metaphor is theirs
+rather than borrowed from English.
+
+**how — `ke nalk`.** Which road. `nalk` is the lexicon's *road; path*. The way a thing was
+done is the road it came by. No new word.
+
+**what — `ke gond`.** Which thing. `gond` is the one new form: a thing, a matter, the case.
+It pairs with the lexicon's `tond`, a word, a thing said — so the language gets `tond` for
+what is said against `gond` for what is so, and `nutond`, a lie, already stands beside it.
+Phonotactically clear: an attested onset, a permitted vowel, a coda shape four existing words
+already carry, and no collision with any of the 253 forms now in the language.
+
+**What the culture keeps.** Valkry still cannot ask these in the abstract. It asks *which
+thing*, *which ground*, *which road* — the interrogative remains `ke` alone, and the
+assumption that the set of possibilities is already known and agreed survives intact. The
+holes close without the language becoming anybody else's.
