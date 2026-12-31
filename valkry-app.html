@@ -706,12 +706,14 @@ function bootCaps(){
   function done(){ if (--left <= 0) markCapsSettled(); }
   want.forEach(function(p){
     try {
+      VOICE_LOG.useCalled = true;
       Promise.resolve(window.claude.use(p[0])).then(function(v){
         if (p[1] === "sample"){ CAP.sample = (typeof v === "function") ? v : null; CAP.sampleResolved = true; }
         else CAP[p[1]] = v || null;
+        if (p[0] === "tts") VOICE_LOG.resolved = v ? (typeof v.speak === "function" ? "namespace with speak()" : "namespace, but no speak()") : "null";
         capsSettled(); done();
-      }, function(){ done(); });
-    } catch(e){ done(); }
+      }, function(e){ if (p[0] === "tts") VOICE_LOG.resolved = "rejected: " + ((e && e.message) || e); done(); });
+    } catch(e){ if (p[0] === "tts") VOICE_LOG.resolved = "threw: " + ((e && e.message) || e); done(); }
   });
   /* a ceiling, so a view that is never going to answer still gets a voice */
   setTimeout(markCapsSettled, 20000);
@@ -720,6 +722,7 @@ function capsSettled(){
   try { probeSpeak(); } catch(e){}
   try { renderSpeak(); } catch(e){}
   try { refreshComposer(); } catch(e){}
+  try { renderRules(); } catch(e){}   /* the voice readout lives here and must not go stale */
 }
 
 /* ---- tier 3: the browser's own voice ---------------------------------------
@@ -764,6 +767,8 @@ function bootSpeakProbe(){
 
 /* ---- playback -------------------------------------------------------------- */
 var VOICE = "glassy";
+/* What the voice actually did, so the Rules panel can report it instead of guessing. */
+var VOICE_LOG = { useCalled:false, resolved:null, lastError:"", lastSpeaker:"", speaks:0 };
 var activeCtl = null, activeAudio = null, progTimer = null;
 
 function rateNow(){
@@ -890,10 +895,11 @@ function speakClaude(respell, btn){
   var r = Math.max(0.7, Math.min(1.5, 0.7 + rateNow() * 0.5));
   estimateProgress(btn, text);
   var p;
-  try { p = t.speak(text, { voice: VOICE, rate: r, language: "en" }); }
-  catch(e){ speakSystem(respell, btn); return; }
+  try { p = t.speak(text, { voice: VOICE, rate: r, language: "en" }); VOICE_LOG.lastSpeaker = "Claude voice (" + VOICE + ")"; VOICE_LOG.speaks++; }
+  catch(e){ VOICE_LOG.lastError = "speak() threw: " + ((e && e.message) || e); speakSystem(respell, btn, true); return; }
   Promise.resolve(p).then(function(){ clearActive(); }, function(err){
     var code = (err && err.code) || "";
+    VOICE_LOG.lastError = "speak() rejected: " + (code || (err && err.message) || "no code");
     if (code === "not_granted"){ CAP.tts = null; probeSpeak(); speakSystem(respell, btn, true); return; }
     if (code === "rate_limited" || code === "busy"){
       noteUnder(btn, code === "busy" ? "Listening to you. Press again when you have finished."
@@ -909,6 +915,7 @@ function speakSystem(respell, btn, fallback){
   /* The device's own voice cannot say Valkry: it is here so the app is not silent,
      and it says so, because a learner must never take that sound for the language. */
   if (fallback) noteUnder(btn, "The device's own voice \u2014 not a Valkry voice. It will sound wrong.");
+  VOICE_LOG.lastSpeaker = "the device's own voice";
   try { synth.cancel(); } catch(e){}
   var parts;
   if (stressOn()) parts = respell.split(/[-\s,]+/).filter(function(s){ return s.length; });
@@ -3273,6 +3280,7 @@ function goMode(m){
   document.getElementById("skiplink").textContent = (m === "speak") ? "Skip to the conversation" : "Skip to the lexicon";
   refreshComposer();
   if (m === "speak") renderSpeak();
+  if (m === "rules") renderRules();   /* restate the voice readout from live values */
   window.scrollTo(0, scrollMem[m] || 0);
 }
 Array.prototype.forEach.call(document.querySelectorAll("nav.strip a"), function(a){
@@ -3836,9 +3844,34 @@ function recallDrill(host){
 /* ============================================================================
    RULES
    ========================================================================== */
+function voicePanel(){
+  var d = document.createElement("details"); d.className = "lesson"; d.open = true;
+  var sm = document.createElement("summary");
+  sm.appendChild(el("span","ln","Voice"));
+  sm.appendChild(el("span", null, "What is speaking, and why"));
+  d.appendChild(sm);
+  var b = el("div","body");
+  function row(k, v){ b.appendChild(el("p","prose", k + ": " + v)); }
+  row("Runtime", (window.claude && typeof window.claude.use === "function")
+      ? "present \u2014 this page can be given a Claude voice"
+      : "ABSENT \u2014 window.claude.use is not here, so no Claude voice can ever load. Open the artifact on claude.ai rather than in a preview or a saved copy.");
+  row("Asked for it", VOICE_LOG.useCalled ? "yes" : "no");
+  row("Capabilities answered", CAPS_SETTLED ? "yes" : "not yet \u2014 wait a moment and reopen this");
+  row("tts came back as", VOICE_LOG.resolved === null ? "no answer yet" : String(VOICE_LOG.resolved));
+  row("Dictation", CAP.dict ? "ready" : "not available");
+  row("Conversation", CAP.sample ? "ready" : "not available");
+  row("Last thing that spoke", VOICE_LOG.lastSpeaker || "nothing yet \u2014 press a word first");
+  row("Claude-voice lines spoken", String(VOICE_LOG.speaks));
+  if (VOICE_LOG.lastError) row("Last voice error", VOICE_LOG.lastError);
+  b.appendChild(el("p","prose","If this says the runtime is present and tts came back null, the voice was offered and refused or is not served to this view. If it says a namespace with speak() and you still hear a machine, tell me \u2014 that is a different fault."));
+  d.appendChild(b);
+  return d;
+}
+
 function renderRules(){
   var host = document.getElementById("rulesOut");
   clear(host);
+  host.appendChild(voicePanel());
   LESSONS.forEach(function(ls){
     var d = document.createElement("details"); d.className = "lesson";
     var s = document.createElement("summary");
