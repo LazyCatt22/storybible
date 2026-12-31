@@ -683,18 +683,38 @@ function sacredFilter(valkry, respell){
    ========================================================================== */
 var CAP = { tts:null, dict:null, sample:null, sampleResolved:false };
 
+/* claude.use() never resolves inside the first run of this script, and may take a
+   minute. Until it answers, "there is no Claude voice" is not yet a fact, so every
+   speech path waits on this before it is allowed to reach for the browser's voice. */
+var CAPS_SETTLED = false;
+var capsWaiters = [];
+function capsReady(){
+  if (CAPS_SETTLED) return Promise.resolve();
+  return new Promise(function(res){ capsWaiters.push(res); });
+}
+function markCapsSettled(){
+  if (CAPS_SETTLED) return;
+  CAPS_SETTLED = true;
+  var w = capsWaiters; capsWaiters = [];
+  w.forEach(function(f){ try { f(); } catch(e){} });
+}
+
 function bootCaps(){
-  if (!(window.claude && typeof window.claude.use === "function")) return;
+  if (!(window.claude && typeof window.claude.use === "function")){ markCapsSettled(); return; }
   var want = [["tts","tts"],["dictation","dict"],["sample","sample"]];
+  var left = want.length;
+  function done(){ if (--left <= 0) markCapsSettled(); }
   want.forEach(function(p){
     try {
       Promise.resolve(window.claude.use(p[0])).then(function(v){
         if (p[1] === "sample"){ CAP.sample = (typeof v === "function") ? v : null; CAP.sampleResolved = true; }
         else CAP[p[1]] = v || null;
-        capsSettled();
-      }, function(){});
-    } catch(e){}
+        capsSettled(); done();
+      }, function(){ done(); });
+    } catch(e){ done(); }
   });
+  /* a ceiling, so a view that is never going to answer still gets a voice */
+  setTimeout(markCapsSettled, 20000);
 }
 function capsSettled(){
   try { probeSpeak(); } catch(e){}
@@ -856,8 +876,15 @@ function estimateProgress(btn, text){
 }
 
 function speakClaude(respell, btn){
+  /* Not settled yet means not answered yet, which is not the same as no voice.
+     Hold the press rather than spend it on the browser's voice. */
+  if (!CAPS_SETTLED){
+    noteUnder(btn, "Finding the voice\u2026");
+    capsReady().then(function(){ clearNoteUnder(btn); speakClaude(respell, btn); });
+    return;
+  }
   var t = CAP.tts;
-  if (!t || typeof t.speak !== "function"){ speakSystem(respell, btn); return; }
+  if (!t || typeof t.speak !== "function"){ speakSystem(respell, btn, true); return; }
   var text = respell.replace(/-/g, " ");
   if (SACRED_RE.test(text)){ clearActive(); return; }   /* belt and braces */
   var r = Math.max(0.7, Math.min(1.5, 0.7 + rateNow() * 0.5));
@@ -867,14 +894,21 @@ function speakClaude(respell, btn){
   catch(e){ speakSystem(respell, btn); return; }
   Promise.resolve(p).then(function(){ clearActive(); }, function(err){
     var code = (err && err.code) || "";
-    if (code === "not_granted"){ CAP.tts = null; probeSpeak(); speakSystem(respell, btn); return; }
-    if (code === "rate_limited" || code === "busy"){ clearActive(); return; }
-    speakSystem(respell, btn);
+    if (code === "not_granted"){ CAP.tts = null; probeSpeak(); speakSystem(respell, btn, true); return; }
+    if (code === "rate_limited" || code === "busy"){
+      noteUnder(btn, code === "busy" ? "Listening to you. Press again when you have finished."
+                                     : "Too many at once. A moment, then press again.");
+      clearActive(); return;
+    }
+    speakSystem(respell, btn, true);
   });
 }
 
-function speakSystem(respell, btn){
+function speakSystem(respell, btn, fallback){
   if (!synth || !sysHasVoices){ ctlFail(btn); return; }
+  /* The device's own voice cannot say Valkry: it is here so the app is not silent,
+     and it says so, because a learner must never take that sound for the language. */
+  if (fallback) noteUnder(btn, "The device's own voice \u2014 not a Valkry voice. It will sound wrong.");
   try { synth.cancel(); } catch(e){}
   var parts;
   if (stressOn()) parts = respell.split(/[-\s,]+/).filter(function(s){ return s.length; });
