@@ -464,6 +464,13 @@ details.lesson .body{padding:0 var(--s-4) var(--s-4)}
     </div>
     <div class="bar">
       <label class="rng">Rate <input type="range" id="rate" min="0.3" max="1.1" step="0.05" value="0.75"><span id="rateval" class="micro">0.75</span></label>
+      <select id="voice" aria-label="Voice">
+        <option value="">Your own voice</option>
+        <option value="buttery">Buttery</option>
+        <option value="airy">Airy</option>
+        <option value="glassy" selected>Glassy</option>
+        <option value="rounded">Rounded</option>
+      </select>
       <label class="tog"><input type="checkbox" id="stress"> Stress drill</label>
     </div>
     <p class="meta" id="wcount"></p>
@@ -766,10 +773,18 @@ function bootSpeakProbe(){
 }
 
 /* ---- playback -------------------------------------------------------------- */
-var VOICE = "glassy";
+function voiceNow(){
+  var e = document.getElementById("voice");
+  return e ? e.value : "glassy";   /* "" means: no voice named, so the viewer's own */
+}
 /* What the voice actually did, so the Rules panel can report it instead of guessing. */
 var VOICE_LOG = { useCalled:false, resolved:null, lastError:"", lastSpeaker:"", speaks:0 };
 var activeCtl = null, activeAudio = null, progTimer = null;
+
+(function(){
+  var v = document.getElementById("voice");
+  if (v) v.addEventListener("change", function(){ stopAll(); });
+})();
 
 function rateNow(){
   var el = document.getElementById("rate");
@@ -859,13 +874,13 @@ function play(id, respell, valkry, btn){
       activeAudio = a;
       a.ontimeupdate = function(){ if (a.duration) setProgress(btn, a.currentTime / a.duration); };
       a.onended = function(){ activeAudio = null; clearActive(); };
-      a.onerror = function(){ activeAudio = null; speakClaude(text, btn); };
+      a.onerror = function(){ activeAudio = null; speakClaude(text, btn, valkry); };
       var pr = a.play();
-      if (pr && pr.catch) pr.catch(function(){ activeAudio = null; speakClaude(text, btn); });
+      if (pr && pr.catch) pr.catch(function(){ activeAudio = null; speakClaude(text, btn, valkry); });
       return;
     } catch(e){ activeAudio = null; }
   }
-  speakClaude(text, btn);
+  speakClaude(text, btn, valkry);
 }
 
 function estimateProgress(btn, text){
@@ -880,37 +895,48 @@ function estimateProgress(btn, text){
   }, 60);
 }
 
-function speakClaude(respell, btn){
+/* The written word decides. A seam inside one word is closed up so the voice says one
+   word; a hyphen the language itself writes is kept, because there it is a real break. */
+function forVoice(respell, valkry){
+  var r = String(respell == null ? "" : respell);
+  var realHyphen = String(valkry == null ? "" : valkry).indexOf("-") !== -1;
+  return realHyphen ? r.replace(/-/g, " ") : r.replace(/-/g, "");
+}
+
+function speakClaude(respell, btn, valkry){
   /* Not settled yet means not answered yet, which is not the same as no voice.
      Hold the press rather than spend it on the browser's voice. */
   if (!CAPS_SETTLED){
     noteUnder(btn, "Finding the voice\u2026");
-    capsReady().then(function(){ clearNoteUnder(btn); speakClaude(respell, btn); });
+    capsReady().then(function(){ clearNoteUnder(btn); speakClaude(respell, btn, valkry); });
     return;
   }
   var t = CAP.tts;
-  if (!t || typeof t.speak !== "function"){ speakSystem(respell, btn, true); return; }
-  var text = respell.replace(/-/g, " ");
+  if (!t || typeof t.speak !== "function"){ speakSystem(respell, btn, true, valkry); return; }
+  var text = forVoice(respell, valkry);
   if (SACRED_RE.test(text)){ clearActive(); return; }   /* belt and braces */
   var r = Math.max(0.7, Math.min(1.5, 0.7 + rateNow() * 0.5));
   estimateProgress(btn, text);
   var p;
-  try { p = t.speak(text, { voice: VOICE, rate: r, language: "en" }); VOICE_LOG.lastSpeaker = "Claude voice (" + VOICE + ")"; VOICE_LOG.speaks++; }
-  catch(e){ VOICE_LOG.lastError = "speak() threw: " + ((e && e.message) || e); speakSystem(respell, btn, true); return; }
+  var vname = voiceNow();
+  var opts = { rate: r, language: "en" };
+  if (vname) opts.voice = vname;          /* named, or the viewer's own when blank */
+  try { p = t.speak(text, opts); VOICE_LOG.lastSpeaker = "Claude voice (" + (vname || "your own") + ")"; VOICE_LOG.speaks++; }
+  catch(e){ VOICE_LOG.lastError = "speak() threw: " + ((e && e.message) || e); speakSystem(respell, btn, true, valkry); return; }
   Promise.resolve(p).then(function(){ clearActive(); }, function(err){
     var code = (err && err.code) || "";
     VOICE_LOG.lastError = "speak() rejected: " + (code || (err && err.message) || "no code");
-    if (code === "not_granted"){ CAP.tts = null; probeSpeak(); speakSystem(respell, btn, true); return; }
+    if (code === "not_granted"){ CAP.tts = null; probeSpeak(); speakSystem(respell, btn, true, valkry); return; }
     if (code === "rate_limited" || code === "busy"){
       noteUnder(btn, code === "busy" ? "Listening to you. Press again when you have finished."
                                      : "Too many at once. A moment, then press again.");
       clearActive(); return;
     }
-    speakSystem(respell, btn, true);
+    speakSystem(respell, btn, true, valkry);
   });
 }
 
-function speakSystem(respell, btn, fallback){
+function speakSystem(respell, btn, fallback, valkry){
   if (!synth || !sysHasVoices){ ctlFail(btn); return; }
   /* The device's own voice cannot say Valkry: it is here so the app is not silent,
      and it says so, because a learner must never take that sound for the language. */
