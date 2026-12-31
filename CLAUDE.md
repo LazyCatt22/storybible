@@ -85,6 +85,23 @@ Put scripts in the scratchpad directory, not the repo.
 - `prompt-templates/` — image prompt templates and `locked-designs.md` (locked visual
   designs; these are offices and uniforms, not character likenesses).
 
+## Reading answers aloud
+
+He often has a voice assistant running alongside this session, and it summarises by
+default. He has asked repeatedly for the actual text instead of a summary.
+
+**End every substantive answer by asking whether he wants it read out.** Do not assume
+it has already been read to him.
+
+## Confirm the timeline before you discuss it
+
+He has asked for this explicitly, every time, because the two clocks are easy to get
+wrong. Before any conversation that touches dates, ages or spans, re-read and state:
+Founding Years BFF 5 → AFF 0, ~5 Andromeda years against a few Earth hours, Devansh
+16 → 21 lived; Decade of Returns AFF 0 → AFF ~1,200, **~12 Earth years** against ~1,200
+Andromeda years at ~1:100; Earth-reckoned 15 → 27, lived 21 → ~33-34; the permanent
+six-year offset between his lived age and the age Earth counts.
+
 ## When he tells you that you got it wrong
 
 Fix it, say so in one sentence, and move on. No apologising at length, no re-litigating,
