@@ -1,0 +1,2003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn to Speak Valkry</title>
+<meta name="claude:search" content="A learning app for Valkry, the invented tongue of the Velakhar, built so a person can work up to holding a short conversation in it. It has a phrasebook sorted by situation, practice exchanges where you choose the right reply, a live conversation partner you can speak to, recall and sentence-building drills, twelve grammar lessons, and a searchable lexicon with IPA, roots and spoken playback. Progress and a streak are kept on the device.">
+<style>
+:root{
+  --bg:#f4f1ec;
+  --panel:#fffdfa;
+  --panel-2:#efeae1;
+  --ink:#1d1a16;
+  --ink-soft:#56504a;
+  --ink-faint:#8a827a;
+  --rule:#ddd6cb;
+  --accent:#8c2f22;
+  --accent-soft:#f0ded9;
+  --sacred:#6a4a9c;
+  --sacred-soft:#eee6f7;
+  --warn:#8a5a00;
+  --warn-soft:#f7ecd4;
+  --good:#2f6b3f;
+  --good-soft:#dfeede;
+  --bad:#8c2f22;
+  --bad-soft:#f6dedb;
+  --btn:#1d1a16;
+  --btn-ink:#fffdfa;
+  --focus:#8c2f22;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#15130f;
+    --panel:#1e1b17;
+    --panel-2:#262220;
+    --ink:#ece6dd;
+    --ink-soft:#b3aaa0;
+    --ink-faint:#8b817a;
+    --rule:#36302a;
+    --accent:#e0705c;
+    --accent-soft:#3a211c;
+    --sacred:#b89ce8;
+    --sacred-soft:#2a2238;
+    --warn:#e2b25c;
+    --warn-soft:#352b17;
+    --good:#8fc79a;
+    --good-soft:#1e2f22;
+    --bad:#e0705c;
+    --bad-soft:#39201d;
+    --btn:#ece6dd;
+    --btn-ink:#15130f;
+    --focus:#e0705c;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.55 ui-serif,Georgia,"Times New Roman",serif;
+  padding:0 0 4rem;
+}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1rem}
+header{padding:1.5rem 0 .5rem}
+h1{font-size:1.7rem;line-height:1.15;margin:0 0 .3rem;letter-spacing:.01em}
+.sub{color:var(--ink-soft);margin:0 0 .8rem;font-size:.98rem}
+.note{
+  background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--accent);
+  padding:.8rem .95rem;border-radius:4px;margin:0 0 .9rem;color:var(--ink-soft);font-size:.9rem
+}
+.note strong{color:var(--ink)}
+.note.quiet{border-left-color:var(--rule)}
+
+nav.tabs{
+  position:sticky;top:0;z-index:20;background:var(--bg);
+  border-bottom:1px solid var(--rule);margin-bottom:1.1rem;
+  display:flex;gap:.2rem;overflow-x:auto;padding:.45rem 0 0;-webkit-overflow-scrolling:touch
+}
+nav.tabs button{
+  font:inherit;font-size:.92rem;background:transparent;color:var(--ink-soft);
+  border:0;border-bottom:2px solid transparent;padding:.55rem .65rem;cursor:pointer;
+  white-space:nowrap;min-height:2.6rem;-webkit-tap-highlight-color:transparent
+}
+nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+
+section.view{display:none}
+section.view.on{display:block}
+
+h2{
+  font-size:1.1rem;margin:1.8rem 0 .2rem;padding-bottom:.3rem;border-bottom:1px solid var(--rule);
+  letter-spacing:.02em
+}
+h2.first{margin-top:.4rem}
+h2 .n{font-size:.78rem;color:var(--ink-faint);font-weight:400;letter-spacing:0}
+h3{font-size:1rem;margin:1.3rem 0 .35rem}
+.capnote{font-size:.85rem;color:var(--ink-faint);margin:.35rem 0 .7rem}
+
+ul.list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+li.e{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:.7rem .8rem}
+li.e.sacred{border-left:3px solid var(--sacred)}
+
+.top{display:flex;gap:.6rem;align-items:flex-start;justify-content:space-between}
+.word{font-size:1.16rem;font-weight:600;letter-spacing:.01em;margin:0 0 .12rem}
+.word.phrase{font-size:1.04rem}
+.ipa{font-family:var(--mono);font-size:.88rem;color:var(--accent);word-break:break-word}
+.mean{margin:.35rem 0 0;color:var(--ink);font-size:.94rem}
+.lit,.when{margin:.3rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+.lit b,.when b{font-weight:600;color:var(--ink-faint);font-variant:all-small-caps;letter-spacing:.06em}
+.meta{margin:.4rem 0 0;font-size:.8rem;color:var(--ink-soft);display:grid;gap:.15rem}
+.meta b{font-weight:600;color:var(--ink-faint);font-variant:all-small-caps;letter-spacing:.06em}
+.fed{font-family:var(--mono);background:var(--panel-2);padding:.05rem .3rem;border-radius:3px}
+.tags{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.45rem}
+.tag{
+  font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;padding:.16rem .4rem;border-radius:3px;
+  background:var(--panel-2);color:var(--ink-soft);border:1px solid var(--rule)
+}
+.tag.r-sacred{background:var(--sacred-soft);color:var(--sacred);border-color:transparent}
+.tag.r-high{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.tag.seen{background:var(--good-soft);color:var(--good);border-color:transparent}
+.flag{
+  margin-top:.45rem;font-size:.8rem;background:var(--warn-soft);color:var(--warn);
+  border-radius:4px;padding:.4rem .55rem
+}
+.flag b{font-variant:all-small-caps;letter-spacing:.06em}
+
+button.say{
+  flex:0 0 auto;font:inherit;font-size:.82rem;background:var(--btn);color:var(--btn-ink);
+  border:0;border-radius:999px;padding:.42rem .8rem;cursor:pointer;min-width:4.4rem;
+  min-height:2.4rem;-webkit-tap-highlight-color:transparent
+}
+button.say:active{transform:translateY(1px)}
+button.say.on{background:var(--accent);color:#fff}
+button.say.rec{box-shadow:inset 0 0 0 2px var(--good)}
+button.say[hidden]{display:none}
+
+button.act{
+  font:inherit;font-size:.9rem;background:var(--btn);color:var(--btn-ink);border:0;border-radius:4px;
+  padding:.55rem .9rem;cursor:pointer;min-height:2.6rem
+}
+button.act.ghost{background:transparent;color:var(--ink);border:1px solid var(--rule)}
+button.act.sel{background:var(--accent);color:#fff;border-color:transparent}
+button.act:disabled{opacity:.45;cursor:default}
+button.mic{
+  font:inherit;font-size:1.1rem;background:transparent;color:var(--ink);border:1px solid var(--rule);
+  border-radius:999px;width:2.8rem;height:2.8rem;flex:0 0 auto;cursor:pointer;line-height:1
+}
+button.mic.on{background:var(--accent);color:#fff;border-color:transparent}
+
+.controls{
+  position:sticky;top:3.05rem;z-index:10;background:var(--bg);
+  padding:.6rem 0 .5rem;border-bottom:1px solid var(--rule);margin-bottom:1rem
+}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.row+.row{margin-top:.5rem}
+input[type=search],input[type=text],select{
+  font:inherit;font-size:.94rem;color:var(--ink);background:var(--panel);
+  border:1px solid var(--rule);border-radius:4px;padding:.55rem .6rem;min-width:0
+}
+input[type=search],input[type=text]{flex:1 1 12rem}
+select{flex:0 1 auto;max-width:100%}
+label.rate{display:flex;align-items:center;gap:.5rem;font-size:.84rem;color:var(--ink-soft);flex:1 1 14rem}
+input[type=range]{flex:1;accent-color:var(--accent);min-width:7rem}
+.toggle{display:flex;align-items:center;gap:.4rem;font-size:.84rem;color:var(--ink-soft)}
+.count{font-size:.8rem;color:var(--ink-faint);margin-top:.5rem}
+
+.prompt{
+  background:var(--panel-2);border:1px solid var(--rule);border-radius:6px;padding:.9rem;margin:0 0 .7rem
+}
+.prompt .scene{font-size:.86rem;color:var(--ink-soft);margin:0 0 .5rem}
+.prompt .line{font-size:1.25rem;font-weight:600;margin:0;display:flex;gap:.6rem;align-items:flex-start;justify-content:space-between}
+.prompt .gl{display:block;font-size:.82rem;font-weight:400;color:var(--ink-soft);margin-top:.25rem;font-family:var(--mono)}
+
+.choices{display:grid;gap:.45rem;margin:.6rem 0 0}
+button.choice{
+  font:inherit;font-size:.98rem;text-align:left;background:var(--panel);color:var(--ink);
+  border:1px solid var(--rule);border-radius:6px;padding:.65rem .75rem;cursor:pointer;min-height:2.8rem
+}
+button.choice.right{background:var(--good-soft);border-color:var(--good)}
+button.choice.wrong{background:var(--bad-soft);border-color:var(--bad)}
+button.choice:disabled{cursor:default}
+button.choice .cg{display:block;font-size:.8rem;color:var(--ink-soft);margin-top:.15rem}
+
+.verdict{margin:.7rem 0 0;padding:.7rem .8rem;border-radius:6px;font-size:.93rem}
+.verdict.right{background:var(--good-soft);border-left:3px solid var(--good)}
+.verdict.wrong{background:var(--bad-soft);border-left:3px solid var(--bad)}
+.verdict b{font-variant:all-small-caps;letter-spacing:.06em;color:var(--ink-soft)}
+
+.builder{display:flex;flex-wrap:wrap;gap:.35rem;min-height:3rem;align-items:flex-start;
+  background:var(--panel-2);border:1px dashed var(--rule);border-radius:6px;padding:.6rem}
+.builder.empty::after{content:"Tap the words below, in order.";color:var(--ink-faint);font-size:.88rem}
+button.tok{
+  font:inherit;font-size:1rem;background:var(--panel);color:var(--ink);border:1px solid var(--rule);
+  border-radius:4px;padding:.4rem .6rem;cursor:pointer;min-height:2.4rem
+}
+button.tok.used{opacity:.3}
+.bank{display:flex;flex-wrap:wrap;gap:.35rem;margin:.6rem 0 0}
+
+.scorebar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:baseline;font-size:.86rem;color:var(--ink-soft);
+  margin:0 0 .8rem}
+.scorebar b{color:var(--ink);font-size:1.05rem;font-weight:600}
+
+.lesson{background:var(--panel);border:1px solid var(--rule);border-radius:6px;margin:0 0 .6rem;overflow:hidden}
+.lesson > summary{
+  cursor:pointer;padding:.7rem .85rem;font-weight:600;font-size:1rem;list-style:none;
+  display:flex;gap:.5rem;align-items:baseline
+}
+.lesson > summary::-webkit-details-marker{display:none}
+.lesson > summary::before{content:"\25B8";color:var(--accent);font-size:.9em}
+.lesson[open] > summary::before{content:"\25BE"}
+.lesson > summary .ln{font-size:.76rem;color:var(--ink-faint);font-weight:400;font-variant:all-small-caps;
+  letter-spacing:.07em;white-space:nowrap;flex:0 0 auto}
+.lesson .body{padding:0 .85rem .85rem;font-size:.95rem;color:var(--ink-soft)}
+.lesson .body p{margin:.5rem 0}
+.lesson .body strong{color:var(--ink)}
+.ex{background:var(--panel-2);border-radius:4px;padding:.5rem .6rem;margin:.45rem 0;font-size:.93rem;
+  display:flex;gap:.6rem;align-items:flex-start;justify-content:space-between}
+.ex .vx{font-weight:600;color:var(--ink)}
+.ex .gx{color:var(--ink-soft);font-size:.88rem;display:block}
+
+.chat{display:grid;gap:.5rem;margin:0 0 .8rem}
+.turn{border-radius:6px;padding:.6rem .75rem;max-width:90%;border:1px solid var(--rule)}
+.turn.them{background:var(--panel);justify-self:start}
+.turn.me{background:var(--accent-soft);justify-self:end;border-color:transparent}
+.turn.sys{background:transparent;border:0;color:var(--ink-faint);font-size:.86rem;justify-self:center;text-align:center;padding:.3rem}
+.turn .who{font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:.2rem}
+.turn .vk{font-size:1.05rem;font-weight:600;display:flex;gap:.5rem;align-items:flex-start;justify-content:space-between}
+.turn .tr{font-size:.88rem;color:var(--ink-soft);margin-top:.25rem}
+.turn .nt{font-size:.85rem;color:var(--ink-soft);margin-top:.35rem;border-top:1px solid var(--rule);padding-top:.35rem}
+
+table.prog{width:100%;border-collapse:collapse;font-size:.92rem}
+table.prog td{padding:.45rem .2rem;border-bottom:1px solid var(--rule);color:var(--ink-soft)}
+table.prog td:last-child{text-align:right;color:var(--ink);font-weight:600}
+
+.empty{color:var(--ink-faint);padding:2rem 0;text-align:center}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+footer{margin-top:2.5rem;border-top:1px solid var(--rule);padding-top:1.1rem;color:var(--ink-soft);font-size:.88rem}
+footer h3{font-size:.98rem;margin:1.3rem 0 .4rem;color:var(--ink)}
+footer ul{padding-left:1.1rem;margin:.3rem 0}
+footer li{margin:.3rem 0}
+footer code{font-family:var(--mono);font-size:.85em;background:var(--panel-2);padding:.05rem .3rem;border-radius:3px}
+@media (max-width:480px){
+  h1{font-size:1.45rem}
+  .top{flex-direction:column}
+  button.say{align-self:flex-start}
+  .controls{top:2.9rem}
+  .turn{max-width:100%}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Learn to Speak Valkry</h1>
+  <p class="sub">The Velakhar tongue, worked up from single words to a held conversation.</p>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button role="tab" id="t-phrase" data-v="phrase" aria-selected="true">Phrasebook</button>
+  <button role="tab" id="t-talk" data-v="talk" aria-selected="false">Exchanges</button>
+  <button role="tab" id="t-conv" data-v="conv" aria-selected="false">Converse</button>
+  <button role="tab" id="t-drill" data-v="drill" aria-selected="false">Drills</button>
+  <button role="tab" id="t-gram" data-v="gram" aria-selected="false">Grammar</button>
+  <button role="tab" id="t-lex" data-v="lex" aria-selected="false">Lexicon</button>
+  <button role="tab" id="t-prog" data-v="prog" aria-selected="false">Progress</button>
+</nav>
+
+<section class="view on" id="v-phrase" role="tabpanel" aria-labelledby="t-phrase">
+  <p class="note">Sorted by the moment it is said, not by part of speech. The <strong>literal</strong> line
+  is what the words are; the <strong>meaning</strong> line is what a Velakhar hears.</p>
+  <div class="row" style="margin-bottom:1rem">
+    <label class="rate">Speed <input type="range" id="rate" min="0.3" max="1.1" step="0.05" value="0.8"><span id="rateval" class="fed">0.80&times;</span></label>
+    <label class="toggle"><input type="checkbox" id="drillstress"> Stress drill (final syllable lifted)</label>
+  </div>
+  <div id="phraseOut"></div>
+</section>
+
+<section class="view" id="v-talk" role="tabpanel" aria-labelledby="t-talk">
+  <p class="note">Every line in here is one the bible records. Read the scene, hear the line,
+  choose what you would say back.</p>
+  <div class="scorebar">
+    <span>Right <b id="talkScore">0</b> of <b id="talkOf">0</b></span>
+    <span>Streak <b id="talkRun">0</b></span>
+  </div>
+  <div id="talkOut"></div>
+  <div class="row" style="margin-top:1rem">
+    <button class="act ghost" id="talkReset" type="button">Shuffle and start again</button>
+  </div>
+</section>
+
+<section class="view" id="v-conv" role="tabpanel" aria-labelledby="t-conv">
+  <div id="convIntro"></div>
+  <div id="convPick" class="row" style="margin-bottom:.9rem"></div>
+  <div class="chat" id="convChat"></div>
+  <div class="row" id="convBar">
+    <button class="mic" id="convMic" type="button" hidden aria-label="Speak your line">&#127908;</button>
+    <input type="text" id="convIn" placeholder="Say it in Valkry&hellip;" aria-label="Your line in Valkry" autocomplete="off" autocapitalize="none" spellcheck="false">
+    <button class="act" id="convSend" type="button">Send</button>
+  </div>
+  <p class="capnote" id="convNote"></p>
+</section>
+
+<section class="view" id="v-drill" role="tabpanel" aria-labelledby="t-drill">
+  <div class="row" style="margin-bottom:.8rem">
+    <button class="act sel" data-drill="v2s" type="button">Valkry &rarr; Standard</button>
+    <button class="act ghost" data-drill="s2v" type="button">Standard &rarr; Valkry</button>
+    <button class="act ghost" data-drill="build" type="button">Build a sentence</button>
+  </div>
+  <div class="scorebar">
+    <span>Right <b id="dRight">0</b></span>
+    <span>Asked <b id="dAsked">0</b></span>
+    <span>Streak <b id="dRun">0</b></span>
+    <span>Best run <b id="dBest">0</b></span>
+  </div>
+  <div id="drillOut"></div>
+</section>
+
+<section class="view" id="v-gram" role="tabpanel" aria-labelledby="t-gram">
+  <p class="note">Twelve short lessons. Each is a thing the bible states, with the bible's own
+  examples under it. Nothing here extrapolates into a rule the bible does not make.</p>
+  <div id="gramOut"></div>
+</section>
+
+<section class="view" id="v-lex" role="tabpanel" aria-labelledby="t-lex">
+  <p class="note" id="lexAudioNote"><strong>Hearing it.</strong> Three sources, in order: a recording of
+  the author's own voice where one has been dropped in, a Claude voice where the page can reach one, and
+  the browser's own synthesiser as the last resort. <strong>Where any of them and the IPA disagree, the IPA
+  is the authority.</strong> No voice here is a native speaker. Three things none of them will do unasked:
+  the <em>kh</em> rasp, the glottal stop in <em>ve&rsquo;</em> and <em>du&rsquo;</em>, and the final-syllable
+  stress that is the signature of the language. Slow it down and use the stress drill to hear where the
+  beat belongs.</p>
+  <p class="note">Register is shown only where the bible states it. The bible names a high Valkar-descended
+  layer, an absorbed common substrate, and a thin sacred register, but it sorts almost no individual word
+  into them. Those words are marked <em>not assigned</em> rather than guessed at.</p>
+
+  <div class="controls">
+    <div class="row">
+      <input type="search" id="q" placeholder="Search word, meaning, root&hellip;" aria-label="Search">
+      <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
+      <select id="reg" aria-label="Filter by register">
+        <option value="">All registers</option>
+        <option value="sacred">Sacred</option>
+        <option value="high">High (Valkar-descended)</option>
+        <option value="plain">Plain / everyday</option>
+        <option value="none">Not assigned</option>
+      </select>
+    </div>
+    <div class="row">
+      <label class="rate">Speed <input type="range" id="rate2" min="0.3" max="1.1" step="0.05" value="0.8"><span id="rateval2" class="fed">0.80&times;</span></label>
+      <label class="toggle"><input type="checkbox" id="drillstress2"> Stress drill (final syllable lifted)</label>
+    </div>
+    <div class="count" id="count"></div>
+  </div>
+
+  <main id="out"></main>
+
+  <footer>
+    <h3>Where the pronunciation had to be read rather than looked up</h3>
+    <p>The Sound thread gives the consonants <em>k, kh, t, th, v, r, l, s, sh, d, g, n, m, h</em>, a glottal
+    stop written with an apostrophe, five short flat vowels <em>a e i o u</em>, the pair <em>ae</em> as one
+    short flat vowel, closed syllables, and final stress. Everything below is a letter or a sequence the
+    written language uses but that inventory does not cover. These are readings, marked on the entries
+    themselves.</p>
+    <ul>
+      <li><code>th</code> is listed as a consonant but never described. Read here as the <em>th</em> of <em>thin</em>, not an aspirated t.</li>
+      <li><code>r</code> is not described. Read as a trill. An English voice will give an approximant instead.</li>
+      <li><code>g</code> is not described. Read hard, as in <em>gan</em>.</li>
+      <li>The vowel qualities are given only as short and flat. Read as /a &#603; &#618; &#596; &#650;/.</li>
+      <li><code>ae</code> is stated to be one short flat vowel and one syllable. <em>Which</em> short vowel is not stated. Read as /&aelig;/ &mdash; the vowel of <em>pal</em>, not of <em>pale</em>.</li>
+      <li><code>uu</code> in <em>-thuun, Korvuun, Marthuun</em> is clipped hard against the consonant after it. Read as the same short /&#650;/ as single u. <em>Vaelthuun</em> is the one place those letters are held and sung.</li>
+      <li><code>nh</code> in <em>nhar</em> is not in the inventory. Read as a voiceless n, /n&#805;ar/.</li>
+      <li><code>vh</code> in <em>vhen, Drevhar, Sevhar</em> is not in the inventory. Read as /v/ word-initially, and as /v/ + /h/ across the seam in <em>Sevhar</em>.</li>
+      <li><code>rr</code> in <em>norr, Therrad</em> is not in the inventory. Read as a longer trill, with no change in the vowel.</li>
+      <li>Compounds written with a hyphen (<em>Marthar-thuun, Kharvurn-en, Soren-en, Lan-kar, Ossarai-Vhen</em>) take one stress, on the final syllable of the whole word, with a lesser beat on the end of each earlier element.</li>
+      <li>Personal names and absorbed world-names are substrate ground and are read as they look, not by the content-word rules. <em>Ossarai</em> keeps its glide; only <em>-Vhen</em> is bound by Valkry.</li>
+    </ul>
+
+    <h3>Places the written lexicon argues with its own sound laws</h3>
+    <ul>
+      <li><em>Valkry</em> and <em>Lan-kary</em> both end on a vowel, against the first coining rule, and neither is a personal name nor a world-name, so the substrate-ground exemption does not reach them.</li>
+      <li>The question particle <em>ka</em> sits after the verb and ends on a vowel, so a question cannot land on the hard stressed beat the Sound thread calls the signature of the language.</li>
+      <li><em>Sevhar</em> names both the ruling council of four and the Marthar&rsquo;s discipline-resync pulse. One spelling, two unrelated things.</li>
+      <li><em>Halvethun</em> carries the lordship ending with one u where every other rank spells it <em>-thuun</em>.</li>
+      <li><em>Marlock</em>, <em>the Lock</em>, <em>the prayer-cloth</em>, <em>the Wreath</em> and <em>Bone Steel</em> are Imperial Standard, not Valkry, and are not in this app. <em>Marlock</em> in particular sits beside <em>Marthar</em> and reads as Valkry when it is not.</li>
+    </ul>
+  </footer>
+</section>
+
+<section class="view" id="v-prog" role="tabpanel" aria-labelledby="t-prog">
+  <div id="progOut"></div>
+  <div class="row" style="margin-top:1.2rem">
+    <button class="act ghost" id="progClear" type="button">Clear everything stored</button>
+  </div>
+  <p class="capnote" id="progNote"></p>
+</section>
+
+</div>
+
+<script>
+/* ============================================================================
+   AUDIO — ONE LOOKUP TABLE, THREE TIERS.
+
+   Every audio reference in this app goes through AUDIO_FILES and nothing else.
+   To put real recordings in, drop the files beside this page and fill in the
+   paths below. No other code changes.
+
+     tier 1  AUDIO_FILES[id]  a recorded file. Wins over everything.
+     tier 2  a Claude voice   (the "tts" capability), used when tier 1 is empty.
+     tier 3  the browser's own speechSynthesis, used when tier 2 is unreachable.
+
+   The key is the entry id. Every word, phrase and example in this app carries
+   one; the Lexicon shows it on each entry under "audio id".
+   A value of "" means no recording yet. Paths are relative to this page.
+
+   Example once recordings exist:
+     "w-kar":        "audio/kar.mp3",
+     "ph-vael-to-vesh": "audio/vael-to-vesh.mp3",
+   ========================================================================== */
+var AUDIO_FILES = {
+  /* core nouns and roots */
+  "w-kar":"", "w-khar":"", "w-vael":"", "w-vaelthuun":"", "w-nhar":"", "w-dren":"",
+  "w-ordren":"", "w-vol":"", "w-marth":"", "w-thar":"", "w-marthar":"", "w-huln":"",
+  "w-gan":"", "w-eth":"", "w-tor":"", "w-noth":"", "w-vurn":"", "w-nothkhar":"",
+  "w-dukhar":"", "w-vhen":"", "w-sevh-n":"", "w-gankar":"", "w-drenkhar":"",
+  "w-gandrath":"", "w-nugan":"", "w-drenvad":"", "w-drenvhen":"", "w-nharvhen":"",
+  "w-dekhnoth":"",
+  /* verbs */
+  "v-korth":"", "v-sekh":"", "v-drath":"", "v-vesh":"", "v-gan":"", "v-vad":"",
+  "v-drok":"", "v-skar":"", "v-sevh":"", "v-dren":"",
+  /* particles, numbers, pronouns */
+  "pt-du":"", "pt-ve":"", "pt-na":"", "pt-sho":"", "pt-nu":"", "pt-ka":"", "pt-eth":"",
+  "n-en":"", "n-dav":"", "n-tesh":"", "n-vor":"", "n-kesh":"", "n-sav":"", "n-norr":"",
+  "n-doth":"", "n-lan":"", "n-dekh":"",
+  "pr-ve":"", "pr-du":"", "pr-to":"", "pr-sa":"",
+  /* sacred */
+  "s-vaelthuun":"", "s-vael":"", "s-vaeleth":"",
+  /* ranks */
+  "rm-veln":"", "rm-kar":"", "rm-drennar":"", "rm-sevkar":"", "rm-sev":"", "rm-marthuun":"",
+  "rm-sevthuun":"", "rm-marthar-en":"", "rm-marthar-kar":"", "rm-marthar-thuun":"",
+  "rk-velnvurn":"", "rk-karvurn":"", "rk-drennvurn":"", "rk-sevvurn":"", "rk-marthuunvurn":"",
+  "rk-sevthuunvurn":"", "rk-kharvurn-en":"", "rk-marthar-vurn":"", "rk-kharvurn-thuun":"",
+  "rv-vaelkar":"", "rv-drevath":"", "rv-drevathar":"", "rv-halvethun":"",
+  "rc-korvuun":"", "rc-korvuun-en":"", "rl-tharen":"",
+  /* peoples, orders, bodies */
+  "nm-velakhar":"", "nm-valkry":"", "nm-vaeltharn":"", "nm-marthar":"", "nm-kharvurn":"",
+  "nm-korven":"", "nm-sevhar":"", "nm-dukhar":"", "nm-lan-kar":"", "nm-lan-kary":"",
+  "nm-drennvar":"", "nm-tharven":"",
+  /* places */
+  "pl-soren-en":"", "pl-therrad":"", "pl-halven":"", "pl-ossarai-vhen":"",
+  /* ships and machines */
+  "sh-nothkar":"", "sh-torvurn":"", "sh-ethvurn":"", "sh-veshvurn":"", "sh-tharvurn":"",
+  "sh-kharthar":"", "sh-nothvurn":"", "sh-drevhar":"", "sh-vesh-walker":"", "sh-korv-walker":"",
+  /* phrases, set sentences, worked grammar examples */
+  "ph-vesh":"", "ph-vesh-ka":"", "ph-vael-na-vesh":"", "ph-vael-to-vesh":"", "ph-du-vesh":"",
+  "ph-sho-vad":"", "ph-ve-gan":"", "ph-creed":"", "ph-du-marth-vesh":"", "ph-to-na-drath-ka":"",
+  "ph-nhar-to-vesh":"", "ph-sho-drath":"", "ph-ordren":"", "ph-du-vael-du-vesh":"",
+  "ph-du-dren-du-sevh":"", "ph-du-vael":"", "ph-vaeleth-khar":"", "ph-du-kar":"",
+  "ph-ve-korth":"", "ph-na-korth":"", "ph-sho-korth":"", "ph-nu-korth":"", "ph-ve-dren":"",
+  "ph-sho-dren":"", "ph-nu-dren":"", "ph-ve-drok":"", "ph-sho-drok":"", "ph-held-sev":""
+};
+
+/* How loudly to say the recording is missing: nothing. The resolver is silent
+   about which tier it used, except for the small mark on the Speak button. */
+function audioFileFor(id){
+  if (!id) return "";
+  var p = AUDIO_FILES[id];
+  return (typeof p === "string" && p.length) ? p : "";
+}
+
+/* ============================================================================
+   CAPABILITIES
+   Declared on the published artifact as:
+       capabilities: { tts: {}, dictation: {}, sample: {} }
+   Each resolves late, or to null. Nothing below is read off window.claude
+   directly, and no resolved namespace is ever written to.
+   ========================================================================== */
+var CAP = { tts:null, dict:null, sample:null, ttsTried:false };
+
+function bootCaps(){
+  if (!(window.claude && typeof window.claude.use === "function")) { capsSettled(); return; }
+  try {
+    Promise.resolve(window.claude.use("tts")).then(function(t){
+      CAP.tts = t || null; capsSettled();
+    }, function(){ capsSettled(); });
+  } catch(e){ capsSettled(); }
+  try {
+    Promise.resolve(window.claude.use("dictation")).then(function(d){
+      CAP.dict = d || null; capsSettled();
+    }, function(){ capsSettled(); });
+  } catch(e){ capsSettled(); }
+  try {
+    Promise.resolve(window.claude.use("sample")).then(function(s){
+      CAP.sample = (typeof s === "function") ? s : null; capsSettled();
+    }, function(){ capsSettled(); });
+  } catch(e){ capsSettled(); }
+}
+
+function capsSettled(){
+  try { if (typeof renderConverse === "function") renderConverse(); } catch(e){}
+  try { if (typeof refreshAudioNote === "function") refreshAudioNote(); } catch(e){}
+}
+
+/* ---- tier 3: the browser's own voice --------------------------------------- */
+var synth = window.speechSynthesis || null;
+var sysVoice = null;
+function pickVoice(){
+  if (!synth) return;
+  var vs = [];
+  try { vs = synth.getVoices() || []; } catch(e){ return; }
+  if (!vs.length) return;
+  var pref = ["Daniel","Google UK English Male","Google UK English Female","Serena","Karen","Google US English","Samantha","Alex"];
+  for (var i=0;i<pref.length;i++) for (var j=0;j<vs.length;j++) if (vs[j].name===pref[i]) { sysVoice = vs[j]; return; }
+  for (var k=0;k<vs.length;k++) if (/^en/i.test(vs[k].lang)) { sysVoice = vs[k]; return; }
+  sysVoice = vs[0];
+}
+if (synth){
+  pickVoice();
+  try { if (typeof synth.onvoiceschanged !== "undefined") synth.addEventListener("voiceschanged", pickVoice); } catch(e){}
+}
+
+/* ---- playback -------------------------------------------------------------- */
+var VOICE = "glassy";          /* the Claude voice used for Valkry */
+var activeBtn = null;
+var activeAudio = null;
+
+function rateNow(){
+  var el = document.getElementById("rate");
+  var v = el ? parseFloat(el.value) : 0.8;
+  if (!(v > 0)) v = 0.8;
+  return v;
+}
+function stressOn(){
+  var a = document.getElementById("drillstress");
+  var b = document.getElementById("drillstress2");
+  return !!((a && a.checked) || (b && b.checked));
+}
+function clearActive(){
+  if (activeBtn){
+    activeBtn.classList.remove("on");
+    activeBtn.textContent = activeBtn.getAttribute("data-label") || "Speak";
+    activeBtn = null;
+  }
+}
+function stopAll(){
+  try { if (synth) synth.cancel(); } catch(e){}
+  try { if (activeAudio){ activeAudio.pause(); activeAudio = null; } } catch(e){}
+  try { if (CAP.tts && CAP.tts.stop) CAP.tts.stop(); } catch(e){}
+}
+
+/* The single entry point. id -> AUDIO_FILES, then Claude tts, then the browser. */
+function play(id, respell, btn){
+  stopAll();
+  clearActive();
+  if (btn){
+    activeBtn = btn;
+    if (!btn.getAttribute("data-label")) btn.setAttribute("data-label", btn.textContent);
+    btn.classList.add("on");
+    btn.textContent = "\u2022 \u2022 \u2022";
+  }
+  var file = audioFileFor(id);
+  if (file){
+    try {
+      var a = new Audio(file);
+      a.playbackRate = Math.max(0.5, Math.min(2, rateNow() + 0.2));
+      activeAudio = a;
+      a.onended = function(){ activeAudio = null; clearActive(); };
+      a.onerror = function(){ activeAudio = null; speakClaude(respell, btn); };
+      var pr = a.play();
+      if (pr && pr.catch) pr.catch(function(){ activeAudio = null; speakClaude(respell, btn); });
+      return;
+    } catch(e){ activeAudio = null; }
+  }
+  speakClaude(respell, btn);
+}
+
+function speakClaude(respell, btn){
+  var t = CAP.tts;
+  if (!t || typeof t.speak !== "function"){ speakSystem(respell, btn); return; }
+  var text = respell.replace(/-/g, "");
+  var r = Math.max(0.7, Math.min(1.5, 0.7 + rateNow() * 0.5));
+  var p;
+  try { p = t.speak(text, { voice: VOICE, rate: r, language: "en" }); }
+  catch(e){ speakSystem(respell, btn); return; }
+  Promise.resolve(p).then(function(){ clearActive(); }, function(err){
+    var code = (err && err.code) || "";
+    if (code === "not_granted"){ CAP.tts = null; refreshAudioNote(); speakSystem(respell, btn); return; }
+    if (code === "rate_limited"){ clearActive(); return; }
+    if (code === "busy"){ clearActive(); return; }
+    speakSystem(respell, btn);
+  });
+}
+
+function speakSystem(respell, btn){
+  if (!synth){ clearActive(); return; }
+  try { synth.cancel(); } catch(e){}
+  var parts;
+  if (stressOn()) parts = respell.split(/[-\s,]+/).filter(function(s){ return s.length; });
+  else parts = respell.split(/[\s,]+/).map(function(s){ return s.replace(/-/g,""); }).filter(function(s){ return s.length; });
+  if (!parts.length){ clearActive(); return; }
+  var last = parts.length - 1;
+  parts.forEach(function(p, i){
+    var u;
+    try { u = new SpeechSynthesisUtterance(p); } catch(e){ return; }
+    u.rate = rateNow();
+    u.pitch = (stressOn() && i === last && parts.length > 1) ? 1.35 : 1;
+    u.lang = "en-GB";
+    if (sysVoice) u.voice = sysVoice;
+    if (i === last) u.onend = clearActive;
+    try { synth.speak(u); } catch(e){}
+  });
+  setTimeout(function(){
+    if (activeBtn === btn && !(synth.speaking || synth.pending)) clearActive();
+  }, 9000);
+}
+
+function sayButton(id, respell, label, spoken){
+  var b = document.createElement("button");
+  b.className = "say" + (audioFileFor(id) ? " rec" : "");
+  b.type = "button";
+  b.textContent = label || "Speak";
+  b.setAttribute("data-label", b.textContent);
+  if (spoken) b.setAttribute("aria-label", "Speak " + spoken);
+  b.addEventListener("click", function(){ play(id, respell, b); });
+  return b;
+}
+
+function refreshAudioNote(){
+  var el = document.getElementById("lexAudioNote");
+  if (!el) return;
+  var n = 0, k;
+  for (k in AUDIO_FILES) if (audioFileFor(k)) n++;
+  var tail = el.querySelector(".srcnow");
+  if (!tail){
+    tail = document.createElement("span");
+    tail.className = "srcnow";
+    el.appendChild(document.createTextNode(" "));
+    el.appendChild(tail);
+  }
+  var bits = [];
+  bits.push(n + " recording" + (n === 1 ? "" : "s") + " dropped in so far");
+  bits.push(CAP.tts ? "a Claude voice is available" : "no Claude voice here");
+  bits.push(synth ? "the browser voice is available" : "no browser voice here");
+  tail.textContent = "Right now: " + bits.join("; ") + ".";
+}
+
+
+/* ============================================================================
+   THE REFERENCE LAYER. Every entry comes from the story bible; "bible" names
+   the entry and thread it was taken from. u = a reading, where the bible does
+   not state the sound. w = a place the written language argues with itself.
+   ========================================================================== */
+var DATA = [
+{id:"roots", name:"Lexicon \u2014 Core Nouns & Roots", note:"From the Valkry entry, Lexicon \u2014 Core Nouns / Roots.", items:[
+ {id:"w-kar", v:"kar", ipa:"/\u02c8kar/", re:"kahr", m:"soldier; one.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-khar", v:"khar", ipa:"/\u02c8xar/", re:"khahr", m:"kin, host, a people (collective).", r:"high", roots:"The high Valkar word for kin. Takes -eth. Its worn bound form is -har, in Drevhar.", src:"Valkry \u2014 Lexicon; Grammar: The Doublets, Named", u:"The kh is the rasp of loch. An English voice will give you a plain k; the IPA holds."},
+ {id:"w-vael", v:"vael", ipa:"/\u02c8v\u00e6l/", re:"val", m:"the Quiet; sacred silence; the state the Choir cannot enter.", r:"high", roots:"Takes the old genitive -eth, which attaches only to ancient high words.", src:"Valkry \u2014 Lexicon; Grammar", u:"ae is stated to be one short flat vowel and one syllable. Which short vowel is not stated; read as /\u00e6/."},
+ {id:"w-nhar", v:"nhar", ipa:"/\u02c8n\u0325ar/", re:"nhahr", m:"the enemy; the Choir \u2014 so absolute it became their proper name.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots", u:"nh is not in the consonant inventory. Read as a voiceless n."},
+ {id:"w-dren", v:"dren", ipa:"/\u02c8dr\u025bn/", re:"drehn", m:"the dead; a corpse.", r:"high", roots:"The high word for the dead. Its bound form is drenn-, in Drennar, Drennvurn and Drennvar.", src:"Valkry \u2014 Lexicon; Grammar: The Doublets, Named"},
+ {id:"w-ordren", v:"ordren", ipa:"/\u0254r\u02c8dr\u025bn/", re:"awr-drehn", m:"the risen tainted dead \u2014 the dead the Quiet did not take.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-vol", v:"vol", ipa:"/\u02c8v\u0254l/", re:"vawl", m:"voice; song \u2014 the enemy's weapon.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-marth", v:"marth", ipa:"/\u02c8mar\u03b8/", re:"mahrth", m:"the line; the battle-line; rank.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-thar", v:"thar", ipa:"/\u02c8\u03b8ar/", re:"thahr", m:"held ground; fortress.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-marthar", v:"Marthar", ipa:"/mar\u02c8\u03b8ar/", re:"mahr-thahr", m:"the line-fortress \u2014 proper name for a great wall, as at Nomai. Also the name of the military order.", roots:"marth (the line) + thar (held ground), the bible's own example of how compounds are built.", src:"Valkry \u2014 Lexicon; Rules for Coining New Words"},
+ {id:"w-huln", v:"huln", ipa:"/\u02c8h\u028aln/", re:"hooln", m:"the empty; hollowness \u2014 the state in which the Nhar find nothing to take. A state, not a people: it is what the augmentation does to the Lan-kary, not what they are called.", src:"Valkry \u2014 Lexicon; Ranks"},
+ {id:"w-gan", v:"gan", ipa:"/\u02c8\u0261an/", re:"gahn", m:"blood; and the verb to swear.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-eth", v:"eth", ipa:"/\u02c8\u025b\u03b8/", re:"ehth", m:"breath; the held breath.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-tor", v:"tor", ipa:"/\u02c8t\u0254r/", re:"tawr", m:"a dug pit; a grave.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-noth", v:"noth", ipa:"/\u02c8n\u0254\u03b8/", re:"nawth", m:"night.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-vurn", v:"vurn", ipa:"/\u02c8v\u028arn/", re:"voorn", m:"dark; darkness.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-vhen", v:"vhen", ipa:"/\u02c8v\u025bn/", re:"vehn", m:"a world; an inhabited, settled world. Also the classifier a world-name takes when the Velakhar absorb it.", roots:"Ossarai-Vhen, the world of Ossarai, is the bible's worked example.", src:"Valkry \u2014 Lexicon; Grammar: Taking In a World", u:"vh is not in the consonant inventory. Read as plain /v/."},
+ {id:"w-sevh-n", v:"sevh", ipa:"/\u02c8s\u025bv/", re:"sev", m:"the kept. The right-hand statue at the Fall.", r:"plain", roots:"Absorbed substrate. The same word serves as the verb to keep, to hold.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots; Marthar \u2014 The Fall", u:"The final consonant cluster is not described. Read as a plain /v/ with the h silent across the seam."},
+ {id:"w-nothkhar", v:"Nothkhar", ipa:"/n\u0254\u03b8\u02c8xar/", re:"nawth-khahr", m:"the night-kin \u2014 what the Kharvurn call their sailors on long deep-sector tours. Informal, affectionate, grave.", roots:"noth (night) + khar (kin, host).", src:"Valkry \u2014 Lexicon; Kharvurn \u2014 Culture & Life Aboard"},
+ {id:"w-dukhar", v:"Dukhar", ipa:"/d\u028a\u02c8xar/", re:"doo-khahr", m:"the peoples \u2014 the Velakhar's elected senate at Soren-en.", r:"plain", roots:"du (plural particle) + khar (kin, host, a people).", src:"Valkry \u2014 Lexicon; the Dukhar \u2014 Overview", note:"The bible marks this one plain and everyday in register, the way 'the Commons' is plain."},
+ {id:"w-gankar", v:"gankar", ipa:"/\u0261an\u02c8kar/", re:"gahn-kahr", m:"a blood relation; kin by birth rather than by oath or banner.", roots:"gan (blood) + kar. khar takes in absorbed worlds and war-orphans; gankar is the narrower thing.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-drenkhar", v:"drenkhar", ipa:"/dr\u025bn\u02c8xar/", re:"drehn-khahr", m:"one's own dead; the family dead a soldier carries and recites.", roots:"dren (the dead) + khar (kin).", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-gandrath", v:"gandrath", ipa:"/\u0261an\u02c8dra\u03b8/", re:"gahn-drahth", m:"oath-break; and the one who breaks an oath.", roots:"gan (to swear) + drath (to break).", src:"Valkry \u2014 Lexicon; Open Items", note:"The one piece of the insult-set that needed no new root."},
+ {id:"w-nugan", v:"nugan", ipa:"/n\u028a\u02c8\u0261an/", re:"noo-gahn", m:"a green recruit; the un-bled, the un-sworn. Soldiers' cant.", roots:"nu (not) + gan (blood; to swear), fused the way Dukhar is fused.", src:"Valkry \u2014 Lexicon; Ranks"},
+ {id:"w-drenvad", v:"drenvad", ipa:"/dr\u025bn\u02c8vad/", re:"drehn-vahd", m:"the coming-dead; the next names on the cloth. What a Drennar calls a Veln when he is not being kind.", roots:"dren (the dead) + vad (to come).", src:"Valkry \u2014 Lexicon; Ranks"},
+ {id:"w-drenvhen", v:"drenvhen", ipa:"/dr\u025bn\u02c8v\u025bn/", re:"drehn-vehn", m:"a dead world; one the order lost, or that died before they came.", roots:"dren (the dead) + vhen (a world).", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-nharvhen", v:"nharvhen", ipa:"/n\u0325ar\u02c8v\u025bn/", re:"nhahr-vehn", m:"a world the enemy holds.", roots:"nhar (the enemy) + vhen (a world).", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-dekhnoth", v:"dekhnoth", ipa:"/d\u025bx\u02c8n\u0254\u03b8/", re:"dekh-nawth", m:"a ten-night; the soldier's reckoning period.", roots:"dekh (ten) + noth (night).", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {id:"w-vaelthuun", v:"Vaelthuun", ipa:"/v\u00e6l\u02c8\u03b8u\u02d0n/", re:"val-thoon", m:"the Quiet Lord (sacred, priest-only). See The Sacred Word.", r:"sacred", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"}
+]},
+
+{id:"verbs", name:"Lexicon \u2014 Verbs", note:"Verbs come last in the sentence, so these are the words a Valkry line lands on.", items:[
+ {id:"v-korth", v:"korth", ipa:"/\u02c8k\u0254r\u03b8/", re:"kawrth", m:"to burn; the pyre-rite (the korth).", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"v-sekh", v:"sekh", ipa:"/\u02c8s\u025bx/", re:"sekh", m:"to silence \u2014 to put down the risen dead.", src:"Valkry \u2014 Lexicon: Verbs", u:"Ends on the kh rasp, which an English voice renders as k."},
+ {id:"v-drath", v:"drath", ipa:"/\u02c8dra\u03b8/", re:"drahth", m:"to break \u2014 to lose the Quiet; to panic.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"v-vesh", v:"vesh", ipa:"/\u02c8v\u025b\u0283/", re:"vesh", m:"to keep watch; to guard; to stand.", r:"high", roots:"The high Valkar word for the watch. Takes -eth. Its common bound form is sev-, which does not inflect and hides inside Sevkar, Sevthuun, Sevvurn and the Sevhar.", src:"Valkry \u2014 Lexicon; Grammar: The Doublets, Named"},
+ {id:"v-gan", v:"gan", ipa:"/\u02c8\u0261an/", re:"gahn", m:"to swear a blood-oath. The same word as the noun blood.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"v-vad", v:"vad", ipa:"/\u02c8vad/", re:"vahd", m:"to come.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"v-drok", v:"drok", ipa:"/\u02c8dr\u0254k/", re:"drawk", m:"to go. Pairs with vad as come pairs with go.", roots:"Attested in the tensed forms ve drok (went) and sho drok (will go).", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"v-skar", v:"skar", ipa:"/\u02c8skar/", re:"skahr", m:"to stop.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"v-sevh", v:"sevh", ipa:"/\u02c8s\u025bv/", re:"sev", m:"to keep, to hold.", r:"plain", roots:"Common, absorbed substrate. It gives the language a verb for holding, which thar only had as a noun. Carved at the Fall long before it was written down.", src:"Valkry \u2014 Lexicon: Verbs", u:"Read with the h silent across the seam."},
+ {id:"v-dren", v:"dren", ipa:"/\u02c8dr\u025bn/", re:"drehn", m:"to die; to go to the dead. The noun used as a verb \u2014 no new word and no change of shape.", roots:"ve dren (died), sho dren (will die), nu dren (does not die).", src:"Valkry \u2014 Lexicon: Verbs"}
+]},
+
+{id:"part", name:"Particles", note:"The grammar is carried by small particles placed before the word they affect \u2014 except the question marker, which comes last. They are unstressed and lean on the word beside them, and they are allowed to end on a vowel.", items:[
+ {id:"pt-du", v:"du", ipa:"/d\u028a/", re:"doo", m:"plural. kar (a soldier) \u2192 du kar (soldiers).", src:"Valkry \u2014 Grammar; Particles"},
+ {id:"pt-ve", v:"ve", ipa:"/v\u025b/", re:"veh", m:"past tense, before the verb. ve korth = burned.", src:"Valkry \u2014 Grammar; Particles"},
+ {id:"pt-na", v:"na", ipa:"/na/", re:"nah", m:"now, ongoing. na korth = burning.", src:"Valkry \u2014 Grammar; Particles"},
+ {id:"pt-sho", v:"sho", ipa:"/\u0283\u0254/", re:"shaw", m:"future, not-yet. sho korth = will burn.", src:"Valkry \u2014 Grammar; Particles"},
+ {id:"pt-nu", v:"nu", ipa:"/n\u028a/", re:"noo", m:"negation, before the verb. nu korth = does not, will not burn.", src:"Valkry \u2014 Grammar; Particles"},
+ {id:"pt-ka", v:"ka", ipa:"/ka/", re:"kah", m:"question, at the very end, after the verb.", src:"Valkry \u2014 Grammar; Particles", w:"The one particle that comes last, so a question ends on an unstressed vowel rather than the hard final beat."},
+ {id:"pt-eth", v:"-eth", ipa:"/\u025b\u03b8/", re:"ehth", m:"of, belonging to \u2014 the old genitive carried down from House Valkar. Attaches only to ancient high words. Vael \u2192 Vaeleth.", r:"high", src:"Valkry \u2014 Grammar: High-Register Ending"}
+]},
+
+{id:"num", name:"Numbers", note:"The starter set, one to ten.", items:[
+ {id:"n-en", v:"en", ipa:"/\u02c8\u025bn/", re:"ehn", m:"one.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {id:"n-dav", v:"dav", ipa:"/\u02c8dav/", re:"dahv", m:"two.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {id:"n-tesh", v:"tesh", ipa:"/\u02c8t\u025b\u0283/", re:"tesh", m:"three.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {id:"n-vor", v:"vor", ipa:"/\u02c8v\u0254r/", re:"vawr", m:"four.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {id:"n-kesh", v:"kesh", ipa:"/\u02c8k\u025b\u0283/", re:"kesh", m:"five.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {id:"n-sav", v:"sav", ipa:"/\u02c8sav/", re:"sahv", m:"six.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {id:"n-norr", v:"norr", ipa:"/\u02c8n\u0254r\u02d0/", re:"nawr", m:"seven.", src:"Valkry \u2014 Particles, Numbers, Set Phrases", u:"rr is not in the consonant inventory. Read as a longer trill on the same short vowel."},
+ {id:"n-doth", v:"doth", ipa:"/\u02c8d\u0254\u03b8/", re:"dawth", m:"eight.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {id:"n-lan", v:"lan", ipa:"/\u02c8lan/", re:"lahn", m:"nine.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {id:"n-dekh", v:"dekh", ipa:"/\u02c8d\u025bx/", re:"dekh", m:"ten.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"}
+]},
+
+{id:"pron", name:"Pronouns", note:"Clitics. They may end on a vowel, and two of them carry the glottal stop \u2014 the voice catching and stopping \u2014 which no synthetic voice will give you.", items:[
+ {id:"pr-ve", v:"ve\u2019", ipa:"/v\u025b\u0294/", re:"veh", m:"I, me.", src:"Valkry \u2014 Pronouns", u:"The apostrophe is a glottal stop. It is what separates ve\u2019 (I) from ve (past). A synthesiser drops it."},
+ {id:"pr-du", v:"du\u2019", ipa:"/d\u028a\u0294/", re:"doo", m:"we, us.", src:"Valkry \u2014 Pronouns", u:"The glottal stop separates du\u2019 (we) from du (plural particle). A synthesiser drops it."},
+ {id:"pr-to", v:"to", ipa:"/t\u0254/", re:"taw", m:"you.", src:"Valkry \u2014 Pronouns"},
+ {id:"pr-sa", v:"sa", ipa:"/sa/", re:"sah", m:"he, she, it, they. Valkry does not gender the third person.", src:"Valkry \u2014 Pronouns"}
+]},
+
+{id:"sacred", name:"The Sacred Word", note:"The whole sound-system exists to stop the language singing. One realisation is exempt \u2014 and it is a way of saying, not a way of spelling.", items:[
+ {id:"s-vaelthuun", v:"Vaelthuun", ipa:"/v\u00e6l\u02c8\u03b8u\u02d0n/", re:"val-thoon", m:"the Quiet Lord. The faith's holiest name. The same letters run through the ordinary rank words clipped; here, and only here, the vowel is let out and held and sung. Only the priesthood may speak it whole, and only in prayer.", r:"sacred", src:"Valkry \u2014 The Sacred Word; Sound; Rules for Coining New Words", u:"This is the one entry no voice here can represent. It will give a flat short vowel where the word's whole significance is that the vowel is held. The IPA length mark is the word.", w:"The heresy is not saying the word. It is holding it \u2014 a layman making melody of the holy name, doing with his mouth the very thing the enemy does."},
+ {id:"s-vael", v:"Vael", ipa:"/\u02c8v\u00e6l/", re:"val", m:"the clipped form. Laymen and soldiers stop the holy name here, out of reverence and the instinct never to sing.", r:"sacred", src:"Valkry \u2014 The Sacred Word"},
+ {id:"s-vaeleth", v:"Vaeleth", ipa:"/v\u00e6\u02c8l\u025b\u03b8/", re:"va-lehth", m:"of the Quiet. The high genitive on the oldest word in the language.", r:"high", roots:"vael (the Quiet) + -eth (of).", src:"Valkry \u2014 Grammar: High-Register Ending"}
+]},
+
+{id:"rank-m", name:"Ranks \u2014 the Marthar", note:"Nine tiers. The bible is explicit that the parts carry sense \u2014 sev- is the watch, marth- is the line, kar is the one who stands in it, -thuun is lordship \u2014 but that the ladder does not sort by them. The words were kept for how they sound in the mouth, not for how they parse.", items:[
+ {id:"rm-veln", v:"Veln", ipa:"/\u02c8v\u025bln/", re:"vehln", m:"recruit, the unblooded. In training, not yet assigned to a squad. The cant for one is nugan; a Drennar being unkind says drenvad.", src:"Valkry \u2014 Ranks; Marthar \u2014 Ranks"},
+ {id:"rm-kar", v:"Kar", ipa:"/\u02c8kar/", re:"kahr", m:"line soldier. The base of the ladder, and what a Velakhar means by a soldier with no further word.", roots:"kar \u2014 the one who stands in the line.", src:"Valkry \u2014 Ranks; Marthar \u2014 Ranks"},
+ {id:"rm-drennar", v:"Drennar", ipa:"/dr\u025b\u02c8nar/", re:"dreh-nahr", m:"veteran squad member, five years or more at the front. Not a command rank \u2014 a survivorship recognition.", roots:"dren (the dead) + kar (the one who stands), the k worn away across the double n: the one who has stood among the dead.", src:"Marthar \u2014 Ranks"},
+ {id:"rm-sevkar", v:"Sevkar", ipa:"/s\u025bv\u02c8kar/", re:"sev-kahr", m:"squad sergeant. Addressed as Sev.", roots:"sev- (the bound form of vesh, the watch) + kar (the one), given in the bible as literally watch-one.", src:"Valkry \u2014 Ranks; Marthar \u2014 Ranks"},
+ {id:"rm-sev", v:"Sev", ipa:"/\u02c8s\u025bv/", re:"sev", m:"the address form for a Sevkar. Held, Sev is the cant form of Held, Sergeant.", src:"Valkry \u2014 Ranks"},
+ {id:"rm-marthuun", v:"Marthuun", ipa:"/mar\u02c8\u03b8\u028an/", re:"mahr-thoon", m:"lieutenant, line-officer. Commands a platoon. The bottom of the officer tier, below Sevthuun.", roots:"marth- (the line) + -thuun (lordship), given in the bible as literally line-lord.", src:"Valkry \u2014 Ranks; Marthar \u2014 Ranks", u:"uu clipped hard against the n, as everywhere but the holy name."},
+ {id:"rm-sevthuun", v:"Sevthuun", ipa:"/s\u025bv\u02c8\u03b8\u028an/", re:"sev-thoon", m:"captain. Commands a company. Addressed by the full title, never shortened to Sev \u2014 that is the sergeant's address, and shortening would collapse the rank distinction.", roots:"sev- (the watch) + -thuun (lordship).", src:"Marthar \u2014 Ranks"},
+ {id:"rm-marthar-en", v:"Marthar-en", ipa:"/mar\u03b8ar\u02c8\u025bn/", re:"mahr-thahr-ehn", m:"battalion or regimental commander. Senior officer tier.", roots:"Marthar + en (one).", src:"Marthar \u2014 Ranks"},
+ {id:"rm-marthar-kar", v:"Marthar-kar", ipa:"/mar\u03b8ar\u02c8kar/", re:"mahr-thahr-kahr", m:"field-general. Commands a sector force, one per major sector.", roots:"Marthar + kar.", src:"Marthar \u2014 Ranks"},
+ {id:"rm-marthar-thuun", v:"Marthar-thuun", ipa:"/mar\u03b8ar\u02c8\u03b8\u028an/", re:"mahr-thahr-thoon", m:"Lord of the Line. Head of the whole Marthar arm, the navy included. Single seat, and one of the four voices on the Sevhar.", roots:"Marthar + -thuun (lordship).", src:"Marthar \u2014 Ranks; the Sevhar \u2014 The Four Voices"}
+]},
+
+{id:"rank-k", name:"Ranks \u2014 the Kharvurn", note:"The fleet's nine tiers run parallel to the Marthar's, suffixed in -vurn. The address Sev is shared between Sevvurn and Sevkar, and Drennvurn preserves the order-wide meaning of veteran survivor.", items:[
+ {id:"rk-velnvurn", v:"Velnvurn", ipa:"/v\u025bln\u02c8v\u028arn/", re:"vehln-voorn", m:"seaman.", roots:"Veln + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {id:"rk-karvurn", v:"Karvurn", ipa:"/kar\u02c8v\u028arn/", re:"kahr-voorn", m:"petty officer.", roots:"kar + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {id:"rk-drennvurn", v:"Drennvurn", ipa:"/dr\u025bn\u02c8v\u028arn/", re:"drehn-voorn", m:"chief petty officer. Formal address.", roots:"drenn- (the bound form of dren) + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {id:"rk-sevvurn", v:"Sevvurn", ipa:"/s\u025bv\u02c8v\u028arn/", re:"sev-voorn", m:"ensign. Addressed as Sev.", roots:"sev- + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {id:"rk-marthuunvurn", v:"Marthuunvurn", ipa:"/mar\u03b8\u028an\u02c8v\u028arn/", re:"mahr-thoon-voorn", m:"lieutenant. By full title.", roots:"Marthuun + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {id:"rk-sevthuunvurn", v:"Sevthuunvurn", ipa:"/s\u025bv\u03b8\u028an\u02c8v\u028arn/", re:"sev-thoon-voorn", m:"captain. By full title, often with the ship's name attached.", roots:"Sevthuun + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {id:"rk-kharvurn-en", v:"Kharvurn-en", ipa:"/xarv\u028arn\u02c8\u025bn/", re:"khahr-voorn-ehn", m:"commodore. Commands a squadron of three to eight ships.", roots:"Kharvurn + en (one).", src:"Kharvurn \u2014 Structure & Ranks"},
+ {id:"rk-marthar-vurn", v:"Marthar-vurn", ipa:"/mar\u03b8ar\u02c8v\u028arn/", re:"mahr-thahr-voorn", m:"admiral. Commands a fleet; each major sector has one.", roots:"Marthar + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {id:"rk-kharvurn-thuun", v:"Kharvurn-thuun", ipa:"/xarv\u028arn\u02c8\u03b8\u028an/", re:"khahr-voorn-thoon", m:"fleet admiral. Single seat, over the whole Kharvurn.", roots:"Kharvurn + -thuun (lordship).", src:"Kharvurn \u2014 Structure & Ranks"}
+]},
+
+{id:"rank-v", name:"Ranks \u2014 the Vaeltharn", note:"Five tiers, the same wherever the priest serves. The lowest two, Novice and Acolyte, are Standard words and are not in Valkry.", items:[
+ {id:"rv-vaelkar", v:"Vaelkar", ipa:"/v\u00e6l\u02c8kar/", re:"val-kahr", m:"senior priest; the keeper of the Quiet. A posting's commander-priest, the Warden figure. Beside the rank ladder, not in it.", roots:"vael (the Quiet) + kar.", src:"Valkry \u2014 Ranks; Vaeltharn \u2014 Ranks"},
+ {id:"rv-drevath", v:"Drevath", ipa:"/dr\u025b\u02c8va\u03b8/", re:"dreh-vahth", m:"Council Elder. Twelve seats at present. Speaks for the Temple in its highest councils.", src:"Vaeltharn \u2014 Ranks", u:"drev- is one of the four ghost roots: it carries this word, the Council and a recon drone, and has no lexicon entry."},
+ {id:"rv-drevathar", v:"Drevathar", ipa:"/dr\u025bva\u02c8\u03b8ar/", re:"dreh-vah-thahr", m:"the Drevath collectively \u2014 the Council of Elders. No Standard equivalent.", src:"Vaeltharn \u2014 Ranks; Authority & Selection"},
+ {id:"rv-halvethun", v:"Halvethun", ipa:"/halv\u025b\u02c8\u03b8\u028an/", re:"hahl-veh-thoon", m:"the High Priest. Single seat, held for life, selected only at Halven. One of the four voices on the Sevhar.", src:"Vaeltharn \u2014 Ranks; the Sevhar \u2014 The Four Voices", w:"Spelled with one u where every other lordship word spells the ending -thuun."}
+]},
+
+{id:"rank-ko", name:"Tiers \u2014 the Korven", note:"The makers do not rank by insignia; they rank by the work and the apprenticeship lineage. Only two of their five tiers are Valkry words.", items:[
+ {id:"rc-korvuun", v:"Korvuun", ipa:"/k\u0254r\u02c8v\u028an/", re:"kawr-voon", m:"Master. Runs their own workshop, trains apprentices, carries institutional weight.", src:"Korven \u2014 Tiers", u:"korv- is one of the four ghost roots: it carries the Korven, this word and the Korv-walker, and has no lexicon entry. uu clipped."},
+ {id:"rc-korvuun-en", v:"Korvuun-en", ipa:"/k\u0254rv\u028an\u02c8\u025bn/", re:"kawr-voon-ehn", m:"First Maker. Single seat at the top of the order, and one of the four voices on the Sevhar.", roots:"Korvuun + en (one).", src:"Korven \u2014 Tiers; the Sevhar \u2014 The Four Voices"}
+]},
+
+{id:"rank-l", name:"Ranks \u2014 the Leadership", note:"The civic pillar is flat beneath one tier, and that tier has the only Valkry rank-word in it.", items:[
+ {id:"rl-tharen", v:"Tharen", ipa:"/\u03b8a\u02c8r\u025bn/", re:"thah-rehn", m:"sector-governor. Responsible for one sector's civil administration, resources, infrastructure and diplomacy.", src:"Leadership \u2014 Structure; Ranks"}
+]},
+
+{id:"names", name:"Peoples, Orders & Bodies", note:"Proper nouns in use across the bible.", items:[
+ {id:"nm-velakhar", v:"Velakhar", ipa:"/v\u025bla\u02c8xar/", re:"veh-lah-khahr", m:"the frontier civilization itself \u2014 their own internal name for themselves.", src:"the Velakhar \u2014 Overview", note:"The bible gives no etymology. They name themselves Vaeleth khar, kin of the Quiet, and do not know their tongue or their name descends from House Valkar."},
+ {id:"nm-valkry", v:"Valkry", ipa:"/val\u02c8kr\u026a/", re:"vahl-krih", m:"the language. A worn descendant of the old tongue of House Valkar, braided with the languages of the peoples the Velakhar absorbed, hardened by war, topped by a thin sacred register.", src:"Valkry \u2014 What It Is", w:"The name of the language ends on a vowel, which its own first coining rule forbids content words to do, and it is not a personal or world name.", u:"Stress placed final by the rule. Initial stress would be equally readable from the spelling alone."},
+ {id:"nm-vaeltharn", v:"Vaeltharn", ipa:"/v\u00e6l\u02c8\u03b8arn/", re:"val-thahrn", m:"the Temple \u2014 the priesthood of the Quiet Lord.", src:"the Vaeltharn \u2014 Overview", note:"Built on vael, but the bible does not spell the compound out."},
+ {id:"nm-marthar", v:"Marthar", ipa:"/mar\u02c8\u03b8ar/", re:"mahr-thahr", m:"the army \u2014 the Velakhar's military order. The same word as the line-fortress.", roots:"marth (the line) + thar (held ground).", src:"the Marthar \u2014 Overview; Valkry \u2014 Lexicon"},
+ {id:"nm-kharvurn", v:"Kharvurn", ipa:"/xar\u02c8v\u028arn/", re:"khahr-voorn", m:"the fleet \u2014 the dark-host, the host gathered in the void.", roots:"khar (host) + vurn (dark), from the bible's own gloss.", src:"the Kharvurn \u2014 Overview"},
+ {id:"nm-korven", v:"Korven", ipa:"/k\u0254r\u02c8v\u025bn/", re:"kawr-vehn", m:"the makers \u2014 the forge pillar, the Velakhar's engineers and intelligentsia.", src:"the Korven \u2014 Overview"},
+ {id:"nm-sevhar", v:"Sevhar", ipa:"/s\u025bv\u02c8har/", re:"sev-hahr", m:"the ruling council and executive \u2014 the four pillar-heads who decide, enforce and implement.", roots:"sev- (the bound form of vesh) + -har (the worn bound form of khar), by the shape of the word.", src:"the Sevhar \u2014 Overview; Valkry \u2014 Grammar: The Doublets, Named", u:"The seam vh is not in the consonant inventory; read as v then h. It could as easily be read /s\u025b\u02c8var/. The bible names the two bound forms but does not state that this word is built from them.", w:"The same spelling also names the Marthar's discipline-resync pulse, which has nothing to do with the council."},
+ {id:"nm-dukhar", v:"Dukhar", ipa:"/d\u028a\u02c8xar/", re:"doo-khahr", m:"the senate of the peoples. Every law must clear it at sixty per cent.", r:"plain", roots:"du (plural) + khar (a people).", src:"the Dukhar \u2014 Overview"},
+ {id:"nm-lan-kar", v:"Lan-kar", ipa:"/lan\u02c8kar/", re:"lahn-kahr", m:"one of the Nine \u2014 the demigod-tier commanders at the head of the nine Orders.", roots:"lan (nine) + kar (one, soldier), by the shape of the word.", src:"the Lan-kary \u2014 The Two Tiers", u:"The bible does not state this derivation; the parts are both in the lexicon."},
+ {id:"nm-lan-kary", v:"Lan-kary", ipa:"/lanka\u02c8r\u026a/", re:"lahn-kah-rih", m:"the augmented elite as a body \u2014 the umbrella order, with the nine Orders as its branches. Outside the rank ladder entirely: not ranked but consecrated. Hollowness (huln) is what the augmentation does to them, not what they are called.", src:"the Lan-kary \u2014 Overview; Valkry \u2014 Ranks", w:"Ends on a vowel, against the coining rule, and is not a personal or world name."},
+ {id:"nm-drennvar", v:"Drennvar", ipa:"/dr\u025bn\u02c8var/", re:"drehn-vahr", m:"the Korven's vault division on Therrad, where the order's most secret work is done. Masters are selected for life.", roots:"drenn- (the bound form of dren) + -var.", src:"the Korven \u2014 The Two Classified Divisions", u:"-var is one of the four ghost roots and has no source at all in the bible."},
+ {id:"nm-tharven", v:"Tharven", ipa:"/\u03b8ar\u02c8v\u025bn/", re:"thahr-vehn", m:"the Outer Forges \u2014 the isolated-world division, where captured alien tech and the dangerous work is handled.", src:"the Korven \u2014 The Two Classified Divisions"}
+]},
+
+{id:"places", name:"Places", note:"Place-names in Velakhar space. Absorbed world-names are substrate ground: they keep the shapes their own peoples gave them and are not bound by the content-word rules.", items:[
+ {id:"pl-soren-en", v:"Soren-en", ipa:"/s\u0254r\u025bn\u02c8\u025bn/", re:"saw-rehn-ehn", m:"the capital megastructure between two dying red giants, and the system around it. The Sevhar, the Leadership offices and the Dukhar sit in its waist.", src:"Soren-en System \u2014 Overview", u:"Read as a hyphen compound with the stress on the last element. No etymology is given, though the second element is spelled like en, one."},
+ {id:"pl-therrad", v:"Therrad", ipa:"/\u03b8\u025b\u02c8rad/", re:"theh-rahd", m:"the habitable planet of the Soren-en system. Marthar HQ, Korven head command, the Drennvar vault, and the Fall.", src:"Soren-en System \u2014 Therrad", u:"rr is not in the consonant inventory. Read as a longer trill."},
+ {id:"pl-halven", v:"Halven", ipa:"/hal\u02c8v\u025bn/", re:"hahl-vehn", m:"the holy planet. Ground of the founding miracle, seat of the Drevathar, residence of the Halvethun.", src:"the Vaeltharn \u2014 Structure"},
+ {id:"pl-ossarai-vhen", v:"Ossarai-Vhen", ipa:"/\u0254sa\u02c8raj\u02cc\u02c8v\u025bn/", re:"aw-sah-rye-vehn", m:"the world of Ossarai, in the uncharted alien sector. The bible's own worked example of the classifier.", roots:"Ossarai (the world's own name) + vhen (a settled world).", src:"Valkry \u2014 Grammar: Taking In a World; Ossarai-Vhen \u2014 Overview", u:"Only the second element is bound by Valkry. Ossarai is substrate ground and keeps its glide; the one piece of Valkry most outsiders learn first."}
+]},
+
+{id:"ships", name:"Ship Classes & Machines", note:"Valkry words that have become Korven and Kharvurn hardware designations.", items:[
+ {id:"sh-nothkar", v:"Nothkar", ipa:"/n\u0254\u03b8\u02c8kar/", re:"nawth-kahr", m:"patrol corvette class, 100 to 200 metres. The smallest FTL-capable warship.", roots:"noth (night) + kar.", src:"Kharvurn \u2014 Ship Classes", u:"The compound parts are lexicon words; the bible does not gloss the name."},
+ {id:"sh-torvurn", v:"Torvurn", ipa:"/t\u0254r\u02c8v\u028arn/", re:"tawr-voorn", m:"frigate class, 300 to 500 metres.", roots:"tor (a grave) + vurn (dark), by the shape of the word.", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {id:"sh-ethvurn", v:"Ethvurn", ipa:"/\u025b\u03b8\u02c8v\u028arn/", re:"ehth-voorn", m:"cruiser class, 600 to 1000 metres. The fleet's workhorses.", roots:"eth (the held breath) + vurn.", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {id:"sh-veshvurn", v:"Veshvurn", ipa:"/v\u025b\u0283\u02c8v\u028arn/", re:"vesh-voorn", m:"capital ship class, 1200 to 2000 metres. The Kharvurn's signature class; each one permanently named.", roots:"vesh (to keep watch) + vurn.", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {id:"sh-tharvurn", v:"Tharvurn", ipa:"/\u03b8ar\u02c8v\u028arn/", re:"thahr-voorn", m:"dreadnought class, 2500 to 4000 metres. Six to twelve across all sectors, each a strategic asset.", roots:"thar (held ground) + vurn.", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {id:"sh-kharthar", v:"Kharthar", ipa:"/xar\u02c8\u03b8ar/", re:"khahr-thahr", m:"carrier class, 1500 to 2500 metres. Built to transport, launch and recover auxiliary craft.", roots:"khar (host) + thar (held ground).", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {id:"sh-nothvurn", v:"Nothvurn", ipa:"/n\u0254\u03b8\u02c8v\u028arn/", re:"nawth-voorn", m:"small-mission craft \u2014 rare small FTL ships for couriers, scouts and diplomatic work.", roots:"noth (night) + vurn (dark).", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {id:"sh-drevhar", v:"Drevhar", ipa:"/dr\u025b\u02c8var/", re:"dreh-vahr", m:"small reconnaissance drone, carried by squad scouts. Dumb by doctrine \u2014 does what it is told and returns.", roots:"drev- (a ghost root) + -har, the worn bound form of khar.", src:"Marthar \u2014 Tech; Valkry \u2014 Grammar: The Doublets, Named", u:"vh is not in the consonant inventory. Read as plain /v/; /dr\u025bv\u02c8har/ is equally available."},
+ {id:"sh-vesh-walker", v:"Vesh-walker", ipa:"/\u02c8v\u025b\u0283\u02ccw\u0254\u02d0k\u0259r/", re:"vesh-wawker", m:"dog-sized quadruped Korv-walker that accompanies a line squad \u2014 sensors, support fire, ammunition, casualty rigs.", roots:"vesh (to keep watch) + the Standard word walker.", src:"Marthar \u2014 Tech", u:"A hybrid. Only the first element is Valkry; the second is Imperial Standard and keeps its English sound."},
+ {id:"sh-korv-walker", v:"Korv-walker", ipa:"/\u02c8k\u0254rv\u02ccw\u0254\u02d0k\u0259r/", re:"kawrv-wawker", m:"bipedal and quadrupedal combat frames, from squad support units up to house-sized battlefield machines.", roots:"Korv- (Korven) + the Standard word walker.", src:"Marthar \u2014 Tech", u:"A hybrid, as above."}
+]},
+
+{id:"phrases", name:"Set Phrases & Sentences", note:"Connected speech. Word order is verb-final \u2014 subject, object, verb \u2014 so meaning lands on the last hard word, and the sentence ends on a stressed beat. Turn the speed down and listen for where each line stops.", items:[
+ {id:"ph-vesh", p:1, v:"Vesh.", ipa:"/\u02c8v\u025b\u0283/", re:"vesh", m:"I stand. I watch. Used as: understood, I'm on it. The native acknowledgement; the Standard equivalent is Held. Subject dropped.", src:"Valkry \u2014 Set Phrases; Oaths, Greetings & Cant"},
+ {id:"ph-vesh-ka", p:1, v:"Vesh ka?", ipa:"/\u02c8v\u025b\u0283 ka/", re:"vesh kah", m:"Standing? Are you all right? The everyday greeting, and Vesh. is its answer. Greeting and acknowledgement are one system.", src:"Valkry \u2014 Oaths, Greetings & Cant"},
+ {id:"ph-vael-na-vesh", p:1, v:"Vael na vesh.", ipa:"/v\u00e6l na \u02c8v\u025b\u0283/", re:"val nah vesh", m:"The Quiet is watching. The high greeting, built as the mirror of the parting blessing. The answer is Du\u2019 vesh.", src:"Valkry \u2014 Oaths, Greetings & Cant"},
+ {id:"ph-vael-to-vesh", p:1, v:"Vael to vesh.", ipa:"/v\u00e6l t\u0254 \u02c8v\u025b\u0283/", re:"val taw vesh", m:"May the Quiet keep watch over you. The parting blessing.", src:"Valkry \u2014 Set Phrases"},
+ {id:"ph-du-vesh", p:1, v:"Du\u2019 vesh.", ipa:"/d\u028a\u0294 \u02c8v\u025b\u0283/", re:"doo vesh", m:"We stand. The reply to both the blessing and the high greeting: and I'll keep my own watch.", src:"Valkry \u2014 Set Phrases; Oaths, Greetings & Cant"},
+ {id:"ph-sho-vad", p:1, v:"Sho vad.", ipa:"/\u0283\u0254 \u02c8vad/", re:"shaw vahd", m:"Until you come again. An ordinary parting between kin, for when the blessing is too heavy.", src:"Valkry \u2014 Oaths, Greetings & Cant"},
+ {id:"ph-ve-gan", p:1, v:"Ve\u2019 gan.", ipa:"/v\u025b\u0294 \u02c8\u0261an/", re:"veh gahn", m:"I swear. The creed gives du\u2019 gan for the many; this is the one man's oath.", src:"Valkry \u2014 Oaths, Greetings & Cant"},
+ {id:"ph-creed", p:1, v:"Du\u2019 gan, du\u2019 vesh, du\u2019 korth.", ipa:"/d\u028a\u0294 \u02c8\u0261an \u00b7 d\u028a\u0294 \u02c8v\u025b\u0283 \u00b7 d\u028a\u0294 \u02c8k\u0254r\u03b8/", re:"doo gahn, doo vesh, doo kawrth", m:"We swear, we watch, we burn. The creed-triad.", src:"Valkry \u2014 Set Phrases"},
+ {id:"ph-du-marth-vesh", p:1, v:"Du\u2019 marth vesh.", ipa:"/d\u028a\u0294 mar\u03b8 \u02c8v\u025b\u0283/", re:"doo mahrth vesh", m:"We the line guard. The bible's worked example of verb-final order.", src:"Valkry \u2014 Grammar"},
+ {id:"ph-to-na-drath-ka", p:1, v:"To na drath ka?", ipa:"/t\u0254 na \u02c8dra\u03b8 ka/", re:"taw nah drahth kah", m:"Are you breaking? The question particle sits last, after the verb.", src:"Valkry \u2014 Grammar", w:"The one sentence shape that cannot end on the hard stressed beat, because ka follows the verb and ends on a vowel."},
+ {id:"ph-nhar-to-vesh", p:1, v:"Nhar to vesh.", ipa:"/n\u0325ar t\u0254 \u02c8v\u025b\u0283/", re:"nhahr taw vesh", m:"May the enemy keep watch over you. The blessing with one word changed. The worst thing one Velakhar can say to another, and it is never said twice.", src:"Valkry \u2014 Oaths, Greetings & Cant"},
+ {id:"ph-sho-drath", p:1, v:"Sho drath.", ipa:"/\u0283\u0254 \u02c8dra\u03b8/", re:"shaw drahth", m:"You will break. Subject dropped, as in Vesh.", src:"Valkry \u2014 Oaths, Greetings & Cant"},
+ {id:"ph-ordren", p:1, v:"Ordren!", ipa:"/\u0254r\u02c8dr\u025bn/", re:"awr-drehn", m:"Thrown at a person: one of the risen the Quiet did not take.", src:"Valkry \u2014 Oaths, Greetings & Cant"},
+ {id:"ph-du-vael", p:1, v:"Du\u2019 vael.", ipa:"/d\u028a\u0294 \u02c8v\u00e6l/", re:"doo val", m:"We are the Quiet. The carved register: two nouns together with no verb between them, read as an equation.", src:"Valkry \u2014 Grammar: The Carved Register"},
+ {id:"ph-du-vael-du-vesh", p:1, v:"DU VAEL, DU VESH", ipa:"/d\u028a \u02c8v\u00e6l \u00b7 d\u028a \u02c8v\u025b\u0283/", re:"doo val, doo vesh", m:"We are the Quiet, we are the watch. Cut into the cliff at the base of the left statue at the Fall, on Therrad.", src:"Marthar \u2014 The Fall; Valkry \u2014 Grammar: The Carved Register", note:"The carved hand drops the apostrophe, which is why the Fall reads DU VAEL and not DU\u2019 VAEL."},
+ {id:"ph-du-dren-du-sevh", p:1, v:"DU DREN, DU SEVH", ipa:"/d\u028a dr\u025bn \u00b7 d\u028a \u02c8s\u025bv/", re:"doo drehn, doo sev", m:"We are the dead, we are the kept. The right statue at the Fall. The two inscriptions are halves of one creed.", src:"Marthar \u2014 The Fall; Valkry \u2014 Grammar: The Carved Register"},
+ {id:"ph-vaeleth-khar", p:1, v:"Vaeleth khar", ipa:"/v\u00e6\u02c8l\u025b\u03b8 \u02c8xar/", re:"va-lehth khahr", m:"Kin of the Quiet. How the Velakhar name themselves.", r:"high", src:"Valkry \u2014 Grammar: High-Register Ending"},
+ {id:"ph-du-kar", p:1, v:"du kar", ipa:"/d\u028a \u02c8kar/", re:"doo kahr", m:"soldiers. The plural particle before the noun; the noun itself does not change shape.", src:"Valkry \u2014 Grammar: Plural"},
+ {id:"ph-ve-korth", p:1, v:"ve korth", ipa:"/v\u025b \u02c8k\u0254r\u03b8/", re:"veh kawrth", m:"burned. Past particle before the verb.", src:"Valkry \u2014 Grammar: Tense"},
+ {id:"ph-na-korth", p:1, v:"na korth", ipa:"/na \u02c8k\u0254r\u03b8/", re:"nah kawrth", m:"burning. Now, ongoing.", src:"Valkry \u2014 Grammar: Tense"},
+ {id:"ph-sho-korth", p:1, v:"sho korth", ipa:"/\u0283\u0254 \u02c8k\u0254r\u03b8/", re:"shaw kawrth", m:"will burn. Future, not-yet.", src:"Valkry \u2014 Grammar: Tense"},
+ {id:"ph-nu-korth", p:1, v:"nu korth", ipa:"/n\u028a \u02c8k\u0254r\u03b8/", re:"noo kawrth", m:"does not burn, will not burn. Negation before the verb.", src:"Valkry \u2014 Grammar: Negation"},
+ {id:"ph-ve-dren", p:1, v:"ve dren", ipa:"/v\u025b \u02c8dr\u025bn/", re:"veh drehn", m:"died. The noun for the dead, used as a verb, with no change of shape.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"ph-sho-dren", p:1, v:"sho dren", ipa:"/\u0283\u0254 \u02c8dr\u025bn/", re:"shaw drehn", m:"will die.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"ph-nu-dren", p:1, v:"nu dren", ipa:"/n\u028a \u02c8dr\u025bn/", re:"noo drehn", m:"does not die.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"ph-ve-drok", p:1, v:"ve drok", ipa:"/v\u025b \u02c8dr\u0254k/", re:"veh drawk", m:"went.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"ph-sho-drok", p:1, v:"sho drok", ipa:"/\u0283\u0254 \u02c8dr\u0254k/", re:"shaw drawk", m:"will go.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {id:"ph-held-sev", p:1, v:"Held, Sev.", ipa:"/h\u025bld \u02c8s\u025bv/", re:"held sev", m:"The cant form of Held, Sergeant \u2014 Imperial Standard with the Valkry address carried into it. How a squad answers its Sevkar.", src:"Valkry \u2014 Ranks", u:"A code-switch, not a Valkry sentence. Only Sev is Valkry."}
+]}
+];
+
+var REGLABEL = {sacred:"Sacred", high:"High \u2014 Valkar-descended", plain:"Plain / everyday", none:"Register not assigned in the bible"};
+
+var BY_ID = {};
+DATA.forEach(function(g){ g.items.forEach(function(it){ it.g = g.id; BY_ID[it.id] = it; }); });
+function L(id){ return BY_ID[id] || {id:id, v:"", ipa:"", re:"", m:""}; }
+
+
+/* ============================================================================
+   THE PHRASEBOOK, BY SITUATION.
+   ref = the lexicon id, which carries the spelling, IPA, respelling and audio.
+   lit = what the words literally are. m = what a Velakhar hears.
+   when = the moment it is said.
+   ========================================================================== */
+var BOOK = [
+{s:"Greeting someone", items:[
+  {ref:"ph-vesh-ka", lit:"watch \u2014 question", m:"Standing? Are you all right?",
+   when:"The everyday greeting, between anyone. It is the same word as the acknowledgement, so greeting and answering are one system: you are asked whether you are still standing, and you say that you are."},
+  {ref:"ph-vesh", lit:"watch", m:"I stand. I am all right.",
+   when:"The answer to Vesh ka? The subject is dropped, as it usually is in the short forms."},
+  {ref:"ph-vael-na-vesh", lit:"Quiet \u2014 now \u2014 watch", m:"The Quiet is watching.",
+   when:"The high greeting, built as the mirror of the parting blessing. In the Temple, on formal ground, or where the moment deserves the weight."},
+  {ref:"ph-du-vesh", lit:"we \u2014 watch", m:"We stand. And I will keep my own watch.",
+   when:"The answer to the high greeting, and the same answer the parting blessing takes."}
+]},
+{s:"Taking an order, acknowledging", items:[
+  {ref:"ph-vesh", lit:"watch", m:"Understood. I am on it.",
+   when:"The native acknowledgement. A Velakhar says this where an Imperial soldier would say Held. It is the single most useful word in the language."},
+  {ref:"ph-held-sev", lit:"(Standard) Held \u2014 Sev", m:"Held, Sergeant.",
+   when:"How a squad answers its Sevkar. A code-switch: only Sev is Valkry. Never to a Sevthuun, who is addressed by the full title."},
+  {ref:"ph-du-vesh", lit:"we \u2014 watch", m:"We stand. The squad has it.",
+   when:"Answering for more than yourself."}
+]},
+{s:"Swearing an oath", items:[
+  {ref:"ph-ve-gan", lit:"I \u2014 swear", m:"I swear.",
+   when:"The one man's oath. The creed gives the plural; this is what a single soldier says."},
+  {ref:"ph-creed", lit:"we \u2014 swear, we \u2014 watch, we \u2014 burn", m:"We swear, we watch, we burn.",
+   when:"The creed-triad. Said together, by a body of people. The three verbs are the whole of the order's duty in nine syllables."},
+  {ref:"ph-vaeleth-khar", lit:"Quiet-of \u2014 kin", m:"Kin of the Quiet.",
+   when:"How the Velakhar name themselves. High register \u2014 the old genitive on the oldest word in the language."},
+  {ref:"w-gan", lit:"blood; to swear", m:"blood, and the swearing of it",
+   when:"One word for both. To swear is to give blood; the language does not separate them."}
+]},
+{s:"Parting", items:[
+  {ref:"ph-vael-to-vesh", lit:"Quiet \u2014 you \u2014 watch", m:"May the Quiet keep watch over you.",
+   when:"The parting blessing. Said when the parting matters \u2014 before a deployment, at a gate, when you may not see them again."},
+  {ref:"ph-du-vesh", lit:"we \u2014 watch", m:"We stand. And I will keep my own watch.",
+   when:"The answer. Never leave the blessing unanswered."},
+  {ref:"ph-sho-vad", lit:"not-yet \u2014 come", m:"Until you come again.",
+   when:"An ordinary parting between kin, for when the blessing is too heavy. The everyday goodbye."}
+]},
+{s:"Speaking of the dead", items:[
+  {ref:"w-dren", lit:"the dead", m:"the dead; a corpse",
+   when:"The high word. It is also the verb: ve dren, he died."},
+  {ref:"ph-ve-dren", lit:"past \u2014 die", m:"died",
+   when:"The language gives death no separate verb. You say the dead, in the past."},
+  {ref:"w-drenkhar", lit:"dead \u2014 kin", m:"one's own dead",
+   when:"The family dead a soldier carries and recites. Not the dead in general \u2014 yours."},
+  {ref:"v-korth", lit:"to burn", m:"to burn; the pyre-rite",
+   when:"The rite itself, and the third verb of the creed. Du\u2019 korth is a promise about what will be done with you."},
+  {ref:"w-ordren", lit:"the risen dead", m:"the dead the Quiet did not take",
+   when:"Said of a body walking. Not a metaphor, and not an insult when it is true."},
+  {ref:"v-sekh", lit:"to silence", m:"to put down the risen dead",
+   when:"What is done to an ordren. The Acolytes perform the rite."},
+  {ref:"ph-du-dren-du-sevh", lit:"we \u2014 dead, we \u2014 kept", m:"We are the dead, we are the kept.",
+   when:"Carved at the base of the right statue at the Fall. The carved register: no verb, read as an equation, and the apostrophe dropped by the carving hand."},
+  {ref:"w-drenvhen", lit:"dead \u2014 world", m:"a dead world",
+   when:"One the order lost, or that died before they came."}
+]},
+{s:"Insulting someone", items:[
+  {ref:"ph-ordren", lit:"risen dead", m:"You are one of the risen the Quiet did not take.",
+   when:"Thrown at a living person. The worst thing you can call someone who is still breathing."},
+  {ref:"w-gandrath", lit:"swear \u2014 break", m:"oath-breaker",
+   when:"A name, not an exclamation. It sticks to the person afterwards."},
+  {ref:"ph-sho-drath", lit:"not-yet \u2014 break", m:"You will break.",
+   when:"Said to someone's face before a fight. Subject dropped, as in Vesh. It is a prediction, which is what makes it cruel."},
+  {ref:"w-nugan", lit:"not \u2014 blood", m:"the un-bled, the un-sworn",
+   when:"Soldiers' cant for a green recruit. Dismissive but not vicious."},
+  {ref:"w-drenvad", lit:"dead \u2014 come", m:"the coming-dead; the next name on the cloth",
+   when:"What a Drennar calls a Veln when he is not being kind. Worse than nugan."},
+  {ref:"ph-nhar-to-vesh", lit:"enemy \u2014 you \u2014 watch", m:"May the enemy keep watch over you.",
+   when:"The blessing with one word changed. The worst thing one Velakhar can say to another, and it is never said twice."}
+]},
+{s:"Asking after someone", items:[
+  {ref:"ph-vesh-ka", lit:"watch \u2014 question", m:"Are you all right?",
+   when:"The everyday check. ka always comes last."},
+  {ref:"ph-to-na-drath-ka", lit:"you \u2014 now \u2014 break \u2014 question", m:"Are you breaking?",
+   when:"Asked of someone losing the Quiet. Panic has a verb of its own, and this is how you ask whether it has started."},
+  {ref:"v-drath", lit:"to break", m:"to lose the Quiet; to panic",
+   when:"Not breakage of an object. Breakage of a person."}
+]},
+{s:"Speaking of worlds and places", items:[
+  {ref:"w-vhen", lit:"a world", m:"an inhabited, settled world",
+   when:"Also the classifier. A world keeps its own name and Valkry adds -Vhen."},
+  {ref:"pl-ossarai-vhen", lit:"Ossarai \u2014 world", m:"the world of Ossarai",
+   when:"How the language absorbs a place without translating it. The one piece of Valkry most outsiders learn first."},
+  {ref:"w-nharvhen", lit:"enemy \u2014 world", m:"a world the enemy holds",
+   when:"Operational speech."},
+  {ref:"w-dekhnoth", lit:"ten \u2014 night", m:"a ten-night",
+   when:"The soldier's reckoning period. You count your tour in these."}
+]},
+{s:"Rank and address", items:[
+  {ref:"rm-sev", lit:"watch (bound form)", m:"Sarge",
+   when:"How you address a Sevkar, and a Sevvurn in the fleet. Never a Sevthuun."},
+  {ref:"rm-sevthuun", lit:"watch \u2014 lord", m:"Captain",
+   when:"Always by the full title. Shortening it to Sev collapses the rank distinction, and everyone will hear it."},
+  {ref:"rv-vaelkar", lit:"Quiet \u2014 one", m:"the keeper of the Quiet",
+   when:"A posting's commander-priest. Beside the ladder, not in it."},
+  {ref:"rm-drennar", lit:"dead \u2014 one (worn)", m:"the one who has stood among the dead",
+   when:"Not a command rank. Five years at the front and still standing."}
+]},
+{s:"Prayer and the holy name", items:[
+  {ref:"s-vael", lit:"the Quiet", m:"the Quiet; sacred silence",
+   when:"What a layman says. You stop the holy name here, out of reverence and the instinct never to sing."},
+  {ref:"s-vaelthuun", lit:"Quiet \u2014 lord", m:"the Quiet Lord",
+   when:"Priesthood only, in prayer only. The letters run through the ordinary rank words clipped; here the vowel is held and sung. Holding it without sanction is the heresy."},
+  {ref:"ph-du-vael", lit:"we \u2014 Quiet", m:"We are the Quiet.",
+   when:"The carved register, used in the oldest liturgy. Two nouns, no verb, read as an equation. Spoken Valkry does not do this."}
+]}
+];
+
+/* ============================================================================
+   PRACTICE EXCHANGES. Every line used here is one the bible records.
+   Where the bible states the pair outright, pair:"attested" says so.
+   ========================================================================== */
+var TALK = [
+ {id:"x-vesh-ka", scene:"A soldier you have not seen since the last rotation stops beside you on the line.",
+  ask:"ph-vesh-ka", right:"ph-vesh", wrong:["ph-vael-to-vesh","ph-ve-gan","ph-sho-drath"],
+  pair:"attested",
+  why:"Vesh ka? is the everyday greeting and Vesh. is its answer. Greeting and acknowledgement are one system in Valkry: you are asked whether you are still standing, and you say that you are."},
+ {id:"x-vael-to-vesh", scene:"Your squad is shipping out. The Vaelkar meets you at the gate and gives you the blessing.",
+  ask:"ph-vael-to-vesh", right:"ph-du-vesh", wrong:["ph-vesh-ka","ph-sho-vad","ph-creed"],
+  pair:"attested",
+  why:"The bible gives Du\u2019 vesh. as the reply to Vael to vesh. You do not simply accept the blessing \u2014 you answer that you will keep your own watch."},
+ {id:"x-vael-na-vesh", scene:"You come into a Temple hall. The priest at the door speaks first.",
+  ask:"ph-vael-na-vesh", right:"ph-du-vesh", wrong:["ph-vesh","ph-vael-to-vesh","ph-du-marth-vesh"],
+  pair:"attested",
+  why:"Vael na vesh. is the high greeting and the bible gives Du\u2019 vesh. as its answer \u2014 the same answer the parting blessing takes. Vesh. alone is too flat for the register."},
+ {id:"x-sevkar", scene:"Your Sevkar gives the squad a task and looks at you.",
+  ask:null, askText:"Hold the relay.", askLang:"Imperial Standard",
+  right:"ph-held-sev", wrong:["ph-du-vesh","ph-vael-to-vesh","ph-ve-gan"],
+  why:"Held, Sev is the cant form of Held, Sergeant \u2014 Standard with the Valkry address carried into it, and how a squad answers its Sevkar. Vesh. alone would be the native acknowledgement, but the bible gives this as the form used to a sergeant by name."},
+ {id:"x-ack", scene:"Among kin, off duty, someone asks you to see to something.",
+  ask:null, askText:"See to it.", askLang:"Imperial Standard",
+  right:"ph-vesh", wrong:["ph-sho-vad","ph-du-kar","ph-ordren"],
+  why:"Vesh. \u2014 I stand, I watch \u2014 is the native acknowledgement, the Standard equivalent of Held. The subject is dropped."},
+ {id:"x-part-kin", scene:"You are leaving your brother's house. Nobody is going to war today.",
+  ask:null, askText:"An ordinary parting between kin, where the blessing would be too heavy.", askLang:"the situation",
+  right:"ph-sho-vad", wrong:["ph-vael-to-vesh","ph-nhar-to-vesh","ph-creed"],
+  why:"Sho vad. \u2014 until you come again \u2014 is exactly the parting the bible marks for when the blessing is too heavy. Vael to vesh. is not wrong, but it is the weight you keep for a gate you may not come back through."},
+ {id:"x-oath-one", scene:"You are sworn in alone, in front of one witness.",
+  ask:null, askText:"Swear.", askLang:"Imperial Standard",
+  right:"ph-ve-gan", wrong:["ph-creed","ph-du-vesh","ph-vaeleth-khar"],
+  why:"Ve\u2019 gan. is the one man's oath. The creed-triad Du\u2019 gan, du\u2019 vesh, du\u2019 korth. is the plural, said by a body of people together."},
+ {id:"x-oath-many", scene:"The whole company is on its feet. The Vaelkar waits.",
+  ask:null, askText:"The order swears together.", askLang:"the situation",
+  right:"ph-creed", wrong:["ph-ve-gan","ph-du-marth-vesh","ph-du-vesh"],
+  why:"The creed-triad is what a body of people says together \u2014 we swear, we watch, we burn. Ve\u2019 gan. is the single man's oath and would be wrong in a crowd."},
+ {id:"x-ordren", scene:"A body on the floor of the compartment stands up.",
+  ask:null, askText:"You shout one word.", askLang:"the situation",
+  right:"ph-ordren", wrong:["ph-sho-drath","ph-vesh","ph-sho-vad"],
+  why:"Ordren! \u2014 one of the risen the Quiet did not take. It is also thrown at a living person as the worst insult in the language, but here it is simply true."},
+ {id:"x-drath", scene:"A Veln beside you has stopped answering and his hands are not steady.",
+  ask:null, askText:"You ask him whether it has started.", askLang:"the situation",
+  right:"ph-to-na-drath-ka", wrong:["ph-vesh-ka","ph-sho-drath","ph-nhar-to-vesh"],
+  why:"To na drath ka? \u2014 are you breaking? \u2014 asks about the thing itself, with na for the ongoing present and ka last. Sho drath. says you will break, which is an insult thrown at an enemy, not a question put to a frightened man."},
+ {id:"x-worst", scene:"A man has broken his oath and left the squad short. You will not speak to him again after this.",
+  ask:null, askText:"Which line is never said twice?", askLang:"the situation",
+  right:"ph-nhar-to-vesh", wrong:["ph-sho-drath","ph-ordren","ph-vael-to-vesh"],
+  why:"Nhar to vesh. \u2014 may the enemy keep watch over you. The blessing with one word changed. The bible marks it as the worst thing one Velakhar can say to another, and says it is never said twice."},
+ {id:"x-carved", scene:"You are standing in the basin at the Fall, reading the left statue.",
+  ask:null, askText:"What is cut into the cliff?", askLang:"the situation",
+  right:"ph-du-vael-du-vesh", wrong:["ph-du-dren-du-sevh","ph-creed","ph-vaeleth-khar"],
+  why:"The left statue reads DU VAEL, DU VESH \u2014 we are the Quiet, we are the watch. The right one reads DU DREN, DU SEVH. Two halves of one creed on two identical sentinels. The carved hand drops the apostrophe."},
+ {id:"x-selfname", scene:"An Imperial asks what your people call themselves, in your own tongue.",
+  ask:null, askText:"What do you call yourselves?", askLang:"Imperial Standard",
+  right:"ph-vaeleth-khar", wrong:["ph-du-kar","ph-du-marth-vesh","ph-creed"],
+  why:"Vaeleth khar \u2014 kin of the Quiet. The high genitive -eth on the oldest word in the language, which is why it sounds the way it does."}
+];
+
+/* ============================================================================
+   SENTENCE-BUILDING. Every target is a sentence the bible writes out.
+   tok = the tokens in the correct order; extra = attested decoy words.
+   ========================================================================== */
+var BUILD = [
+ {id:"b-du-marth-vesh", en:"We the line guard.", ref:"ph-du-marth-vesh",
+  tok:["Du\u2019","marth","vesh"], extra:["ka","nu"],
+  why:"Verb-final. Subject, then object, then the verb \u2014 and the meaning lands on the last hard word."},
+ {id:"b-du-kar", en:"soldiers", ref:"ph-du-kar", tok:["du","kar"], extra:["du\u2019","ka"],
+  why:"The plural particle du goes before the noun. The noun itself does not change shape."},
+ {id:"b-ve-korth", en:"burned", ref:"ph-ve-korth", tok:["ve","korth"], extra:["na","sho","ka"],
+  why:"Tense is a particle before the verb: ve past, na now, sho not-yet."},
+ {id:"b-na-korth", en:"burning", ref:"ph-na-korth", tok:["na","korth"], extra:["ve","nu"],
+  why:"na marks the ongoing present."},
+ {id:"b-sho-korth", en:"will burn", ref:"ph-sho-korth", tok:["sho","korth"], extra:["ve","ka"],
+  why:"sho marks the not-yet."},
+ {id:"b-nu-korth", en:"does not burn", ref:"ph-nu-korth", tok:["nu","korth"], extra:["ve","ka"],
+  why:"nu negates, and like the tense particles it sits before the verb."},
+ {id:"b-to-na-drath-ka", en:"Are you breaking?", ref:"ph-to-na-drath-ka",
+  tok:["To","na","drath","ka"], extra:["nu","sho"],
+  why:"The one particle that comes last is ka. Everything else leans forward onto the verb; the question marker closes the sentence."},
+ {id:"b-ve-dren", en:"died", ref:"ph-ve-dren", tok:["ve","dren"], extra:["sho","nu"],
+  why:"No separate verb for dying. The noun for the dead takes the tense particle and does not change shape."},
+ {id:"b-sho-dren", en:"will die", ref:"ph-sho-dren", tok:["sho","dren"], extra:["ve","nu"],
+  why:"Same word, different particle."},
+ {id:"b-nu-dren", en:"does not die", ref:"ph-nu-dren", tok:["nu","dren"], extra:["ve","ka"],
+  why:"Same word again, negated."},
+ {id:"b-ve-drok", en:"went", ref:"ph-ve-drok", tok:["ve","drok"], extra:["sho","vad"],
+  why:"drok is to go, and it pairs with vad as come pairs with go."},
+ {id:"b-sho-drok", en:"will go", ref:"ph-sho-drok", tok:["sho","drok"], extra:["ve","vad"],
+  why:"The future of the same verb."},
+ {id:"b-sho-vad", en:"Until you come again.", ref:"ph-sho-vad", tok:["Sho","vad"], extra:["ve","drok"],
+  why:"The not-yet particle on to come. The everyday parting between kin."},
+ {id:"b-ve-gan", en:"I swear.", ref:"ph-ve-gan", tok:["Ve\u2019","gan"], extra:["ve","du\u2019"],
+  why:"ve\u2019 with the glottal stop is the pronoun I. ve without it is the past particle. Only the catch in the voice separates them."},
+ {id:"b-du-vesh", en:"We stand.", ref:"ph-du-vesh", tok:["Du\u2019","vesh"], extra:["du","to"],
+  why:"du\u2019 with the glottal stop is we. du without it is the plural particle."},
+ {id:"b-vael-to-vesh", en:"May the Quiet keep watch over you.", ref:"ph-vael-to-vesh",
+  tok:["Vael","to","vesh"], extra:["na","du\u2019"],
+  why:"Subject, object, verb. The Quiet watches you \u2014 and the sentence lands on the verb, as every Valkry sentence does."},
+ {id:"b-vael-na-vesh", en:"The Quiet is watching.", ref:"ph-vael-na-vesh",
+  tok:["Vael","na","vesh"], extra:["to","ka"],
+  why:"The same frame with the ongoing particle in place of the object. Built as the mirror of the parting blessing."},
+ {id:"b-creed", en:"We swear, we watch, we burn.", ref:"ph-creed",
+  tok:["Du\u2019","gan,","du\u2019","vesh,","du\u2019","korth"], extra:["ve\u2019"],
+  why:"The creed-triad. Three clauses, each one pronoun and one verb, each landing hard."},
+ {id:"b-du-vael", en:"We are the Quiet.", ref:"ph-du-vael", tok:["Du\u2019","vael"], extra:["na","vesh"],
+  why:"The carved register: two nouns with no verb between them, read as an equation. Spoken Valkry does not do this \u2014 it belongs to inscriptions and prayer."},
+ {id:"b-vaeleth-khar", en:"Kin of the Quiet", ref:"ph-vaeleth-khar", tok:["Vaeleth","khar"], extra:["Vael","du\u2019"],
+  why:"The genitive -eth attaches only to ancient high words. Vael becomes Vaeleth, of the Quiet, and khar follows it."}
+];
+
+/* ============================================================================
+   THE GRAMMAR PRIMER. Twelve lessons; every example is a bible entry id.
+   ========================================================================== */
+var LESSONS = [
+ {n:1, t:"The sentence ends on the verb",
+  p:["Valkry is verb-final. Subject, then object, then the verb. The meaning lands on the last hard word, and because stress falls on the final syllable, every sentence ends on a hard stressed beat. That ending is the signature of the language.",
+     "Learn to wait for the end of a Valkry sentence. Until the verb arrives you have been given a pile of nouns."],
+  ex:["ph-du-marth-vesh","ph-vael-to-vesh","ph-vesh"]},
+ {n:2, t:"Words do not change; particles do the work",
+  p:["Almost nothing in Valkry inflects. The grammatical work is done by small particles placed before the word they affect. They are unstressed, they lean on the word beside them, and they are the only things in the language allowed to end on a vowel.",
+     "Plural is du before a noun. Tense is ve for the past, na for now and ongoing, sho for the not-yet. No particle at all means timeless or habitual. Negation is nu."],
+  ex:["ph-du-kar","ph-ve-korth","ph-na-korth","ph-sho-korth","ph-nu-korth"]},
+ {n:3, t:"Asking: ka goes last",
+  p:["The question particle ka is the one exception to particles coming first. It sits at the very end, after the verb.",
+     "This is also the one sentence shape that cannot land on the hard stressed beat, because ka ends on a vowel. A question in Valkry trails off where a statement stops dead."],
+  ex:["ph-vesh-ka","ph-to-na-drath-ka"]},
+ {n:4, t:"Who is speaking, and the catch in the voice",
+  p:["Four pronouns: ve\u2019 I, du\u2019 we, to you, sa for he, she, it and they \u2014 Valkry does not gender the third person.",
+     "Two of them carry a glottal stop, written with an apostrophe: the voice catching and stopping. It is not decoration. ve\u2019 I and ve past are the same letters; du\u2019 we and du plural are the same letters. The stop, and the position in the sentence, are all that separate them.",
+     "No synthetic voice in this app will give you that stop. You have to put it in yourself."],
+  ex:["pr-ve","pr-du","pr-to","pr-sa","ph-ve-gan","ph-du-vesh"]},
+ {n:5, t:"The high ending -eth",
+  p:["One inflection survives from House Valkar: -eth, meaning of, or belonging to. It attaches only to ancient high words. You cannot put it on a substrate word and you cannot put it on a compound.",
+     "Vael, the Quiet, becomes Vaeleth, of the Quiet. Vaeleth khar is how the Velakhar name themselves: kin of the Quiet. They do not know the ending came from a Great House they have never heard of."],
+  ex:["pt-eth","s-vaeleth","ph-vaeleth-khar"]},
+ {n:6, t:"Two words for one thing",
+  p:["Valkry often has two words for one thing: a high word descended from House Valkar, which may inflect, and a common word absorbed from one of the peoples the Velakhar took in, which does not. A person's Valkry can betray where their blood comes from.",
+     "Three pairs run through the order. vesh is the high word for the watch and takes -eth; sev- is its common bound form and hides inside Sevkar, Sevthuun, Sevvurn and the Sevhar. khar is the high word for kin; -har is the worn bound form in Drevhar. dren is the high word for the dead; drenn- is the bound form in Drennar, Drennvurn and Drennvar."],
+  ex:["v-vesh","rm-sevkar","w-khar","sh-drevhar","w-dren","rm-drennar"]},
+ {n:7, t:"The carved register",
+  p:["Cut into stone, and in the oldest liturgy, two nouns stand together with no verb between them and the sentence is read as an equation. Du\u2019 vael \u2014 we are the Quiet.",
+     "The carved hand also drops the apostrophe, which is why the Fall reads DU VAEL and not DU\u2019 VAEL. Spoken Valkry does not do this. It is the register of inscriptions and prayer, and using it in conversation would sound like a man reciting a wall."],
+  ex:["ph-du-vael","ph-du-vael-du-vesh","ph-du-dren-du-sevh"]},
+ {n:8, t:"Names are substrate ground",
+  p:["Personal names, family names and the names of absorbed worlds keep the shapes their own peoples gave them. They are not bound by the content-word rules. A name may carry a long vowel, a glide, or a sound the language does not otherwise use \u2014 Maad, Halix, Belven, Nomai, Ossarai, Yomadden.",
+     "A person's name says where their blood comes from before they open their mouth. Do not try to parse a name with the coining rules; it will not work, and it is not meant to."],
+  ex:["pl-ossarai-vhen"]},
+ {n:9, t:"Taking in a world",
+  p:["A world keeps its own name and Valkry adds the classifier: Ossarai-Vhen, the world of Ossarai. This is how the language absorbs a place without translating it, and it is the one piece of Valkry most outsiders learn first.",
+     "The same root builds the plain words for worlds that are not theirs: drenvhen, a dead world; nharvhen, a world the enemy holds."],
+  ex:["w-vhen","pl-ossarai-vhen","w-drenvhen","w-nharvhen"]},
+ {n:10, t:"The sound that must not sing",
+  p:["Valkry was flattened and stopped over centuries of fighting the Choir, whose weapon is the voice. The melody was bred out: short flat vowels, no gliding diphthongs, closed syllables, content words landing on a consonant and stopping.",
+     "The one exception is a way of saying, not a way of spelling. The doubled vowel in -thuun is clipped hard against the consonant after it, like everything else in the language, and it runs all through the ranks \u2014 Marthuun, Sevthuun, Kharvurn-thuun, Korvuun. In Vaelthuun, and only there, the vowel is let out and held and sung.",
+     "The heresy is not saying the word. It is holding it. A layman making melody of the holy name is doing with his mouth the very thing the enemy does."],
+  ex:["rm-marthuun","rm-sevthuun","rc-korvuun","s-vaelthuun","s-vael"]},
+ {n:11, t:"Where the beat falls",
+  p:["Stress is always on the final syllable. Syllables are closed: content words land on a consonant and stop. Put those two together with verb-final order and every sentence ends on a hard stressed beat.",
+     "Hyphenated compounds take one stress, on the final syllable of the whole word, with a lesser beat on the end of each earlier element. Marthar-thuun is one word with one landing.",
+     "The glottal stop is common and characteristic. It is the voice catching and stopping, and it belongs to the same instinct as everything else here."],
+  ex:["rm-marthar-thuun","pl-soren-en","nm-lan-kar"]},
+ {n:12, t:"Making a new word",
+  p:["Six rules. Content words end on a consonant and take short flat vowels only \u2014 no long vowels, no diphthongs; only particles and pronoun-clitics may end in a vowel. Build from existing roots: marth plus thar gives Marthar. Sentences are verb-final and stress is always final. The genitive -eth attaches only to ancient high-register words. The single permitted sung sound belongs to Vaelthuun alone, and that is about the held realisation, not the spelling. In a high-and-common doublet, the high word is Valkar-descended and may inflect; the common word is absorbed substrate and does not.",
+     "The bible names what is still missing, and the gaps are primitives, not compounds: NAME, which the culture recites, engraves, embroiders, burns and cuts into a mask and has no word for; ORPHAN, which feeds the Lan-kary; BONE, the Lan-kary's own material; HAND; and the plain verbs to speak, to carry and to see. Those are the author's to coin."],
+  ex:["w-marthar","w-gandrath","w-nugan","w-dekhnoth"]}
+];
+
+
+/* ============================================================================
+   PROGRESS. localStorage, wrapped. Empty or throwing storage is the normal
+   case to design for, not the exception: nothing below returns early on it.
+   ========================================================================== */
+var PKEY = "valkry-app-v1";
+var P = { seen:{}, built:{}, talked:{}, drillRight:0, drillAsked:0, best:0, days:[], last:"" };
+var storageOK = true;
+
+function today(){
+  var d = new Date();
+  return d.getFullYear() + "-" + ("0"+(d.getMonth()+1)).slice(-2) + "-" + ("0"+d.getDate()).slice(-2);
+}
+function loadP(){
+  try {
+    var raw = window.localStorage.getItem(PKEY);
+    if (raw){
+      var o = JSON.parse(raw);
+      if (o && typeof o === "object"){
+        if (o.seen && typeof o.seen === "object") P.seen = o.seen;
+        if (o.built && typeof o.built === "object") P.built = o.built;
+        if (o.talked && typeof o.talked === "object") P.talked = o.talked;
+        P.drillRight = Number(o.drillRight) || 0;
+        P.drillAsked = Number(o.drillAsked) || 0;
+        P.best = Number(o.best) || 0;
+        P.days = Array.isArray(o.days) ? o.days.slice(-400) : [];
+        P.last = typeof o.last === "string" ? o.last : "";
+      }
+    }
+  } catch(e){ storageOK = false; }
+  touchDay();
+}
+function saveP(){
+  if (!storageOK) return;
+  try { window.localStorage.setItem(PKEY, JSON.stringify(P)); }
+  catch(e){ storageOK = false; renderProgress(); }
+}
+function touchDay(){
+  var t = today();
+  if (P.last !== t){
+    P.last = t;
+    if (P.days.indexOf(t) === -1) P.days.push(t);
+    if (P.days.length > 400) P.days = P.days.slice(-400);
+    saveP();
+  }
+}
+function streak(){
+  if (!P.days.length) return 0;
+  var set = {}, i;
+  for (i=0;i<P.days.length;i++) set[P.days[i]] = 1;
+  var d = new Date(), n = 0, key;
+  for (i=0;i<400;i++){
+    key = d.getFullYear() + "-" + ("0"+(d.getMonth()+1)).slice(-2) + "-" + ("0"+d.getDate()).slice(-2);
+    if (set[key]) n++;
+    else if (i > 0) break;
+    d.setDate(d.getDate() - 1);
+  }
+  return n;
+}
+function markSeen(id){ if (id && !P.seen[id]){ P.seen[id] = 1; saveP(); } }
+function seenCount(){ var n=0,k; for (k in P.seen) if (P.seen[k]) n++; return n; }
+function totalEntries(){ return DATA.reduce(function(a,g){ return a + g.items.length; }, 0); }
+
+/* ---- small helpers --------------------------------------------------------- */
+function esc(s){
+  return String(s == null ? "" : s)
+    .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+}
+function el(tag, cls, text){
+  var n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+}
+function shuffle(a){
+  var r = a.slice(), i, j, t;
+  for (i = r.length - 1; i > 0; i--){ j = Math.floor(Math.random() * (i+1)); t = r[i]; r[i] = r[j]; r[j] = t; }
+  return r;
+}
+function pick(a, n){ return shuffle(a).slice(0, n); }
+
+/* ============================================================================
+   TABS
+   ========================================================================== */
+var tabs = Array.prototype.slice.call(document.querySelectorAll("nav.tabs button"));
+tabs.forEach(function(b){
+  b.addEventListener("click", function(){
+    stopAll(); clearActive();
+    tabs.forEach(function(x){ x.setAttribute("aria-selected", x === b ? "true" : "false"); });
+    ["phrase","talk","conv","drill","gram","lex","prog"].forEach(function(v){
+      var s = document.getElementById("v-" + v);
+      if (s) s.classList.toggle("on", v === b.getAttribute("data-v"));
+    });
+    if (b.getAttribute("data-v") === "prog") renderProgress();
+    window.scrollTo(0, 0);
+  });
+});
+
+/* ============================================================================
+   LEXICON VIEW
+   ========================================================================== */
+var out = document.getElementById("out");
+var qEl = document.getElementById("q");
+var catEl = document.getElementById("cat");
+var regEl = document.getElementById("reg");
+var countEl = document.getElementById("count");
+
+DATA.forEach(function(g){
+  var o = document.createElement("option");
+  o.value = g.id; o.textContent = g.name.replace(/\u2014/g,"\u2013");
+  catEl.appendChild(o);
+});
+
+function entryNode(it){
+  var li = el("li", "e" + (it.r === "sacred" ? " sacred" : ""));
+  var top = el("div","top");
+  var head = el("div");
+  var w = el("div", "word" + (it.p ? " phrase" : ""), it.v);
+  var ipa = el("div","ipa", it.ipa);
+  head.appendChild(w); head.appendChild(ipa);
+  var btn = sayButton(it.id, it.re, "Speak", it.v);
+  btn.addEventListener("click", function(){ markSeen(it.id); });
+  top.appendChild(head); top.appendChild(btn);
+  li.appendChild(top);
+  li.appendChild(el("p","mean", it.m));
+
+  var meta = el("div","meta");
+  var rows = [];
+  rows.push("<b>spoken as</b> <span class=\"fed\">" + esc(it.re.replace(/-/g,"")) + "</span> &nbsp; <span style=\"opacity:.7\">(syllables " + esc(it.re) + ")</span>");
+  if (it.roots) rows.push("<b>roots</b> " + esc(it.roots));
+  if (it.note) rows.push("<b>note</b> " + esc(it.note));
+  rows.push("<b>bible</b> " + esc(it.src));
+  rows.push("<b>audio id</b> <span class=\"fed\">" + esc(it.id) + "</span>" + (audioFileFor(it.id) ? " &nbsp;recorded" : ""));
+  meta.innerHTML = rows.map(function(r){ return "<div>" + r + "</div>"; }).join("");
+  li.appendChild(meta);
+
+  var tags = el("div","tags");
+  var r = it.r || "none";
+  var t1 = el("span","tag r-" + r, REGLABEL[r]);
+  tags.appendChild(t1);
+  if (P.seen[it.id]) tags.appendChild(el("span","tag seen","heard"));
+  li.appendChild(tags);
+
+  if (it.u){ var f = el("div","flag"); f.innerHTML = "<b>uncertain</b> \u2014 " + esc(it.u); li.appendChild(f); }
+  if (it.w){ var f2 = el("div","flag"); f2.innerHTML = "<b>inconsistent</b> \u2014 " + esc(it.w); li.appendChild(f2); }
+  return li;
+}
+
+function renderLex(){
+  var q = qEl.value.trim().toLowerCase();
+  var cat = catEl.value, reg = regEl.value;
+  out.innerHTML = "";
+  var shown = 0, groups = 0;
+  DATA.forEach(function(g){
+    if (cat && g.id !== cat) return;
+    var items = g.items.filter(function(it){
+      var r = it.r || "none";
+      if (reg && r !== reg) return false;
+      if (!q) return true;
+      var hay = (it.v+" "+it.ipa+" "+it.re+" "+it.m+" "+(it.roots||"")+" "+(it.note||"")+" "+(it.u||"")+" "+(it.w||"")+" "+it.src+" "+it.id).toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+    if (!items.length) return;
+    groups++;
+    var h = el("h2");
+    h.innerHTML = esc(g.name) + " <span class=\"n\">" + items.length + "</span>";
+    out.appendChild(h);
+    if (g.note) out.appendChild(el("p","capnote", g.note));
+    var ul = el("ul","list");
+    items.forEach(function(it){ ul.appendChild(entryNode(it)); shown++; });
+    out.appendChild(ul);
+  });
+  if (!shown) out.appendChild(el("p","empty","Nothing matches."));
+  countEl.textContent = shown + " of " + totalEntries() + " entries shown, across " + groups + " section" + (groups===1?"":"s") + ".";
+}
+
+/* ============================================================================
+   PHRASEBOOK VIEW
+   ========================================================================== */
+function renderBook(){
+  var host = document.getElementById("phraseOut");
+  host.innerHTML = "";
+  BOOK.forEach(function(sec, si){
+    var h = el("h2" , si === 0 ? "first" : "");
+    h.innerHTML = esc(sec.s) + " <span class=\"n\">" + sec.items.length + "</span>";
+    host.appendChild(h);
+    var ul = el("ul","list");
+    sec.items.forEach(function(p){
+      var e = L(p.ref);
+      var li = el("li","e" + (e.r === "sacred" ? " sacred" : ""));
+      var top = el("div","top");
+      var head = el("div");
+      head.appendChild(el("div","word" + (e.p ? " phrase":""), e.v));
+      head.appendChild(el("div","ipa", e.ipa));
+      var btn = sayButton(e.id, e.re, "Speak", e.v);
+      btn.addEventListener("click", function(){ markSeen(e.id); });
+      top.appendChild(head); top.appendChild(btn);
+      li.appendChild(top);
+
+      var lit = el("p","lit"); lit.innerHTML = "<b>literally</b> " + esc(p.lit);
+      li.appendChild(lit);
+      li.appendChild(el("p","mean", p.m));
+      var wh = el("p","when"); wh.innerHTML = "<b>when</b> " + esc(p.when);
+      li.appendChild(wh);
+      var meta = el("div","meta");
+      meta.innerHTML = "<div><b>bible</b> " + esc(e.src || "") + "</div>";
+      li.appendChild(meta);
+      if (e.w){ var f = el("div","flag"); f.innerHTML = "<b>inconsistent</b> \u2014 " + esc(e.w); li.appendChild(f); }
+      ul.appendChild(li);
+    });
+    host.appendChild(ul);
+  });
+}
+
+/* ============================================================================
+   EXCHANGES
+   ========================================================================== */
+var talkQ = [], talkI = 0, talkScore = 0, talkRun = 0;
+
+function renderTalk(){
+  var host = document.getElementById("talkOut");
+  host.innerHTML = "";
+  document.getElementById("talkScore").textContent = talkScore;
+  document.getElementById("talkOf").textContent = talkQ.length;
+  document.getElementById("talkRun").textContent = talkRun;
+
+  if (talkI >= talkQ.length){
+    var done = el("div","prompt");
+    done.appendChild(el("p","scene","Round finished."));
+    var p = el("p","line"); p.appendChild(el("span", null, talkScore + " of " + talkQ.length + " right."));
+    done.appendChild(p);
+    host.appendChild(done);
+    return;
+  }
+  var x = talkQ[talkI];
+  var box = el("div","prompt");
+  box.appendChild(el("p","scene", x.scene));
+
+  var line = el("p","line");
+  var inner = el("span");
+  if (x.ask){
+    var a = L(x.ask);
+    inner.appendChild(el("span", null, a.v));
+    inner.appendChild(el("span","gl", a.m));
+    line.appendChild(inner);
+    var sb = sayButton(a.id, a.re, "Hear", a.v);
+    line.appendChild(sb);
+  } else {
+    inner.appendChild(el("span", null, x.askText));
+    inner.appendChild(el("span","gl", "in " + x.askLang));
+    line.appendChild(inner);
+  }
+  box.appendChild(line);
+  host.appendChild(box);
+
+  var opts = shuffle([x.right].concat(x.wrong));
+  var wrapC = el("div","choices");
+  opts.forEach(function(id){
+    var o = L(id);
+    var b = el("button","choice");
+    b.type = "button";
+    b.appendChild(el("span", null, o.v));
+    b.appendChild(el("span","cg", o.m));
+    b.addEventListener("click", function(){
+      if (b.disabled) return;
+      var all = wrapC.querySelectorAll("button.choice");
+      Array.prototype.forEach.call(all, function(z){ z.disabled = true; });
+      var ok = (id === x.right);
+      b.classList.add(ok ? "right" : "wrong");
+      if (!ok){
+        Array.prototype.forEach.call(all, function(z){
+          if (z.firstChild && z.firstChild.textContent === L(x.right).v) z.classList.add("right");
+        });
+      }
+      if (ok){ talkScore++; talkRun++; P.talked[x.id] = 1; }
+      else talkRun = 0;
+      markSeen(x.right);
+      if (x.ask) markSeen(x.ask);
+      saveP();
+      document.getElementById("talkScore").textContent = talkScore;
+      document.getElementById("talkRun").textContent = talkRun;
+
+      var v = el("div","verdict " + (ok ? "right" : "wrong"));
+      var head = el("p"); head.style.margin = "0 0 .35rem";
+      head.innerHTML = "<b>" + (ok ? "right" : "the answer is") + "</b> " + esc(L(x.right).v);
+      v.appendChild(head);
+      v.appendChild(el("p", null, x.why));
+      if (x.pair === "attested"){
+        var at = el("p"); at.style.margin = ".35rem 0 0"; at.style.fontSize = ".85rem";
+        at.textContent = "The bible records this pair outright.";
+        v.appendChild(at);
+      }
+      var row = el("div","row"); row.style.marginTop = ".6rem";
+      var hear = sayButton(L(x.right).id, L(x.right).re, "Hear the answer", L(x.right).v);
+      row.appendChild(hear);
+      var next = el("button","act"); next.type = "button";
+      next.textContent = (talkI + 1 >= talkQ.length) ? "Finish" : "Next";
+      next.addEventListener("click", function(){ talkI++; renderTalk(); });
+      row.appendChild(next);
+      v.appendChild(row);
+      host.appendChild(v);
+      next.focus();
+    });
+    wrapC.appendChild(b);
+  });
+  host.appendChild(wrapC);
+}
+function resetTalk(){ talkQ = shuffle(TALK); talkI = 0; talkScore = 0; talkRun = 0; renderTalk(); }
+document.getElementById("talkReset").addEventListener("click", resetTalk);
+
+/* ============================================================================
+   DRILLS
+   ========================================================================== */
+var dMode = "v2s", dRight = 0, dAsked = 0, dRun = 0, dBest = 0, dCur = null;
+var DRILLABLE = [];
+DATA.forEach(function(g){
+  if (g.id === "ships" || g.id === "places" || g.id === "names") return;
+  g.items.forEach(function(it){ if (!it.p) DRILLABLE.push(it); });
+});
+
+function dStats(){
+  document.getElementById("dRight").textContent = dRight;
+  document.getElementById("dAsked").textContent = dAsked;
+  document.getElementById("dRun").textContent = dRun;
+  document.getElementById("dBest").textContent = dBest;
+}
+Array.prototype.forEach.call(document.querySelectorAll("[data-drill]"), function(b){
+  b.addEventListener("click", function(){
+    Array.prototype.forEach.call(document.querySelectorAll("[data-drill]"), function(z){
+      z.classList.toggle("sel", z === b);
+      z.classList.toggle("ghost", z !== b);
+    });
+    dMode = b.getAttribute("data-drill");
+    nextDrill();
+  });
+});
+
+function shortMean(it){
+  var m = it.m.split("\u2014")[0].split(". ")[0];
+  return m.length > 72 ? m.slice(0, 70) + "\u2026" : m.replace(/\.$/, "");
+}
+
+function nextDrill(){
+  var host = document.getElementById("drillOut");
+  host.innerHTML = "";
+  dStats();
+  if (dMode === "build") return buildDrill(host);
+  return recallDrill(host);
+}
+
+function recallDrill(host){
+  var it = pick(DRILLABLE, 1)[0];
+  var pool = DRILLABLE.filter(function(z){ return z.id !== it.id && z.g === it.g; });
+  if (pool.length < 3) pool = DRILLABLE.filter(function(z){ return z.id !== it.id; });
+  var wrong = pick(pool, 3);
+  dCur = it;
+  var v2s = (dMode === "v2s");
+
+  var box = el("div","prompt");
+  box.appendChild(el("p","scene", v2s ? "What does this mean?" : "How do you say this?"));
+  var line = el("p","line");
+  var inner = el("span");
+  inner.appendChild(el("span", null, v2s ? it.v : shortMean(it)));
+  if (v2s) inner.appendChild(el("span","gl", it.ipa));
+  line.appendChild(inner);
+  if (v2s) line.appendChild(sayButton(it.id, it.re, "Hear", it.v));
+  box.appendChild(line);
+  host.appendChild(box);
+
+  var opts = shuffle([it].concat(wrong));
+  var wrapC = el("div","choices");
+  opts.forEach(function(o){
+    var b = el("button","choice");
+    b.type = "button";
+    b.appendChild(el("span", null, v2s ? shortMean(o) : o.v));
+    if (!v2s) b.appendChild(el("span","cg", o.ipa));
+    b.addEventListener("click", function(){
+      if (b.disabled) return;
+      var all = wrapC.querySelectorAll("button.choice");
+      Array.prototype.forEach.call(all, function(z){ z.disabled = true; });
+      var ok = (o.id === it.id);
+      b.classList.add(ok ? "right" : "wrong");
+      dAsked++; P.drillAsked++;
+      if (ok){ dRight++; P.drillRight++; dRun++; if (dRun > dBest) dBest = dRun; if (dRun > P.best) P.best = dRun; }
+      else dRun = 0;
+      markSeen(it.id);
+      saveP();
+      dStats();
+
+      var v = el("div","verdict " + (ok ? "right" : "wrong"));
+      var h = el("p"); h.style.margin = "0 0 .3rem";
+      h.innerHTML = "<b>" + (ok ? "right" : "no \u2014 it is") + "</b> " + esc(it.v) + " &nbsp; <span class=\"fed\">" + esc(it.ipa) + "</span>";
+      v.appendChild(h);
+      v.appendChild(el("p", null, it.m));
+      if (it.roots) v.appendChild(el("p","lit", it.roots));
+      var row = el("div","row"); row.style.marginTop = ".6rem";
+      row.appendChild(sayButton(it.id, it.re, "Hear", it.v));
+      var next = el("button","act"); next.type = "button"; next.textContent = "Next";
+      next.addEventListener("click", nextDrill);
+      row.appendChild(next);
+      v.appendChild(row);
+      host.appendChild(v);
+      next.focus();
+    });
+    wrapC.appendChild(b);
+  });
+  host.appendChild(wrapC);
+}
+
+function buildDrill(host){
+  var t = pick(BUILD, 1)[0];
+  dCur = t;
+  var box = el("div","prompt");
+  box.appendChild(el("p","scene","Build this in Valkry."));
+  var line = el("p","line");
+  var inner = el("span");
+  inner.appendChild(el("span", null, t.en));
+  inner.appendChild(el("span","gl","Imperial Standard"));
+  line.appendChild(inner);
+  box.appendChild(line);
+  host.appendChild(box);
+
+  var slot = el("div","builder empty");
+  host.appendChild(slot);
+  var bank = el("div","bank");
+  host.appendChild(bank);
+
+  var chosen = [];
+  var bankToks = shuffle(t.tok.concat(t.extra || []));
+  var btns = [];
+
+  function redraw(){
+    slot.innerHTML = "";
+    slot.classList.toggle("empty", chosen.length === 0);
+    chosen.forEach(function(c, i){
+      var b = el("button","tok", c.text);
+      b.type = "button";
+      b.addEventListener("click", function(){
+        if (locked) return;
+        chosen.splice(i,1);
+        c.src.classList.remove("used");
+        c.src.disabled = false;
+        redraw();
+      });
+      slot.appendChild(b);
+    });
+    check.disabled = locked || chosen.length === 0;
+  }
+
+  var locked = false;
+  var row = el("div","row"); row.style.marginTop = ".7rem";
+  var check = el("button","act"); check.type = "button"; check.textContent = "Check"; check.disabled = true;
+  var clear = el("button","act ghost"); clear.type = "button"; clear.textContent = "Clear";
+  row.appendChild(check); row.appendChild(clear);
+  host.appendChild(row);
+
+  bankToks.forEach(function(txt){
+    var b = el("button","tok", txt);
+    b.type = "button";
+    b.addEventListener("click", function(){
+      if (locked || b.disabled) return;
+      chosen.push({text:txt, src:b});
+      b.classList.add("used"); b.disabled = true;
+      redraw();
+    });
+    btns.push(b);
+    bank.appendChild(b);
+  });
+
+  clear.addEventListener("click", function(){
+    if (locked) return;
+    chosen.length = 0;
+    btns.forEach(function(b){ b.classList.remove("used"); b.disabled = false; });
+    redraw();
+  });
+
+  check.addEventListener("click", function(){
+    if (locked) return;
+    locked = true;
+    check.disabled = true; clear.disabled = true;
+    var got = chosen.map(function(c){ return c.text; }).join(" ");
+    var want = t.tok.join(" ");
+    var ok = (got.toLowerCase() === want.toLowerCase());
+    dAsked++; P.drillAsked++;
+    if (ok){ dRight++; P.drillRight++; dRun++; if (dRun > dBest) dBest = dRun; if (dRun > P.best) P.best = dRun; P.built[t.id] = 1; }
+    else dRun = 0;
+    var ref = L(t.ref);
+    markSeen(ref.id);
+    saveP(); dStats();
+
+    var v = el("div","verdict " + (ok ? "right" : "wrong"));
+    var h = el("p"); h.style.margin = "0 0 .3rem";
+    h.innerHTML = "<b>" + (ok ? "right" : "the sentence is") + "</b> " + esc(ref.v || want);
+    v.appendChild(h);
+    if (!ok) v.appendChild(el("p","lit","You built: " + got));
+    v.appendChild(el("p", null, t.why));
+    var row2 = el("div","row"); row2.style.marginTop = ".6rem";
+    if (ref.re) row2.appendChild(sayButton(ref.id, ref.re, "Hear", ref.v));
+    var next = el("button","act"); next.type = "button"; next.textContent = "Next";
+    next.addEventListener("click", nextDrill);
+    row2.appendChild(next);
+    v.appendChild(row2);
+    host.appendChild(v);
+    next.focus();
+  });
+
+  redraw();
+}
+
+/* ============================================================================
+   GRAMMAR PRIMER
+   ========================================================================== */
+function renderGram(){
+  var host = document.getElementById("gramOut");
+  host.innerHTML = "";
+  LESSONS.forEach(function(ls){
+    var d = el("details","lesson");
+    var s = el("summary");
+    s.appendChild(el("span","ln","Lesson " + ls.n));
+    s.appendChild(el("span", null, ls.t));
+    d.appendChild(s);
+    var b = el("div","body");
+    ls.p.forEach(function(para){ b.appendChild(el("p", null, para)); });
+    ls.ex.forEach(function(id){
+      var e = L(id);
+      if (!e.v) return;
+      var x = el("div","ex");
+      var left = el("div");
+      left.appendChild(el("span","vx", e.v));
+      left.appendChild(el("span","gx", e.m));
+      x.appendChild(left);
+      var sb = sayButton(e.id, e.re, "Speak", e.v);
+      sb.addEventListener("click", function(){ markSeen(e.id); });
+      x.appendChild(sb);
+      b.appendChild(x);
+    });
+    d.appendChild(b);
+    host.appendChild(d);
+  });
+}
+
+/* ============================================================================
+   PROGRESS VIEW
+   ========================================================================== */
+function renderProgress(){
+  var host = document.getElementById("progOut");
+  host.innerHTML = "";
+  var tot = totalEntries(), seen = seenCount();
+  var rows = [
+    ["Words and phrases heard", seen + " of " + tot],
+    ["Exchanges answered right", Object.keys(P.talked).length + " of " + TALK.length],
+    ["Sentences built right", Object.keys(P.built).length + " of " + BUILD.length],
+    ["Drill questions answered", String(P.drillAsked)],
+    ["Drill answers right", String(P.drillRight)],
+    ["Best run", String(P.best)],
+    ["Day streak", String(streak())],
+    ["Days opened", String(P.days.length)]
+  ];
+  var h = el("h2","first"); h.textContent = "Where you are";
+  host.appendChild(h);
+  var t = el("table","prog");
+  rows.forEach(function(r){
+    var tr = document.createElement("tr");
+    tr.appendChild(el("td", null, r[0]));
+    tr.appendChild(el("td", null, r[1]));
+    t.appendChild(tr);
+  });
+  host.appendChild(t);
+
+  var h2 = el("h2"); h2.textContent = "Not yet heard";
+  host.appendChild(h2);
+  var missing = [];
+  DATA.forEach(function(g){ g.items.forEach(function(it){ if (!P.seen[it.id]) missing.push(it); }); });
+  if (!missing.length) host.appendChild(el("p","capnote","Everything in the lexicon has been played at least once."));
+  else {
+    host.appendChild(el("p","capnote", missing.length + " entries have not been played yet."));
+    var ul = el("ul","list");
+    missing.slice(0, 40).forEach(function(it){
+      var li = el("li","e");
+      var top = el("div","top");
+      var head = el("div");
+      head.appendChild(el("div","word" + (it.p ? " phrase":""), it.v));
+      head.appendChild(el("div","ipa", it.ipa));
+      top.appendChild(head);
+      var sb = sayButton(it.id, it.re, "Speak", it.v);
+      sb.addEventListener("click", function(){ markSeen(it.id); setTimeout(renderProgress, 400); });
+      top.appendChild(sb);
+      li.appendChild(top);
+      li.appendChild(el("p","mean", it.m));
+      ul.appendChild(li);
+    });
+    host.appendChild(ul);
+  }
+
+  var note = document.getElementById("progNote");
+  note.textContent = storageOK
+    ? "Kept on this device only, in this browser's local storage. Nothing leaves the page."
+    : "This browser is not letting the page store anything, so progress will not survive a reload. Everything else works.";
+}
+document.getElementById("progClear").addEventListener("click", function(){
+  P = { seen:{}, built:{}, talked:{}, drillRight:0, drillAsked:0, best:0, days:[], last:"" };
+  try { window.localStorage.removeItem(PKEY); } catch(e){ storageOK = false; }
+  touchDay();
+  renderProgress(); renderLex();
+});
+
+
+/* ============================================================================
+   CONVERSATION — THE DROP-IN POINT.
+
+   The partner's character, the system prompt, the JSON output contract and the
+   scenarios are specified in valkry-conversation-spec.md and are NOT designed
+   here. Nothing in this app invents Valkry.
+
+   To install the spec: fill CONV_SPEC from that file and set installed:true.
+   Nothing else in the app needs touching. The UI below reads CONV_SPEC for its
+   scenario list and calls partnerTurn() for every turn.
+   ========================================================================== */
+var CONV_SPEC = {
+  installed: false,          /* set true once the fields below are filled in */
+  systemPrompt: "",          /* verbatim from the spec */
+  format: "",                /* the JSON output contract, verbatim from the spec */
+  modelTier: "default",
+  scenarios: []              /* [{id, name, blurb, opening:{valkry, gloss, note}}] */
+};
+
+/*  partnerTurn — the one function the spec plugs into.
+
+    in   { line:      what the learner typed or said, a string
+         , scenario:  the scenario id, a string
+         , history:   [{role:"them"|"me", valkry:string, gloss:string}] }
+
+    out  Promise resolving to
+         { valkry, gloss, note, ended }   the partner's turn
+      or { error: "..." }                 anything that went wrong, already
+                                          phrased for the learner to read
+
+    Values coming back from Claude are data, never markup: everything the UI
+    does with them goes through textContent.
+*/
+function partnerTurn(turn){
+  if (!CONV_SPEC.installed){
+    return Promise.resolve({ error: "The conversation spec has not been installed in this page yet." });
+  }
+  var sample = CAP.sample;
+  if (!sample || typeof sample.json !== "function"){
+    return Promise.resolve({ error: "This page cannot reach Claude from here, so the partner cannot answer." });
+  }
+  var msgs = [];
+  var lead = CONV_SPEC.systemPrompt;
+  var sc = null, i;
+  for (i = 0; i < CONV_SPEC.scenarios.length; i++){
+    if (CONV_SPEC.scenarios[i].id === turn.scenario) sc = CONV_SPEC.scenarios[i];
+  }
+  if (sc) lead += "\n\nScenario: " + sc.name + ". " + (sc.blurb || "");
+  lead += "\n\n" + CONV_SPEC.format;
+  msgs.push({ role:"user", content: lead });
+  msgs.push({ role:"assistant", content: "Understood." });
+  (turn.history || []).forEach(function(h){
+    msgs.push({
+      role: h.role === "me" ? "user" : "assistant",
+      content: h.valkry + (h.gloss ? "  (" + h.gloss + ")" : "")
+    });
+  });
+  msgs.push({ role:"user", content: turn.line });
+
+  return Promise.resolve(sample.json(msgs, { modelTier: CONV_SPEC.modelTier, cache:false }))
+    .then(function(v){
+      if (!v || typeof v !== "object") return { error:"The partner's answer came back in a shape this page could not read." };
+      return {
+        valkry: String(v.valkry == null ? "" : v.valkry),
+        gloss:  String(v.gloss  == null ? "" : v.gloss),
+        note:   String(v.note   == null ? "" : v.note),
+        ended:  !!v.ended
+      };
+    }, function(err){
+      var code = (err && err.code) || "";
+      if (code === "not_granted") return { error:"Claude is turned off for this page, so the partner cannot answer." };
+      if (code === "rate_limited") return { error:"Too many turns too quickly. Wait a moment and send it again." };
+      return { error:"The partner did not answer. Try the line again." };
+    });
+}
+
+/* ---- the conversation UI --------------------------------------------------- */
+var convHistory = [], convScenario = null, convBusy = false;
+var convChat = document.getElementById("convChat");
+var convIn = document.getElementById("convIn");
+var convSend = document.getElementById("convSend");
+var convMic = document.getElementById("convMic");
+
+function convTurnNode(role, valkry, gloss, note, audioId, respell){
+  var d = el("div","turn " + (role === "me" ? "me" : "them"));
+  d.appendChild(el("div","who", role === "me" ? "You" : "Them"));
+  var vk = el("div","vk");
+  vk.appendChild(el("span", null, valkry));
+  if (respell){
+    var sb = sayButton(audioId || "", respell, "Hear", valkry);
+    vk.appendChild(sb);
+  }
+  d.appendChild(vk);
+  if (gloss) d.appendChild(el("div","tr", gloss));
+  if (note) d.appendChild(el("div","nt", note));
+  return d;
+}
+
+function convPush(role, valkry, gloss, note, audioId, respell){
+  convChat.appendChild(convTurnNode(role, valkry, gloss, note, audioId, respell));
+  convChat.scrollIntoView({block:"end"});
+}
+function convSys(text){
+  var d = el("div","turn sys", text);
+  convChat.appendChild(d);
+}
+
+function renderConverse(){
+  var intro = document.getElementById("convIntro");
+  var pickRow = document.getElementById("convPick");
+  var note = document.getElementById("convNote");
+  intro.innerHTML = ""; pickRow.innerHTML = "";
+
+  var ready = CONV_SPEC.installed && !!CAP.sample;
+
+  var p = el("p","note");
+  if (!CONV_SPEC.installed){
+    p.innerHTML = "<strong>Not wired up yet.</strong> The conversation partner is specified separately, in "
+      + "<code>valkry-conversation-spec.md</code> \u2014 who they are, how they speak, which scenarios they play, "
+      + "and the shape of what they send back. Until that is dropped into <code>CONV_SPEC</code> at the top of the "
+      + "script, this page will not put words in a Velakhar's mouth. Nothing here invents Valkry.";
+  } else if (!CAP.sample){
+    p.innerHTML = "<strong>No partner available here.</strong> This view needs to reach Claude, and it cannot from "
+      + "where this page is open. Everything else in the app works without it.";
+  } else {
+    p.innerHTML = "<strong>Speak or type.</strong> Pick a scenario, then answer in Valkry. "
+      + "The exchanges and the phrasebook are the material to answer from.";
+  }
+  intro.appendChild(p);
+
+  if (ready){
+    CONV_SPEC.scenarios.forEach(function(sc){
+      var b = el("button","act" + (convScenario === sc.id ? " sel" : " ghost"));
+      b.type = "button";
+      b.textContent = sc.name;
+      b.addEventListener("click", function(){ startScenario(sc.id); });
+      pickRow.appendChild(b);
+    });
+    if (!CONV_SPEC.scenarios.length) pickRow.appendChild(el("p","capnote","The spec installed no scenarios."));
+  }
+
+  convIn.disabled = !ready || convBusy;
+  convSend.disabled = !ready || convBusy;
+  convMic.hidden = !(ready && CAP.dict);
+
+  note.textContent = CAP.dict
+    ? "The microphone sends what you say straight into the box. You can always type instead."
+    : "Typing only here \u2014 this browser does not offer the page a microphone.";
+}
+
+function startScenario(id){
+  convScenario = id;
+  convHistory = [];
+  convChat.innerHTML = "";
+  var sc = null, i;
+  for (i = 0; i < CONV_SPEC.scenarios.length; i++) if (CONV_SPEC.scenarios[i].id === id) sc = CONV_SPEC.scenarios[i];
+  if (sc && sc.blurb) convSys(sc.blurb);
+  if (sc && sc.opening && sc.opening.valkry){
+    convPush("them", sc.opening.valkry, sc.opening.gloss || "", sc.opening.note || "", "", "");
+    convHistory.push({role:"them", valkry: sc.opening.valkry, gloss: sc.opening.gloss || ""});
+  }
+  renderConverse();
+  convIn.focus();
+}
+
+function convSubmit(){
+  var line = convIn.value.trim();
+  if (!line || convBusy) return;
+  convIn.value = "";
+  convPush("me", line, "", "", "", "");
+  convHistory.push({role:"me", valkry: line, gloss: ""});
+  convBusy = true; renderConverse();
+  var thinking = el("div","turn sys","\u2026");
+  convChat.appendChild(thinking);
+
+  partnerTurn({ line: line, scenario: convScenario, history: convHistory.slice(0, -1) })
+    .then(function(r){
+      if (thinking.parentNode) thinking.parentNode.removeChild(thinking);
+      if (r.error){ convSys(r.error); }
+      else {
+        convPush("them", r.valkry, r.gloss, r.note, "", "");
+        convHistory.push({role:"them", valkry: r.valkry, gloss: r.gloss});
+        if (r.ended) convSys("That is the end of this exchange.");
+      }
+      convBusy = false; renderConverse();
+    }, function(){
+      if (thinking.parentNode) thinking.parentNode.removeChild(thinking);
+      convSys("The partner did not answer. Try the line again.");
+      convBusy = false; renderConverse();
+    });
+}
+convSend.addEventListener("click", convSubmit);
+convIn.addEventListener("keydown", function(e){ if (e.key === "Enter") convSubmit(); });
+
+/* ---- dictation ------------------------------------------------------------- */
+var dictOn = false, dictBase = "";
+convMic.addEventListener("click", function(){
+  var d = CAP.dict;
+  if (!d) return;
+  if (dictOn){ try { d.stop(); } catch(e){} return; }
+  dictBase = convIn.value;
+  var p;
+  try { p = d.start(); } catch(e){ return; }
+  Promise.resolve(p).catch(function(err){
+    var code = (err && err.code) || "";
+    if (code === "not_granted"){ CAP.dict = null; renderConverse(); }
+    dictOn = false; convMic.classList.remove("on");
+  });
+  try {
+    d.onPartial(function(ev){ convIn.value = (dictBase ? dictBase + " " : "") + (ev && ev.text ? ev.text : ""); });
+    d.onFinal(function(ev){
+      dictBase = (dictBase ? dictBase + " " : "") + (ev && ev.text ? ev.text : "");
+      convIn.value = dictBase;
+    });
+    d.onState(function(ev){
+      dictOn = !!(ev && ev.state === "listening");
+      convMic.classList.toggle("on", dictOn);
+    });
+  } catch(e){}
+});
+
+/* ============================================================================
+   BOOT
+   ========================================================================== */
+function bindRate(id, valId){
+  var r = document.getElementById(id), v = document.getElementById(valId);
+  if (!r || !v) return;
+  r.addEventListener("input", function(){
+    v.textContent = parseFloat(r.value).toFixed(2) + "\u00d7";
+    var other = document.getElementById(id === "rate" ? "rate2" : "rate");
+    var otherV = document.getElementById(id === "rate" ? "rateval2" : "rateval");
+    if (other){ other.value = r.value; }
+    if (otherV){ otherV.textContent = v.textContent; }
+  });
+  v.textContent = parseFloat(r.value).toFixed(2) + "\u00d7";
+}
+bindRate("rate","rateval");
+bindRate("rate2","rateval2");
+
+var ds1 = document.getElementById("drillstress"), ds2 = document.getElementById("drillstress2");
+if (ds1 && ds2){
+  ds1.addEventListener("change", function(){ ds2.checked = ds1.checked; });
+  ds2.addEventListener("change", function(){ ds1.checked = ds2.checked; });
+}
+
+qEl.addEventListener("input", renderLex);
+catEl.addEventListener("change", renderLex);
+regEl.addEventListener("change", renderLex);
+window.addEventListener("beforeunload", function(){ stopAll(); });
+
+loadP();
+renderBook();
+resetTalk();
+nextDrill();
+renderGram();
+renderLex();
+renderProgress();
+renderConverse();
+refreshAudioNote();
+bootCaps();
+
+</script>
+</body>
+</html>
