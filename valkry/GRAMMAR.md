@@ -912,8 +912,8 @@ is *in the ten-night*, `la helth` is *during the watch*. The Velakhar reckon tim
 a rotation and the grammar treats it as a piece of terrain.
 
 **A tense particle may stand in front of a time noun.** This is the one place a tense particle
-leaves the verb, and it is how the language says yesterday and tomorrow: `ve thask`, the day past;
-`sho thask`, the day coming; `na helth`, the watch now standing.
+leaves the verb, and it is how the language says yesterday and tomorrow: `ve dorth`, the day past;
+`sho dorth`, the day coming; `na helth`, the watch now standing.
 
 **Instrument and company are not the same word.** `me` is a thing used. `khu` is a person beside
 you. Most languages run the two together and this one will not.
@@ -959,7 +959,7 @@ So you cannot say *here*: you name the ground. `la ha thar`. `la ha marth`. A se
 *over there*; he says which ground he means, which is the only kind of answer a wall accepts.
 
 **There is no word for *now* or *then* either.** Time deixis lives in the tense particles — `na` is
-now, `ve` is then — and a time noun in this language is always a unit: `noth`, `helth`, `thask`,
+now, `ve` is then — and a time noun in this language is always a unit: `noth`, `helth`, `dorth`,
 `dekhnoth`. For the present as a span rather than a tense, the phrase is `na helth`, the watch now
 standing.
 
@@ -1325,3 +1325,37 @@ done — no *in order to*, no purposive clause. An army issues more purposes tha
 `ka`; `te`, the copula, sits one vowel from the pronoun `to`. Both pairs are kept apart by position
 in the sentence, which is the same defence 1.11 makes for `ke` beside `ka`, and both are
 high-frequency enough that a phonological ruling is worth having rather than assuming.
+
+**Fourteen lexicon forms ended on `-sk` or `-t`.** 1.6 allows a syllable to end on one consonant,
+or on a sonorant plus one more, and lists `s` and `t` among the sounds that only ever begin one;
+H4 says plainly that nothing ends in `s`. The forms were re-coined in DICTIONARY.md. One of them
+The day is `dorth`; the citations in 3.7 and 3.8 were corrected when the dictionary landed.
+
+**Eleven forms opened on `sh`.** 1.1 reserves that onset to `sho` and `shurn` and says no new word
+takes it. They were re-coined. The same ruling that struck the witnessed evidential struck these,
+and the two strikes were made independently, which suggests the line in 1.1 wants to be a numbered
+rule rather than a remark.
+
+**Whether a rare onset may be productive.** 1.1 records that `/m/` occurs in one inherited root,
+`/g/` in one, and `/h/` in `huln` and the Halven family. It does not forbid new words on them, and
+DICTIONARY.md now has roughly thirty between the three. Either the rarity is an accident of what
+survived, in which case the dictionary is right, or it is a fact about the language, in which case
+thirty words is too many.
+
+**A compound seam can spell a digraph.** `drok` + `helth` fused would be written *drokhelth* and
+read with the single consonant `kh`, which is not what the compound says. It is hyphenated in the
+dictionary as a repair, at the cost of freezing it against all further wear (1.8). Whether that is
+the general answer, or whether a `k`-then-`h` seam is simply not available, is unsettled, and it
+will come up again: five of the eighteen consonants are written with a following `h`.
+
+**Which coined high roots are ancient enough for `-eth`.** The author ruled `shurn` inherited and
+therefore inflecting. `sarn`, `harn`, `lekh`, `dorn`, `gath`, `kherth`, `molk` and `vorth` are
+marked high in the dictionary and no ruling reaches them. None is written with `-eth` anywhere, and
+`sarneth` — of the name — is the one the liturgy will want first.
+
+**All, many, few, none, and there is.** Both are answered in DICTIONARY.md: `ma` all, `gu` many,
+`tu` few, `mu` none, standing before the noun in the slot `du` and the numerals take; and `dalth`,
+there is, a verb taking tense, negation and the evidentials like any other. What remains open is
+the overlap at the top of 2.8 — `ma Lan-kar` against `Lan-kary`, the quantifier against the
+collective. Either they are the same statement at two registers, or `ma` is barred from the high
+words that can take `-y`.
