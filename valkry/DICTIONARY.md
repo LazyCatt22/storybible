@@ -105,6 +105,8 @@ unmake. `hekh` and `hesh` are to lose and to abandon.
 
 **drenvad** — *n.* the coming-dead; the next names on the cloth. What a Drennar calls a Veln when he is not being kind. *High. Attested.* `dren` + `vad`.
 
+**drenthar** — *n.* ground the order holds because its dead are in it. *High.* `dren` + `thar`. What
+Kavren is. Not dead ground — the ground is held, and the dead are the reason.
 **drenvhen** — *n.* a dead world; one the order lost, or that died before they came. *High. Attested.* `dren` + `vhen`.
 
 **drev-** — *stem* no source. *Attested.* `Drevath`, `Drevathar`, `Drevhar`. Never goes free.
@@ -301,6 +303,7 @@ unmake. `hekh` and `hesh` are to lose and to abandon.
 
 **korth** — *n., v.* the pyre-rite. As a verb, to burn. *High. Attested.*
 
+**korthnoth** — *n.* the burn-night; the night the pyres are lit after an action. *High.* `korth` + `noth`.
 **korv-** — *stem* no source. *Attested.* `Korven`, `Korvuun`, the Korv-walker. Never goes free.
 
 **Korven** — *n.* the Korven; the Velakhar engineering pillar. *Attested.* `korv-` + `-en`; `korv-` has no source.
@@ -798,8 +801,9 @@ work; `nu` is bound.
 
 **Na helth.** — This watch. The present as a span rather than a tense.
 
-**Ta sarn dorn.** — Carry the name. Said to a soldier donning a refit Marlock whose inner plate
-already holds twelve. `ta`, because the man saying it is answerable for the fitting.
+**Sarn ta dorn.** — Carry the name. Said to a soldier donning a refit Marlock whose inner plate
+already holds twelve. `ta`, because the man saying it is answerable for the fitting; and it sits
+against the verb it governs, after the object, as 3.10 has it.
 
 **Du' dorn.** — We carry. Said over the dead, and built as the mirror of `Du' vesh.`
 
@@ -819,8 +823,8 @@ where their blood comes from before they open their mouth.
 
 Recorded in the bible: **Belven**, **Drath**, **Halix**, **Halven**, **Halvethun**'s seat at
 Halven, **Kavren**, **Maad**, **Maren**, **Nomai**, **Osari**, **Ossarai**, **Ossarai-Vhen**,
-**Othen**, **Renn**, **Reskar**, **Soren-en**, **Tessen**, **Therrad**, **Theven**, **Vesren**,
-**Yomadden**.
+**Maugrath**, **Olethan**, **Othen**, **Renn**, **Renth**, **Reskar**, **Sarth**, **Soren-en**,
+**Tessen**, **Therrad**, **Theven**, **Vesari**, **Vesren**, **Yomadden**.
 
 `Ossarai-Vhen` shows the classifier at work: a world keeps its own name and Valkry adds `vhen`
 after it. This is the one piece of the language most outsiders learn first.

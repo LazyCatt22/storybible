@@ -1815,11 +1815,7 @@ primarily a language test, and the people who fail it at this level are not told
 
 ## Open questions
 
-**`rekh` begins with a bare `r`.** No attested word in Valkry does, and 1.6 says none may: a
-flick of the tongue needs a vowel behind it. A coined word that starts with one has to be
-rolled instead, which is the sound of a foreign mouth. `rekh`, the high verb to speak, is the
-only word in the language with this shape and it needs either a new form or a ruling that
-initial `r` is rolled and permitted.
+**Initial `r`.** Ruled: it is permitted, and it marks the word as substrate, because a tap cannot open a word and a rolled onset is the sound of a foreign mouth. The eight words that carry it are loanwords. The two high words that opened on it were re-coined as `kherth` and `kanth`.
 
 **`korv-`, `drev-` and `-var` have no meanings.** All three are bound stems that never go free,
 which is itself unusual enough to be a clue — it is what a word absorbed whole inside an
