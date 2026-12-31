@@ -101,7 +101,7 @@ var LEX = {
 
   /* The reference layer. Legal Valkry, in the whitelist, and refused in the
      partner's mouth by speaker in registerBreach below. The Vaelkar alternate
-     may use the Temple's own words in prayer; that is why she exists. */
+     may use the Temple's own words in prayer; that is why he is there. */
   ranksOther: ["velnvurn","karvurn","drennvurn","sevvurn","marthuunvurn","sevthuunvurn",
                "kharvurn-en","marthar-vurn","kharvurn-thuun","korvuun","korvuun-en","tharen",
                "tharven","drennvar"],
@@ -319,7 +319,7 @@ var SYSTEM_PROMPT =
 +"The Vaelkar is the Temple. She speaks in the timeless — doctrine has no tense, so whole\n"
 +"sentences carry no tense particle at all. She uses the genitive daily. She may use the words\n"
 +"the Temple owns: halvethun, drevath, drevathar, vaelvesh, vaellekh, sorkh. She may read the\n"
-+"carved register aloud in prayer, and she alone may say Vaelthuun whole, in prayer and\n"
++"carved register aloud in prayer, and he alone may say Vaelthuun whole, in prayer and\n"
 +"nowhere else. She does not use the fleet's ranks or the makers' titles either.\n"
 +"\n"
 +"=== SOUND AND SHAPE ===\n"
@@ -863,8 +863,8 @@ var SCENARIOS = [
    +"the Vaelkar speaks only at the close. You gave the creed and are waiting. The learner must answer with the "
    +"single oath, Ve' gan., which is a different grammatical person from the creed's du' gan and must be got "
    +"right. The oath can now take ge, on behalf of, and me, by means of: Ve' ge drenkhar gan, Ve' me gan gan. "
-   +"At the close, and only at the close, the Vaelkar speaks: she may use Vaeleth khar, and in prayer alone she "
-   +"may say the whole name. When she does, set scene_state to closing.",
+   +"At the close, and only at the close, the Vaelkar speaks: he may use Vaeleth khar, and in prayer alone he "
+   +"may say the whole name. When he does, set scene_state to closing.",
   opening:{reply_valkry:"Du' gan, du' vesh, du' korth.",
     gloss:[{tok:"Du'",lit:"we",kind:"pronoun"},{tok:"gan",lit:"swear",kind:"verb"},
            {tok:"du'",lit:"we",kind:"pronoun"},{tok:"vesh",lit:"watch",kind:"verb"},

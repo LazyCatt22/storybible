@@ -799,4 +799,4 @@ vocabulary, or the Temple's, or the makers'. It is not a gap to be closed. Do no
 `LEX.ranks` to "fix" it.
 
 The Vaelkar alternate may use the Temple's own words where the scenario is prayer; that is
-the point of having her.
+the point of having him.
