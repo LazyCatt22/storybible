@@ -688,7 +688,559 @@ erases one, and a spelling survives only as long as there is a boundary to hang 
 
 ## Part Three — Syntax
 
-*To come — the syntax layer writes here.*
+### 3.1 The two laws
+
+Valkry builds its sentences out of word order and small particles, and almost nothing else. Two
+laws govern the particles. Learn them before the lists, because between them they settle every
+question of order in the language, and once they are in hand most of what follows can be worked
+out rather than memorised.
+
+> **The first law: scope grows leftward.**
+> A particle stands before the word it affects, so the particle nearest a word binds it tightest
+> and each particle further left reaches wider.
+
+This is why `ve nu korth` and `nu ve korth` are not the same sentence. In the first, `nu` is next
+to the verb and negates the burning, and `ve` reaches over the whole of it: *did not burn*. In the
+second, `ve korth` is a report of a burning and `nu` reaches over the report: *it is not the case
+that it burned*. Nothing in the language is ordered by convention. Every stack means what its
+order says it means.
+
+> **The second law: word particles lead, clause particles follow.**
+> A particle that affects one word stands in front of it. A particle that affects a whole clause
+> stands after the clause.
+
+`ka` is the oldest member of the second class and for a long time looked like an exception to the
+first. It is not. `ka` does not question the verb, it questions the whole statement, so it goes
+where things that govern whole statements go. Every conjunction and every evidential in the
+language sits in the same place, after the verb, for the same reason.
+
+The two classes sound different as well as behaving differently. A word particle leans forward
+onto the word after it (1.9). A clause particle has nothing after it to lean on, so it leans back
+onto the verb, and the sentence ends on a short unstressed syllable instead of landing. That is
+what a Valkry question sounds like, and it is what a subordinate clause sounds like: a sentence
+that has not come down yet.
+
+### 3.2 The shape of a clause
+
+**Subject, then object, then verb.** The verb is the last word and it carries the stress, and
+everything else in the sentence leads up to it.
+
+    Du' marth vesh.
+    we   line  guard
+    "We guard the line."
+
+Everything that is not the subject and not the verb sits between them, ordered by how closely it
+belongs to the act. The object sits nearest the verb, because it is the thing acted on. Time sits
+furthest from it, because it frames the whole clause.
+
+> subordinate clause — subject — time — ground — instrument or company — beneficiary — object —
+> particles + VERB — evidential — `ka`
+
+No Velakhar fills more than two or three of those at once. The template is there to settle
+arguments, not to be used.
+
+A noun phrase is built the same way, head last:
+
+> relational — genitive — demonstrative — number — NOUN
+
+**Address stands outside the clause.** `Sev`, what a squad calls its sergeant, is not an argument
+of anything and takes no particle. It may come first or last, and last is the ordinary military
+placement. `ka` still closes the clause before it: *Vesh ka, Sev?*
+
+### 3.3 The particles
+
+Every grammatical particle in the language. All are one syllable, all end on a vowel, and none
+takes the stress.
+
+**Word particles** — these stand in front of the word they affect.
+
+| | before a verb | | before a noun |
+|---|---|---|---|
+| `ve` | past | `du` | plural |
+| `na` | now | `ke` | which |
+| `sho` | future | `ha` | this, within the line |
+| `nu` | not | `kho` | that, beyond it |
+| `ta` | order, borne | `da` | of (possessor) |
+| `mo` | order, asked | `la` | at, in, on; during |
+| `kha` | would (irrealis) | `vha` | to, toward |
+| `he` | causative | `su` | from, out of; since |
+| `do` | undergone | `me` | by means of |
+| `te` | is (before a predicate) | `khu` | alongside, with |
+| | | `ge` | for, on behalf of |
+
+**Clause particles** — these stand after the clause.
+
+| | | | |
+|---|---|---|---|
+| `ka` | question | `go` | because |
+| `ho` | seen | `lo` | that (joins a clause to a verb or a noun) |
+| `vo` | told | `so` | if |
+| `ko` | inferred | `tho` | when |
+
+**And two that stand alone.** `tha`, yes. `ne`, no. These are the only words in Valkry that can be
+a whole utterance without landing on a consonant, and that is exactly why they are heard as
+answers and never as statements. A particle on its own is not a sentence; `tha` and `ne` are not
+sentences, they are answers, and the language keeps the two things apart by sound.
+
+### 3.4 The verb
+
+Verbs never change shape (2.8). Everything a verb carries, it carries in the particles in front of
+it, and their order is the first law.
+
+> **order — would — tense — not — valence — VERB**
+
+    Ta nu he korth.
+    order NEG CAUS burn
+    "Do not have it burned."
+
+**Tense.** `ve` past, `na` now, `sho` future, nothing at all for the timeless and the habitual.
+
+**Aspect comes from stacking the tense particles**, and the two orders of a pair are two different
+things.
+
+| | | |
+|---|---|---|
+| `na ve V` | the perfect — a past act whose state holds now | `Sa na ve dren.` "He has died." |
+| `ve na V` | the past progressive | `Sa ve na dren.` "He was dying." |
+| `na sho V` | about to | `Sa na sho dren.` "He is about to die." |
+| `ve sho V` | was about to | `Sa ve sho dren.` "He was going to die." |
+| `sho ve V` | the future perfect | `Sho ve korth.` "It will have burned." |
+
+`Sa ve sho dren` carries the implication that he did not, and it is the shape of every account of
+a man pulled off a wall alive.
+
+**Mood.** `kha` is the irrealis — what is not the case, and the answering half of a condition.
+
+    Du' kha vesh.
+    we IRR stand
+    "We would stand."
+
+    To ve drath so, du' kha ve dren.
+    you PAST break IF, we IRR PAST die
+    "If you had broken, we would have died."
+
+**There is no word for must, and none is needed.** The bare timeless clause already carries the
+general truth, and in this culture what a soldier does and what a soldier must do are not two
+statements.
+
+    Kar vesh.
+    soldier stand
+    "A soldier stands." — and "a soldier must stand."
+
+There is no word for *can* either. Ability and permission are not things this language discusses.
+
+### 3.5 Saying what a thing is
+
+Two nouns standing together with nothing between them is the carved register. It is cut into the
+cliff at the Fall and read in the old liturgy, and it is not spoken.
+
+**Speech predicates with `te`,** which stands in front of the predicate and means *stands as*.
+
+    Sa te kar.          "He is a soldier."
+    To te veln.         "You are a recruit."
+    Du' te khar.        "We are kin."
+    Noth te vurn.       "The night is dark."
+
+`te` behaves as the verb of its clause in every other respect, because that is what it is.
+
+    Sa nu te nhar.      "He is not the enemy."
+    Sa ve te veln.      "He was a recruit."
+    To te gandrath ka?  "Are you an oath-breaker?"
+
+**The carved form is the spoken form with the throat-stop and the particle cut away.** Stone drops
+the apostrophe (1.4); it drops `te` on the same principle, which is that stone does not need to
+write what the ear supplies.
+
+    spoken:   Du' te vael, du' te vesh.
+    carved:   DU VAEL, DU VESH
+
+So the two-word equation a layman may not speak and the four-word sentence he says every day are
+the same sentence at two ages of the language. What is forbidden is the stone form in the mouth,
+not the thought.
+
+A bare noun thrown at somebody is not an equation and takes no particle. `Ordren!` is an act of
+naming, and it stands as it is.
+
+### 3.6 Description
+
+**Valkry has no adjectives.** Nothing is modified. `vurn` is darkness, `huln` is hollowness,
+`thand` is cold, `sorth` is red — all of them nouns naming a state, and the language has three
+ways of putting a state on a thing and no fourth.
+
+**Predicate it** (3.5). This is the open road: anything the language can name, it can predicate.
+
+    Vhen te huln.       "The world is empty."
+    Noth te thand.      "The night is cold."
+
+**Compound it** (2.3). `drenvhen` is a dead world; `nharvhen` is a world the enemy holds. The
+modifier goes first and the head goes last and the result is one word with one stress. This is the
+ordinary way a quality sits on a noun — and it means **a Velakhar cannot describe a thing on the
+spot.** He can only call it by a name the order has already issued. Making a new compound is
+making a new word, and that is done deliberately and by the rules in 2.9, not in the middle of a
+sentence.
+
+**Hang a clause on it** (3.12). For a description nobody has lexicalised, the clause goes in front
+of the noun and closes with `lo`.
+
+    [te vurn lo] noth
+    [STAT dark that] night
+    "the night that is dark"
+
+Three words where English spends one, and that is the point. A man who spends a whole clause
+describing something has decided it is worth a clause.
+
+**There is no more and no most.** Where intensity cannot be avoided, the clause is repeated, which
+among these people is already an event. Comparison is two clauses side by side, one of them
+negated: *we stand, they do not stand*. That is the whole of it.
+
+### 3.7 Ground, direction, and the rest
+
+Valkry puts its relations in front of the noun, in the same slot as `du`. Seven of them.
+
+| | | |
+|---|---|---|
+| `la` | at, in, on; and in time, during | `Du' la thar vesh.` "We keep watch on the held ground." |
+| `vha` | to, toward, into | `Du' vha Marthar sho drok.` "We will go to the wall." |
+| `su` | from, out of; since | `Sa su Ossarai-Vhen vad.` "He comes from Ossarai-Vhen." |
+| `me` | by means of | `Ve' me gan gan.` "I swear by blood." |
+| `khu` | alongside, in company with | `Du' khu nhar nu vesh.` "We do not stand alongside the enemy." |
+| `ge` | for, on behalf of | `Ve' ge drenkhar gan.` "I swear in the name of my dead." |
+| `da` | of — the possessor | `Da ve' marth vesh.` "My line stands." |
+
+**Time is ground.** There is no separate particle for it. `la noth` is *at night*, `la dekhnoth`
+is *in the ten-night*, `la helth` is *during the watch*. The Velakhar reckon time as a position in
+a rotation and the grammar treats it as a piece of terrain.
+
+**A tense particle may stand in front of a time noun.** This is the one place a tense particle
+leaves the verb, and it is how the language says yesterday and tomorrow: `ve thask`, the day past;
+`sho thask`, the day coming; `na helth`, the watch now standing.
+
+**Instrument and company are not the same word.** `me` is a thing used. `khu` is a person beside
+you. Most languages run the two together and this one will not.
+
+**Possession.** `da` marks the possessor, and the possessor comes first:
+
+    da ve' marth        "my line"
+    da sa drenkhar      "his own dead"
+
+Without it the sentence does not parse: `Ve' marth vesh` is *I guard the line*, and *my line
+stands* needs `Da ve' marth vesh.` The old genitive `-eth` does the same job in the high register
+and on high words only — `Vaeleth khar`, Kin of the Quiet; `shurneth`, of the Empire — and it goes
+in the same place, inflected word first, head second.
+
+**A note on `to`.** The `to` in `Vael to vesh.` is the pronoun *you*, in the object slot, and it is
+not a preposition. Every learner reads it as one inside a day. The relational particles are the
+seven listed above, the set is closed, and `to` is not in it.
+
+### 3.8 This and that
+
+Two demonstratives, and the distinction between them is not how far away a thing is. It is whether
+the thing is inside the line or outside it.
+
+| | |
+|---|---|
+| `ha` | this, here, held, ours, within the watch |
+| `kho` | that, out there, beyond the line, not ours |
+
+    ha thar             "this ground"
+    kho vhen            "that world"
+    ha du kar           "these soldiers"
+    la ha thar          "on this ground"
+
+    Kho vhen te nharvhen.
+    "That world is the enemy's."
+
+`kho` is not neutral. It carries the whole weight of a frontier culture that screens strangers for
+years, and using it of something inside the banner is an insult with no insulting word in it.
+
+**There is no word for *here*.** `la ha` would be a relational particle and a demonstrative with
+nothing behind them, ending on a vowel, and a Valkry utterance lands hard or it is not finished.
+So you cannot say *here*: you name the ground. `la ha thar`. `la ha marth`. A sentry does not say
+*over there*; he says which ground he means, which is the only kind of answer a wall accepts.
+
+**There is no word for *now* or *then* either.** Time deixis lives in the tense particles — `na` is
+now, `ve` is then — and a time noun in this language is always a unit: `noth`, `helth`, `thask`,
+`dekhnoth`. For the present as a span rather than a tense, the phrase is `na helth`, the watch now
+standing.
+
+### 3.9 Counting
+
+**The numeral stands in front of the noun and takes the place of `du`.**
+
+    en kar      "one soldier"           du kar      "soldiers" — more than one, count not given
+    dav kar     "two soldiers"
+    tesh kar    "three soldiers"
+    lan kar     "nine soldiers" — a squad
+
+`du` and a numeral never appear together. `du` says *more than one and I am not counting*; a
+numeral counts; saying both is decoration and the language does not decorate.
+
+    Lan kar la Marthar vesh.
+    nine soldier at Marthar stand
+    "Nine soldiers hold the wall."
+
+    Du' tesh noth ve vesh.
+    we three night PAST stand
+    "We stood three nights."
+
+Counting a thing and naming a thing are different acts. `dekh kar` is ten soldiers, counted.
+`dekhkar` fused is a word for a unit of ten, the way `dekhnoth` is a word for a period of ten
+nights. The phrase counts; the compound names.
+
+**Above ten,** the greater number leads and is added to; a lesser number leading multiplies what
+follows.
+
+| | | | |
+|---|---|---|---|
+| `dekh-en` | 11 | `dav-dekh` | 20 |
+| `dekh-dav` | 12 | `tesh-dekh` | 30 |
+| `dekh-lan` | 19 | `lan-dekh` | 90 |
+| | | `dekh-dekh` | 100 |
+
+Past a hundred the language stops. There is no root for a hundred or a thousand; `dekh-dekh` is ten
+tens and is as far as counting goes.
+
+**Order.** A numeral before the noun counts it; a numeral after the noun ranks it.
+
+    en kar      "one soldier"           kar en      "the first soldier"
+    tesh noth   "three nights"          noth tesh   "the third night"
+
+### 3.10 Orders
+
+A bare verb in Valkry is not an order. `Vesh.` with the subject dropped is *I stand*. `Sho drath.`
+with the subject dropped is *you will break*, which is a warning and not an instruction. Dropping
+the subject is ordinary ellipsis and it already carries two different persons, so an order has to
+be marked, and it is marked with a word rather than with the voice. Valkry carries nothing in its
+pitch (1.9). A language that will not sing is not going to shout its chain of command.
+
+**Two imperatives, and the difference between them is not politeness.** It is who carries the
+weight of what happens next.
+
+**`ta`** — the order you are answerable for. Downward through a chain, a sentry to a stranger, a
+Vaelkar to a penitent. What `ta` says is not *I outrank you* but *this is mine now*.
+
+**`mo`** — the order you are asking for. Between equals, where the speaker has no standing to
+compel, and from anyone to the Quiet. It is not the softer of the two. It is the heavier, because
+nobody is underwriting it.
+
+    Ta skar.            "Stop."             a sentry, to someone walking out of the mist
+    Mo sevh.            "Hold."             one soldier to another, with nothing between them
+                                            but the asking
+    Veln, ta vesh.      "Recruit — stand watch."
+    Sa ta vad.          "He is to come."
+
+Both stand leftmost, outside tense, because an order is not placed in time.
+
+**Negation.** `nu` keeps its ordinary place next to the verb, and a prohibition is the imperative
+with a negated act inside it.
+
+    Ta nu drath.        "Do not break."
+    Mo nu drath.        "Don't break."      asked, not ordered
+
+Put `nu` outside the imperative instead and the first law does the rest: it negates the order and
+not the act.
+
+    Nu ta skar.         "The order to stop is lifted."
+
+**A request is not bare.** There is no word for please and none is wanted; a request is `mo`, and
+the asking is in the particle.
+
+### 3.11 Asking
+
+**`ka` closes every question**, polar and otherwise, and nothing follows it but a name in address.
+A question that asks about one piece of the sentence puts the question word in the slot where the
+answer would sit and leaves everything else where it was.
+
+**There is one interrogative: `ke`, which.** It stands in front of a noun, in the slot `du` takes,
+and the noun does the rest.
+
+| | | |
+|---|---|---|
+| who | `ke kar` | which one — the bible glosses `kar` as *soldier; one*, and in the order's mouth those are the same question |
+| what | `ke gond` | which thing, which matter |
+| why | `ke thar` | which ground — a people whose core verb is *to stand* ask for a reason by asking which ground a thing stands on |
+| how | `ke nalk` | which road |
+| when | `ke noth`, `ke helth`, `ke dekhnoth` | which night, which watch, which ten-night |
+| where | `la ke tark`, `la ke thar` | at which ground |
+| which | `ke` + any noun | |
+
+    Ke kar ve dren ka?              "Which one died?"
+    To su ke vhen vad ka?           "Which world do you come from?"
+    To ke thar ve drath ka?         "Why did you break?"
+    To ke nalk ve vad ka?           "How did you come?"
+    To la ke tark vesh ka?          "Where are you standing?"
+
+**Why and where are one word apart and the difference is the particle.** `ke thar` standing on its
+own asks for a reason. `la ke thar` asks about a position. Learn the pair together.
+
+Valkry still cannot ask any of these in the abstract. It asks *which thing*, *which ground*,
+*which road*, and the assumption underneath — that the set of possibilities is already known and
+agreed — is the assumption the whole culture runs on.
+
+**Answering.** The language answers a question by saying the verb again, with its particles.
+
+    To na drath ka?     →   Na drath.           "Yes."
+                        →   Nu drath.           "No."
+    To ve korth ka?     →   Ve korth.           "Yes."
+                        →   Ve nu korth.        "No."
+    Vesh ka?            →   Vesh.               "Yes. Held."
+
+Every answer therefore lands on a hard stressed word, like everything else said in this language.
+There is no cheap agreement in Valkry: you cannot grunt assent, you say the thing again.
+
+`tha` and `ne` are the short forms, for an answer with no verb to echo and for an answer given on
+its own. They may stand alone or come first and be followed by the full answer — `Tha. Na drath.`
+— and they go nowhere else. Where the question is about standing, the attested answer outranks
+them both: `Vesh ka?` takes `Vesh.`
+
+A bare `nu` is not a word. It is the bound negator and it cannot stand by itself. The flat refusal
+a man gives an order he will not carry is `Nek.`
+
+A question about one piece of the sentence is answered with that piece, bare:
+
+    Ke kar ve dren ka?  →   Sevkar.             "The sergeant."
+
+### 3.12 Joining clauses
+
+**There is no conjunction in Valkry, and the language does not want one.** Clauses are set side by
+side and the relation between them is read off what they say. The creed is the model and it is the
+only model:
+
+    Du' gan, du' vesh, du' korth.
+    "We swear, we watch, we burn."
+
+The subject is repeated in each. That repetition is not clumsiness; it is what binds the three
+together, and a culture that recites binds by repeating rather than by joining. Where English
+would list inside one clause, Valkry says the clause again.
+
+**And** is juxtaposition. **But** does not exist: the second clause negates what the first implied,
+and that is the whole of the adversative. *Du' vesh. Du' nu sevh.* — we stood; we did not hold. A
+concessive is a device for arguing a case, and these people do not argue cases.
+
+**Or** is two questions in a row, the second answering the first:
+
+    To vesh ka? To drath ka?
+    "Do you stand, or do you break?"
+
+**A subordinate clause always comes first.** It has to. The sentence lands on its main verb, and
+nothing may follow that verb but a clause particle and a name. So the condition leads, the reason
+leads, the timing leads, and the main clause comes down last.
+
+| | | |
+|---|---|---|
+| `so` | if | `To drath so, du' dren.` "If you break, we die." |
+| `tho` | when | `Nhar vad tho, du' marth vesh.` "When the enemy comes, we hold the line." |
+| `go` | because | `Sa ve dren go, du' ve korth.` "Because he died, we burned." |
+| `lo` | that | `Ve' sa ve dren lo sath.` "I saw that he died." |
+
+The prosody does the parsing. A subordinate clause ends on a short unstressed particle and does
+not land; the main clause lands. The voice staying up is the signal that more is coming — which is
+also why a question in this language sounds like an unfinished sentence.
+
+**Relative clauses** use the same `lo` and stand in front of the noun they describe, as every
+modifier in the language stands in front of its head. The gap is the head itself; the clause
+carries no word in that role.
+
+    [ve vesh lo] kar                "the soldier who stood"
+    [du' ve sekh lo] ordren         "the risen dead we put down"
+    [te vurn lo] noth               "the night that is dark"
+
+### 3.13 Evidence
+
+The Velakhar fight an enemy whose weapon is sound turned on the mind. In that war the question
+that decides whether a report is acted on is not when a thing happened. It is whether it came in
+through your own eyes or through somebody's voice. Valkry marks that, on every report, in a
+particle at the end of the clause.
+
+| | |
+|---|---|
+| `ho` | seen. It came in through the body. |
+| `vo` | told. It came by voice. |
+| `ko` | inferred. Nobody saw it; this is what the ash and the empty ground say. |
+
+    Nhar ve vad ho.     "The enemy came. I saw them."
+    Nhar ve vad vo.     "The enemy came. I was told."
+    Nhar ve vad ko.     "The enemy came. I am reading it off the ground."
+    Nhar ve vad ho ka?  "Did the enemy come — did you see it yourself?"
+
+**A report with no evidential is a report nobody is standing behind,** and a sevkar will ask for
+one. That is the grammar enforcing what the culture needs enforced, and it is the first thing a
+foreigner gets wrong.
+
+`vo` is the one said carefully. To mark a thing as told is to say it reached you by voice, and in
+this culture that is not a neutral place for a thing to have come from. A man who marks a claim
+`vo` has done the correct thing and has also said how much of it he will stand on.
+
+The evidentials sit after the verb and before `ka`. They do not appear on a subordinate clause: a
+clause hung off another is not an assertion and has no evidence to give. They do not appear on the
+creed or on `Vesh.` either, because neither is a report about the world.
+
+### 3.14 Causing, undergoing, and turning a verb back on itself
+
+**`he` — causative.** The causer is the subject, the one made to act is the object, and `he` sits
+next to the verb.
+
+    Ve' du dren he korth.
+    I PL dead CAUS burn
+    "I had the dead burned."
+
+A Drennar does not burn the dead. He has them burned, and the difference is the whole of his
+office.
+
+    Sevkar veln he vesh.            "The sergeant put the recruit on watch."
+
+**`do` — undergone.** It puts the thing acted on into the subject slot and takes the actor out of
+the sentence altogether. There is no by-phrase. The actor cannot be put back.
+
+    Thar ve do sevh.                "The ground was held."
+    Marth ve do drath.              "The line was broken."
+
+Because `do` cannot name an actor even when the speaker knows perfectly well who it was, using it
+when you do know is heard as evasion. A man who says *the gate was opened* rather than saying who
+opened it has said something about himself, and everyone in the room has heard it. It is the one
+construction in the language that can be used dishonestly.
+
+**Reflexive and reciprocal take no particle. The pronoun is simply said twice.**
+
+    Ve' ve' sevh.       "I hold myself."                    which is the dampening, in three words
+    Du' du' vesh.       "We keep watch over one another."   which is what a squad is
+    Sa sa sekh.         "He put himself down."
+
+`Sa sa sekh` can only be reflexive. *He put the other one down* requires the other one to be
+named — `Sa kho kar sekh` — because a language spoken by people who screen strangers for years
+does not let you leave a third party unspecified.
+
+### 3.15 The attested sentences, parsed
+
+Everything the bible records, read under the rules above.
+
+| | |
+|---|---|
+| `Du' marth vesh.` | Subject, object, verb. "We guard the line." |
+| `Du' vesh.` | Subject dropped to nothing, verb last. "We stand." |
+| `Vesh.` | Subject dropped. *I stand* — an act, not an order and not a report. |
+| `Vesh ka?` | The everyday greeting, and an echo question: its answer is its own verb. |
+| `To na drath ka?` | Subject, tense, verb, `ka` closing. "Are you breaking?" |
+| `Vael na vesh.` | A statement of what is happening. "The Quiet is watching." |
+| `Vael to vesh.` | The same clause without `na`, and timeless. See below. |
+| `Nhar to vesh.` | The same shape, one word changed, and never said twice. |
+| `Sho vad.` | Future, subject dropped. Not an order: there is no `ta` on it. |
+| `Sho drath.` | Future, subject dropped. A warning, not an instruction. |
+| `Ve' gan.` | The one man's oath, against the creed's `du' gan` for the many. |
+| `Du' gan, du' vesh, du' korth.` | Three clauses, nothing between them. The model for all joining. |
+| `Ordren!` | A bare noun thrown at a person. Naming, not predication. |
+| `Vaeleth khar` | Genitive first, head second. |
+| `Ossarai-Vhen` | A name and its classifier. |
+| `du kar` | Plural particle, noun. |
+| `Du vael, du vesh.` | Carved. The spoken form is `Du' te vael, du' te vesh.` |
+| `Du dren, du sevh.` | Carved. The spoken form is `Du' te dren, du' te sevh.` |
+
+**`Vael to vesh.` is the blessing, and the grammar of it is worth seeing.** It is a plain timeless
+clause — the Quiet, you, watches — with no particle on the verb at all. Set it beside `Vael na
+vesh.`, which is a report of a fact, and the whole difference is `na`. **A timeless clause whose
+subject is something nobody can command reads as a wish.** That is how Valkry blesses and how it
+curses, and the language needs no other machinery for either. `Nhar to vesh.` is built the same
+way and is the worst thing one Velakhar can say to another.
 
 ---
 
@@ -736,3 +1288,40 @@ matter and has never been fixed.
 should be one sign in the native script; the two-letter spellings are an artefact of writing
 Valkry in Imperial letters. The liturgical hand also drops the apostrophe and keeps the sound,
 which a script has to account for.
+
+**Three particles were re-coined beyond the five the reconciliation struck.** The five impossible
+ones were struck for carrying `i`. Three more fall foul of Part One: 1.6 does not let a word open
+on a bare `r`, which rules out the stative and the allative as first written, and 1.1 says plainly
+that no new word begins with `sh`, which rules out the witnessed evidential. They are `te`, `vha`
+and `ho` in Part Three. The substitutions are inside the sound laws, but they were not on the
+reconciliation's list and should be confirmed rather than assumed.
+
+**1.6's list of vowel-final words is short.** It names `du ve na sho nu ka ke to sa` as the only
+words in the language that end on a vowel, and it was written before the lexicon coined `tha` and
+`ne` and before Part Three set out the particle inventory. The principle is untouched — content
+words close on a consonant, function words do not — but the list needs extending, and so does the
+corpus table at 1.11.
+
+**`Sarn dorn.` is a bare-verb order.** The lexicon gives it as a set phrase, *carry the name*, said
+to a soldier donning a refit Marlock. Under 3.10 an order carries `ta` or `mo` and a bare verb is
+not an order, which makes the phrase either a frozen formula outside the grammar — plausible, for
+something said at a fitting — or `Ta sarn dorn.` It cannot be both.
+
+**All, many, few, none.** The collective `-y` gives the whole body of a high word and `du` gives an
+unstated plural, and between them there is nothing. `sketh` and `nusketh` cover always and never in
+time and do not reach quantity. The creed and the rites reach for *all* constantly and the
+language cannot say it. Related, and already open above under **Degree**: 3.6 settles intensity as
+repetition of the clause and comparison as two clauses side by side with one negated, which closes
+part of that question and leaves a true gradient unavailable.
+
+**There is, and there is not.** `te` predicates and does not assert existence, so a sentry cannot
+say *there is nothing out there*, which on a wall is the most common true sentence there is.
+Whether existence is a use of `te`, a verb, or a thing the language declines to say is unsettled.
+
+**Purpose.** `go` gives the reason a thing happened. Nothing gives the reason a thing is being
+done — no *in order to*, no purposive clause. An army issues more purposes than causes.
+
+**Two close pairs in the particle inventory.** `ko`, the inferred evidential, sits one vowel from
+`ka`; `te`, the copula, sits one vowel from the pronoun `to`. Both pairs are kept apart by position
+in the sentence, which is the same defence 1.11 makes for `ke` beside `ka`, and both are
+high-frequency enough that a phonological ruling is worth having rather than assuming.
