@@ -786,3 +786,17 @@ Two of these are structural rather than lexical and will shape more than they lo
 they should: the absence of an imperative, which a military language is a strange thing
 to lack, and the absence of any adjective, which means nothing in Valkry can be
 described, only named and acted upon. Both are the author's.
+
+---
+
+## Author's rulings on this spec
+
+**The partner's rank vocabulary stays narrow.** Seventeen rank words from the other
+pillars — `Kharvurn-thuun`, `Halvethun`, `Korvuun`, `Tharen`, `Drennvar`, `Tharven` and
+the rest — are held in the app's reference layer but refused in the partner's mouth. This
+is deliberate and ruled by the author: a Marthar line sergeant does not carry the fleet's
+vocabulary, or the Temple's, or the makers'. It is not a gap to be closed. Do not widen
+`LEX.ranks` to "fix" it.
+
+The Vaelkar alternate may use the Temple's own words where the scenario is prayer; that is
+the point of having her.
