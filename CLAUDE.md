@@ -84,6 +84,26 @@ Put scripts in the scratchpad directory, not the repo.
   in the bible. Additive; retire by marking, never by deleting.
 - `prompt-templates/` — image prompt templates and `locked-designs.md` (locked visual
   designs; these are offices and uniforms, not character likenesses).
+- `valkry/` — the Valkry language in full. See below.
+
+## Where Valkry lives (author's ruling)
+
+The complete language does NOT go in the bible. It would swamp an entry that is already
+the largest in the document.
+
+- **The bible's `valkry` entry keeps what a writer needs at the desk**: what the language
+  is and where it came from, how it sounds in a paragraph, the register ladder in brief,
+  naming conventions, the handful of phrases that actually appear in prose, and pointers
+  to the files below.
+- **`valkry/GRAMMAR.md`** — the full reference: phoneme inventory, phonotactics, stress
+  and sandhi, derivational and inflectional morphology, historical sound changes, and the
+  complete syntax.
+- **`valkry/DICTIONARY.md`** — every word, with form, meaning, register, derivation and
+  source.
+- **`valkry/CORPUS.md`** — every attested utterance with gloss and source, the texts
+  written in the language, and the validator script.
+
+A word is canon when it is in the dictionary. The bible quotes; it does not duplicate.
 
 ## Reading answers aloud
 
