@@ -176,3 +176,32 @@ already carry, and no collision with any of the 253 forms now in the language.
 thing*, *which ground*, *which road* — the interrogative remains `ke` alone, and the
 assumption that the set of possibilities is already known and agreed survives intact. The
 holes close without the language becoming anybody else's.
+
+---
+
+## Found during the writes
+
+### Initial `r` — RULED HERE
+
+Phonology, writing GRAMMAR.md, found that `rekh` begins with a bare `r`, which no attested
+word does: a tap has nothing to flick against at the head of a word, so an initial `r` has to
+be rolled, and a rolled initial is the mark of a foreign mouth.
+
+It reported one instance. There are nine. No attested Valkry word begins with `r`, and the
+lexicon coined `ralk`, `ranth`, `rask`, `rekh`, `relth`, `rolk`, `rond`, `rulk` and `rulth`.
+
+**Initial `r` is permitted, and it marks the word as substrate.** The rolled onset is
+audibly foreign, which is exactly what Rule 6's absorbed layer is for: a Velakhar hearing one
+of these hears a word that came in with somebody else's people. Seven of the nine are already
+marked common or substrate and stand unchanged.
+
+**Two must be re-coined, because they are marked high.** A Valkar-descended word cannot open
+on the one sound that announces a foreign mouth.
+
+- `rekh` — to pronounce; to give the word; an order given
+- `ranth` — to rise; to stand up
+
+What this buys, beyond closing the hole: **`rulth`, anger, is a loanword.** The Velakhar have
+no native word for it. The one they use came in from the peoples they absorbed, and it is
+audible in the first syllable every time it is said — in a culture that trains the emotional
+life flat from childhood. `rask`, a wound, and `relth`, light, come in the same way.
