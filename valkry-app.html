@@ -433,6 +433,11 @@ details.lesson .body{padding:0 var(--s-4) var(--s-4)}
   .plate,.row,.prompt,details.lesson{border:1px solid CanvasText}
   :focus-visible{outline-color:Highlight}
 }
+  .voicebar{margin:0;padding:.35rem .6rem;border-radius:.4rem;font-size:.78rem;line-height:1.3;
+    flex-basis:100%;order:9}
+  .voicebar.bad{background:#5a1d1d;color:#ffd9d9}
+  .voicebar.good{background:#1d3a2a;color:#cfe9da}
+  .voicebar.wait{background:#333;color:#ddd}
 </style>
 </head>
 <body>
@@ -441,6 +446,7 @@ details.lesson .body{padding:0 var(--s-4) var(--s-4)}
 
 <header class="top">
   <h2 id="modename">Words</h2>
+  <p id="voicebar" class="voicebar" role="status" aria-live="polite" hidden></p>
   <div class="seg" role="group" aria-label="Reading">
     <button type="button" id="rsDark" aria-pressed="false">Dark</button>
     <button type="button" id="rsGloss" aria-pressed="true">Glossed</button>
@@ -712,6 +718,8 @@ function markCapsSettled(){
   CAPS_SETTLED = true;
   var w = capsWaiters; capsWaiters = [];
   w.forEach(function(f){ try { f(); } catch(e){} });
+  try { paintVoiceBar(); } catch(e){}
+  try { renderRules(); } catch(e){}
 }
 
 function bootCaps(){
@@ -738,6 +746,7 @@ function capsSettled(){
   try { renderSpeak(); } catch(e){}
   try { refreshComposer(); } catch(e){}
   try { renderRules(); } catch(e){}   /* the voice readout lives here and must not go stale */
+  try { paintVoiceBar(); } catch(e){}
 }
 
 /* ---- tier 3: the browser's own voice ---------------------------------------
@@ -762,6 +771,29 @@ function pickVoice(){
   return true;
 }
 function anyRecording(){ for (var k in AUDIO_FILES) if (audioFileFor(k)) return true; return false; }
+/* Which voice is actually speaking, stated in the header. The three faults sound
+   identical and only this tells them apart. */
+function paintVoiceBar(){
+  var b = document.getElementById("voicebar");
+  if (!b) return;
+  b.className = "voicebar";
+  var noRuntime = !(window.claude && typeof window.claude.use === "function");
+  if (noRuntime){
+    b.classList.add("bad");
+    b.textContent = "No artifact runtime on this page, so there is no Claude voice here at all \u2014 what you hear is your device's own. Open it on claude.ai.";
+  } else if (!CAPS_SETTLED){
+    b.classList.add("wait");
+    b.textContent = "Asking for the Claude voice\u2026";
+  } else if (!CAP.tts){
+    b.classList.add("bad");
+    b.textContent = "The Claude voice was asked for and not given" + (VOICE_LOG.lastError ? " (" + VOICE_LOG.lastError + ")" : "") + ". You are hearing your device's own voice, which cannot say Valkry.";
+  } else {
+    b.classList.add("good");
+    b.textContent = "Claude voice ready" + (VOICE_LOG.speaks ? " \u2014 last spoken by " + VOICE_LOG.lastSpeaker : "") + ".";
+  }
+  b.hidden = false;
+}
+
 function probeSpeak(){
   var was = CAN_SPEAK;
   sysHasVoices = pickVoice();
@@ -957,12 +989,19 @@ function speakClaude(respell, btn, valkry){
   var vname = voiceNow();
   var opts = { rate: r, language: "en" };
   if (vname) opts.voice = vname;          /* named, or the viewer's own when blank */
-  try { p = t.speak(text, opts); VOICE_LOG.lastSpeaker = "Claude voice (" + (vname || "your own") + ")"; VOICE_LOG.speaks++; }
+  try { p = t.speak(text, opts); }
   catch(e){ VOICE_LOG.lastError = "speak() threw: " + ((e && e.message) || e); speakSystem(respell, btn, true, valkry); return; }
-  Promise.resolve(p).then(function(){ clearActive(); }, function(err){
+  Promise.resolve(p).then(function(){
+    /* only now is it true that the Claude voice spoke */
+    VOICE_LOG.lastSpeaker = "Claude voice (" + (vname || "your own") + ")";
+    VOICE_LOG.speaks++;
+    try { paintVoiceBar(); } catch(e){}
+    clearActive();
+  }, function(err){
     var code = (err && err.code) || "";
     VOICE_LOG.lastError = "speak() rejected: " + (code || (err && err.message) || "no code");
-    if (code === "not_granted"){ CAP.tts = null; probeSpeak(); speakSystem(respell, btn, true, valkry); return; }
+    try { paintVoiceBar(); } catch(e){}
+    if (code === "not_granted"){ CAP.tts = null; probeSpeak(); try { paintVoiceBar(); } catch(e){} speakSystem(respell, btn, true, valkry); return; }
     if (code === "rate_limited" || code === "busy"){
       noteUnder(btn, code === "busy" ? "Listening to you. Press again when you have finished."
                                      : "Too many at once. A moment, then press again.");
@@ -978,6 +1017,7 @@ function speakSystem(respell, btn, fallback, valkry){
      and it says so, because a learner must never take that sound for the language. */
   if (fallback) noteUnder(btn, "The device's own voice \u2014 not a Valkry voice. It will sound wrong.");
   VOICE_LOG.lastSpeaker = "the device's own voice";
+  try { paintVoiceBar(); } catch(e){}
   try { synth.cancel(); } catch(e){}
   var parts;
   if (stressOn()) parts = respell.split(/[-\s,]+/).filter(function(s){ return s.length; });
@@ -4448,6 +4488,7 @@ function rerenderAll(){
   var oldGo = goMode;
   goMode = function(m){ if (mode === "speak" && m !== "speak") sessionEnd(); oldGo(m); };
   bootCaps();
+  paintVoiceBar();
 })();
 
 </script>
