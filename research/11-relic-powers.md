@@ -339,3 +339,19 @@ One rule covers all of it: whatever their body did to hold up against a steady t
 3. Do shadows come out of him, or appear wherever he likes? Inside Out needs the first.
 4. Can a Relic's power sense the shadows he carries, and can he be made to leave some behind when he jumps? Harbour needs both.
 5. Does every Relic strengthen the wielder's body, or only his? Without that, many of these people are ordinary in a fist fight.
+
+---
+
+# Drag Line, as the author is developing it (1 January 2027)
+
+**The author's:**
+- The wielder knows whose rope it is by touching it. No belonging or scent is needed.
+- They can knot thousands of people at the same time and stop them moving.
+- To stop one target they can use any crossing on the target's path, even with a stranger.
+- A crowded place can make one rope fainter or harder to find.
+
+**Suggested to him, not yet agreed:**
+- A knot is tied by hand at the place where the paths crossed. The ropes stop paying out, so each person's step pulls the others back.
+- Thousands in one knot pull in every direction at once, so nobody moves. If they all pull the same way together, they can beat it.
+- A big knot lasts only while the wielder stays there holding it.
+- A faster-than-light ship breaks the rope, as Devansh's jump does.
