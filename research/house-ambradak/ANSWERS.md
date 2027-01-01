@@ -5,3 +5,7 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 1. **What does it hold that the others cannot do without?** His own answer: it owns many of the major mineral worlds and asteroid belts, and systems rich in very valuable resources that the entire Empire needs.
 
    **1b. What does Korrath do, then?** They hold different things. Andromeda is so large that it does not matter: every House has its own factories and resources. Ambradak's major trade is exporting minerals, and it is known for metal planets, asteroid belts, and systems with rare things in them.
+
+2. **Why is it semi-core?** C, the border moved. It was a border House for a very long time. Then the alien war caused a major shift in who owns what part of the galaxy, and it became semi-core.
+
+**His rule for this House's entry:** it speaks of Ambradak only. Nothing about other Houses, and nothing he has not said. He will tell the relationship between Korrath and Ambradak himself.
