@@ -2538,7 +2538,7 @@ words to matter in a rename: `Tharkuun` against `Marthuun` and `Vaelthuun`; `Kor
 | Nyralis | 31 | 1 | 6 | Imperial Great House, water-world |
 | Korrath | 12 | 1 | 2 | Imperial Great House, extreme industrial |
 | Sarath | 6 | 1 | 0 | Imperial Great House, disgraced core |
-| Tharkuun | 5 | 1 | 1 | Imperial Great House, semi-core |
+| Tharkuun | 5 | 1 | 1 | Imperial Great House, semi-core. Since renamed House Idnir Wolb Ambradak |
 | Varadan | 6 | 1 | 0 | Imperial Great House, frontier oath-keepers |
 | Virell | 9 | 1 | 1 | Imperial Great House, frontier military culture |
 | Halgard | 24 | 2 | 2 | the Halgardi homeworld |

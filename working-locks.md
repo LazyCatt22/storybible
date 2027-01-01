@@ -883,7 +883,8 @@ The apex of the Inquisition — answers to Saa and the Sevhar (Saa the final say
 ## 15. The Relic wielders and their Houses (agreed in conversation, not yet in the bible)
 
 - **The Drag Line wielder is from House Virell.** Her power is in `shortlisted-powers.md` and her look is in `prompt-templates/locked-designs.md`.
+- **The Dead Stop wielder is from House Idnir Wolb Ambradak** (called Ambradak; it was Tharkuun). His people were shaped by the Zenith for a heavy, frozen, thin-aired world, and he comes from the edge of its ice. The research is in `research/dead-stop-wielder/`.
 
 ### Open
 - Her name, her history, and how a House that is born for war sees her.
-- The Dead Stop wielder's House.
+- The Dead Stop wielder's name and history, and whether his frozen planet is the House's seat or a world it holds.
