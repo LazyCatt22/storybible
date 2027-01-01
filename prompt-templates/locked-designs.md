@@ -171,6 +171,34 @@ Human anchor sref (see midjourney-template.md), painterly-realistic, matched to 
 
 ---
 
+## THE DRAG LINE WIELDER (name not decided)
+
+**Role:** a Relic wielder. Her power is Drag Line (see `shortlisted-powers.md`). Name, House and history are the author's to decide.
+
+**Reference image:** `concept-images/drag-line-wielder-REFERENCE.png`. Every new image of her starts from this one.
+
+### Locked Visual Canon
+- **Age and build:** a woman in her early thirties. An ordinary sporty build, slim and fit like a runner. No bulging or defined muscles.
+- **Face:** natural, intelligent, oval, straight nose, fair warm skin with a slight flush. Calm and focused. She has a crazy side, and it does not show.
+- **Eyes:** completely plain white while she is seeing the threads. No pupil, no iris, no glow.
+- **Hair:** shoulder length, loose and windblown. Golden blonde from the roots to the middle, with the ends of almost every lock fading into deep purple. No purple at the roots.
+
+### Outfit (Locked)
+- Fitted white high-neck top with pale grey side panels.
+- Short, sharply cut white jacket with a high, uneven collar, falling into two long split tails with a deep purple lining.
+- One narrow dark charcoal strap across the chest and a slim charcoal belt, both with small brushed-gold buckles.
+- White trousers with a charcoal stripe down the outer side. Bare hands.
+
+### The Threads
+- Thin, light grey, almost invisible and weightless, like a single hair.
+- **One strand is one strand.** It never forks or splits.
+- Never heavy rope, cord, or a glowing beam.
+
+### Scene Style
+- Simple and uncluttered, with a lot of open space. Painterly, soft morning light, in white, pale gold, dusty violet and grey.
+
+---
+
 ## Update Protocol
 
 1. When a design changes, edit the entry here — old canon becomes RETIRED (kept in the doc as a record of what NOT to do), new canon becomes the working locked state.
