@@ -23,12 +23,12 @@ Nothing here is canon yet. This is what three reports agree on, once the other t
 
 ## The man
 
-- **Height and weight:** about 1.66 metres and 72 to 75 kg. Short, but not tiny.
-- **Build:** the weight sits low. Sloping shoulders, thick neck, heavy hips, thighs and calves, ordinary arms.
+- **Height and build (the author's choice):** tall and lean, about 1.90 metres. Most of his people are shorter, because a tall body has to lift its blood further. He can live with it because of the deep chest and the strong calves. Thick neck, thick wrists and ankles, strong thighs, ordinary arms.
+- **Ears (the author's choice):** a slight elfin point.
 - **Chest:** deep from front to back, not wide.
 - **Skin:** brown face and hands, much lighter under his clothes.
 - **Face:** long and lean. Everything soft has been pulled down for fifty years.
-- **Hands:** warm, oiled and cared for. At most one old frost injury.
+- **Hands:** warm, oiled and cared for. Dark red in the cold. At most one old frost injury.
 - **Movement:** short quick steps, then a stop to breathe. He never twists on a planted foot and never drops anything.
 - **Standing:** his top half is the stillest in the room, but his weight is always shifting slowly from leg to leg. In heavy gravity, standing truly still makes the blood sink and a man faint.
 - **Speech:** one breath, one short thing, then silence. Quiet and clear.
@@ -44,7 +44,7 @@ Nothing here is canon yet. This is what three reports agree on, once the other t
 ## The author decides
 
 1. **Decided by the author: the Zenith shaped his people for this world.** He is a meta-human and not a regular human. The author chose three things they shaped: a chest far deeper than any human's, hands that flood with warm blood and turn dark red in the cold, and short heavy legs whose calves help pump the blood back up. Nobody in the story knows it was done, because the bible says the Empire has no idea its peoples were made.
-2. Does he come from the thawing belt or from the edge of the ice?
-3. Which of the three looks?
+2. **Decided by the author:** he comes from the edge of the ice.
+3. **Look:** built on the third one, The Long Sleeve. Newest picture: `concept-images/dead-stop-wielder-4.png`, waiting for his approval.
 4. How old was he when he took the Relic? Wielders age more slowly.
 5. Which hand does he touch with?
