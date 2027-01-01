@@ -70,6 +70,21 @@ Always this pattern, never a blind string replace on the raw file:
 
 Put scripts in the scratchpad directory, not the repo.
 
+## The bible's web page (author's ruling)
+
+He reads the bible on a private page, and **it is updated every time the bible changes**, without
+being asked: https://claude.ai/artifact/3kKGqxvh7xcwqfLYdxJedR
+(slug `163e854a-f21d-481c-b698-d18af5a2134c`).
+
+After `story_mindmap.html` is edited, verified and pushed:
+
+1. `python3 tools/bible_page.py <a scratchpad folder>`. It prints the names of the pictures.
+2. Look up the page's live version, then republish to that slug with that as `base_version`. Send
+   `index.html`, and any picture the page does not already hold. Never make a second page.
+3. Give him the link, and say "updated", never "published": only he can open it.
+
+Edits he makes with the page's own Edit button stay in his browser and never reach the bible.
+
 ## Git
 
 - Branch: `claude/document-review-structure-gy6s0k`. Develop and push there. Never push
