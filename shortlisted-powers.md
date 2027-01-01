@@ -53,7 +53,7 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 
 ---
 
-## 2. Dead Stop (being worked on)
+## 2. Dead Stop
 
 **In one line.** Everything in the universe is moving, even things that look still. This wielder touches a thing and makes it stop.
 
@@ -81,35 +81,3 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 - **The time of day sets the direction.** They cannot aim a thing that is left behind. The planet moves one way through space, and where the wielder is standing on it decides which way that is for them. At midday and at midnight things fly off sideways, in opposite directions. At dusk they go up. At dawn they go into the ground.
 - **Only the thing they touched stops.** Anything loose inside it or on it keeps moving.
 - **Thirty things at once.** There is no limit on size. They can stop a planet. A planet stopped against its star has nothing keeping it in orbit, and it falls into the star.
-
----
-
-## 3. Peak (was Tidemarks, being worked on)
-
-**In one line.** This wielder looks at a thing and makes it better at being what it is.
-
-**How it works**
-- **Everything that makes it what it is improves together.** They do not improve one skill. A soldier who is raised gets better at the whole of being a soldier: aim, speed, strength, calm, judgement, and knowing what is about to happen.
-- **It keeps growing.** The longer the wielder keeps at it, the better the target becomes.
-- **It is done by looking.** It reaches as far as they can see. If they can see a thousand soldiers, they can raise a thousand. Seeing them on a screen counts, however far away they are.
-
-**The abilities**
-- **Raise.** They look at a person or a thing, and it starts to become better at what it is.
-- **Choose.** A person is many things at once. The wielder decides which of them to raise, and everything that belongs to that one rises with it.
-
-**Limits**
-- **There is a top.** It is very high, and far beyond what training could reach, but it is not endless.
-
-**Suggested, not yet agreed**
-- **Raise together.** A group can be raised as one thing. The people in it get better at acting as a group, as well as each one getting better alone.
-- **Raise the bad as well as the good.** It works on anything, so it works on harmful things too. Fire becomes better at being fire. A wound becomes a better wound. This is how the wielder can beat an army alone.
-- **They cannot add what is not there.** There has to be something to raise.
-- **The more they raise, the slower it goes.** One person rises quickly. A thousand rise slowly.
-- **It fades when they stop looking.**
-- **The rest of the person shrinks.** As one side of a person rises, the other sides sink. Raised very high as a soldier, there is little left of them except the soldier, until it fades.
-- **What it looks like.** The target looks more real than everything around it, as if it is the only thing in focus.
-
-**Still open**
-- Whether they can raise themselves.
-- Whether they can raise another Relic wielder.
-- Whether a recording counts, or only something seen as it happens.
