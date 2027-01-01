@@ -228,7 +228,7 @@ Human anchor sref (see midjourney-template.md), painterly-realistic, matched to 
 - A heavy, open, knee-length coat with a tall stiff collar. Almost white on the shoulders, fading to burnt orange at the hem. No belt, no buttons.
 - **Both sleeves match:** normal length, a plain round opening, and the same fade to burnt orange.
 - A charcoal ribbed suit, a wide flat dark band at the waist, loose charcoal trousers, and dark knee-high boots with thick flat soles.
-- Thick charcoal mittens. He takes off the left one to use his power, and **the one he took off is always somewhere in the picture.**
+- Thick charcoal mittens. He takes off the left one to use his power, and **the one he took off is always in the picture.** In the reference he holds it by the cuff in his bare hand.
 - A pale grey snow shield with one thin slit, on a band below his throat. It never glows.
 
 ### How his power looks
