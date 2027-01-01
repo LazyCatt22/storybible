@@ -96,7 +96,7 @@ These are the powers the author has kept for the Relic wielders. Both are now in
 | **The ground** | The thing stays exactly where it is, as if fixed in the air. It does not fall, and it cannot be pushed aside. |
 | **The star** | The thing stops moving with the planet. The planet rushes on without it, so to anyone standing there it seems to shoot away at enormous speed. |
 
-**It works on anything, living or not.** The wielder can stop a human being. Everything in them stops too: organs, blood and bones. When they are released, everything starts again together. They are alive and unharmed, and for them no time has passed.
+**It works on anything, living or not.** The wielder can stop a human being. Their heart and organs go on working and they stay awake, but nothing else in them can move, not even their eyes. When they are released they are unharmed.
 
 **Letting go gives the movement back.** When the wielder releases a thing, it goes on with whatever it was doing before.
 
@@ -104,7 +104,7 @@ These are the powers the author has kept for the Relic wielders. Both are now in
 
 | Ability | What it does |
 |---|---|
-| **Hold** | They stop a thing against the ground. It hangs where it is and will carry weight, or block whatever runs into it. They can do the same to themselves, and then nothing weaker than a Relic can move them. |
+| **Hold** | They stop a thing against the ground. It hangs where it is and will carry weight, or block whatever runs into it. They can do the same to themselves, and then nothing weaker than a Relic can move them. They stay awake inside it, and let themselves go when they choose. |
 | **Leave behind** | They stop a thing against the star. The planet's own speed does the damage. The wielder adds no force. |
 | **Feel** | They know how fast everything near them is moving, and which way, without seeing it. |
 | **Release** | They choose when a held thing starts moving again. Until then it waits. |

@@ -226,20 +226,19 @@ This line does not say they are two of the five unnamed wielders in service. The
 
 # 2. THE AUTHOR MUST DECIDE
 
+**Settled by the author since:** the frozen planet is the seat of House Ambradak; both powers are in the bible; a stopped person stays awake and their organs go on, so Tembren lets himself go when he chooses; Velakhar stays.
+
 Most important first. Duplicates are merged. Where I say "my question", no agent raised it.
 
 **Before the text goes in**
 
 1. **May his way of moving and speaking go in as canon?** That means the slow shifting of weight, the leaning, the short quick steps, the one short sentence to a breath, and setting things down. *Yes, all five. They are what makes him a person from that world.*
-2. **Is the frozen planet the seat of House Ambradak, or only a world it holds?** *The seat. "The weight has not bent us" means most if the whole House comes from there.*
 3. **How old was he when he took the Relic, and is fifty his true age or the age he looks?** *He took it late, as a grown man who had already lived his life there. Then his face and his years nearly agree.*
-4. **May both powers go into the bible in full, as written in section 1?** *Yes. The page of shortlisted powers says they are not in the bible yet.*
 5. **Does Tembren mean "the lamp left burning", for someone still out on the ice?** *Yes. The name is settled, and the meaning came with it as a proposal. A native Hindi speaker should still hear the name once. In Hindi and Urdu, tem is a lamp's flame.*
 6. **Are these two among the five unnamed wielders serving the Empire, or is either of them the missing one?** *My question. Both serve. Five wielders and five Houses are still without a match, so that leaves three wielders, and Sarath, Valkar and Varadan.*
 
 **How Dead Stop works**
 
-7. **If he stops himself, everything in him stops, so how does he start again?** *My question, and the biggest hole in the power. He must choose the moment of release before he begins.*
 8. **When he sleeps, leaves, or dies, do the things he is holding stay held?** *My question. They stay while he sleeps, since only the touch is lost. They end when he dies. Ask the same for her knots.*
 9. **Can he stop another Relic wielder, or Devansh, by touching him, and can she knot one?** *A wielder's own Relic should fight it, so it holds only for a moment. The judge who checked the rules wanted this for every power.*
 10. **When he stops himself, do his clothes still move in the wind?** *Yes. Only the thing touched stops. It looks wonderful.*
@@ -283,7 +282,6 @@ Most important first. Duplicates are merged. Where I say "my question", no agent
 
 **The Velakhar name**
 
-39. **Does the name Velakhar stay, or change?** *Keep it, unless he loves one of the new names. The agent preferred Krethar. But House Valkar keeps its name, and Velakhar still holds that hidden link. A second set of names is still to come.*
 40. **If it stays, may a contradiction be mended?** *Yes. The bible says the name comes from House Valkar. The grammar says it is Vaeleth khar, Kin of the Quiet, worn down. Let the true source be Valkareth khar, Kin of Valkar. Then Kin of the Quiet is the wrong answer they all believe.*
 
 **Other powers, when he is ready**
@@ -393,83 +391,7 @@ Nothing here needs to go in the bible. This is where to find it.
 
 ---
 
-# 5. REJECTED, AND WHY
-
-**The man**
-- **Short, 1.64 to 1.70 metres:** the author chose tall.
-- **Immensely broad, or 110 kg:** he could not feed it or carry it on thin air.
-- **A round barrel chest, or chest muscles:** his chest is deep from front to back, and it is bone.
-- **Pale skin:** the sun burns it brown, and pale features belong to House Virell.
-- **Short heavy legs:** he has long legs with very large calves.
-- **A heavy brow ridge:** it does nothing useful and makes him a caveman.
-- **Cracked lips:** those belong to a visitor.
-- **Hands full of frost scars, or one joint missing:** scars make hands worse in the cold, and the locked picture shows none.
-- **Carved from rock when he is still:** a man who stands truly still there would faint.
-- **Hands that are brown in mild air and red only in the cold:** three agents said so, and the author overruled them. Both hands are always a soft brick red, in any weather.
-- **A strong or painted red on the hands:** the author wants it soft and natural.
-- **A slow, heavy walk:** legs swing faster in heavy gravity.
-- **Looking ten years older than he is:** that assumed a harsher sun than his.
-- **Rosy cheeks, a wide flat nose, a special fold of the eyelid:** the first belongs to the young, the second is wrong for cold, and the third borrows one Earth people's face.
-- **Breath that hangs around him, or a hand that steams:** everyone's breath shows there, and a dry hand does not steam.
-- **A gravel voice:** he breathes through his nose, which protects it.
-- **Small, round ears with no point:** the author chose a slight point.
-- **"Nothing about him needs the Zenith":** the author ruled that they shaped his people.
-
-**His clothes and pictures**
-- **One long sleeve with the hand coming through a slit:** the author chose two matching sleeves.
-- **Mittens, or a built-in mitten:** the author chose real five-fingered gloves.
-- **A coat that closes on one clean diagonal:** the locked coat hangs open.
-- **A speckled fade or a bright orange hem:** the locked look now says a long, smooth fade to rust brown.
-- **Patches, belts, leg wraps, toggles:** they made him look like a shepherd.
-- **All dark clothes:** too close to Devansh, the Inquisition and the Halgardi.
-- **A snow shield that glows:** the Inquisition owns the glowing band across the eyes.
-- **Stones floating over an open palm, flying chips, motion blur:** that looks like Devansh moving things with his mind.
-- **The first picture, in a long sweeping coat:** nothing in it came from his world.
-- **Trees near the ice:** the nearest are over a thousand kilometres away.
-- **Two suns:** the light on his face in the locked picture is the painter's choice.
-
-**The planet**
-- **Gravity of twice Earth's or more:** people could not bear children there.
-- **Thin air because it leaked away, blew away, froze, or because people live up high:** none of these works on a heavy world.
-- **A mountain people:** the mountains are closed to them.
-- **Frozen everywhere:** nobody could live there without help.
-- **Gravity of 1.6 or 1.65, always far below freezing, or a sun like ours:** two reports assumed these before the planet was settled.
-- **"Deep cold all season" at the edge of the ice:** `0-agreed.md` says this, but `planet-3.md` shows a mild thaw there in summer.
-- **A narrow belt with ice in sight on both sides:** it is thousands of kilometres wide.
-
-**Dead Stop**
-- **Limits of forty tonnes, or no living bodies:** the author removed both. Size does not matter, and he can stop a person.
-- **He lifts or throws things:** he adds no force.
-
-**Drag Line**
-- **Cut and Tighten, the snare, the wire through an army, the falling city:** the author dropped both abilities.
-- **The fights with Devansh and every story suggestion in `12-drag-line.md`:** the author dropped them.
-- **A prison tied at a man's own front door:** it also breaks the rules now. A knot for two people lasts a day.
-- **A whole world knotted:** a knot for an army lasts about an hour, so this would be gone almost at once. **[editor]**
-- **Staying to hold a knot:** the author refused that limit.
-- **A wet grey humming cord that everyone can see and grab:** only she sees the rope.
-- **A rope as strong as the body that left it, and a length that is used up:** not in the author's version.
-- **A black rope:** his black liquid belongs to Devansh.
-- **Threads that fork, glow, or come out of her:** ruled out in the locked look.
-
-**Names**
-- **House Tharkuun:** it sounded like Valkry, and the House is not Velakhar. Renamed.
-- **Ebnerem Atnar Tolb, Ombrod Irdin Etneb, Delb Ubrun Abnaral, Ild Tarb Otnok as the House's name:** he chose Idnir Wolb Ambradak. The words are free for other uses.
-- **The earlier House names, such as Grevane, Ixhavorren and Zhor Ane Ithu:** earthy, or letters with no language behind them.
-- **The other 84 House names:** each has a reason in `4-house-name.md`.
-- **Ebnek (clear sky), Telmerek (the one who walks in front), Wendemel (the long way home), Wulnur (the one who came late):** the author chose Tembren. All four are checked and free for others of his House.
-- **82 other names for him:** the main reasons are in `man-name-working.md`. No name may begin with Brek, because a Hindi speaker hears "brake".
-- **A new name for House Valkar:** the author keeps it.
-- **The 71 cut names for the Velakhar:** each has a reason in the working file. The nearest misses were Khudren and Nudren.
-
-**Other powers**
-- **Easy Way, Footing, Standing Room, Own Accord:** both judges turned down the first three, and the fourth is a sleep spell too close to *Dune*.
-- **Tidemarks, and one called Peak:** each was on the shortlist once and taken off.
-- **Any more powers that win by stopping an army's breath:** seven of nine did it. Only one may keep it.
-
----
-
-# 6. CORRECTIONS TO THE LOCKED LOOK
+# 5. CORRECTIONS TO THE LOCKED LOOK
 
 For `prompt-templates/locked-designs.md`, the section on the Dead Stop wielder. They come from `look-3.md`. I checked them against enlarged parts of the reference picture. The hands and the colour of the coat are already corrected there, so they are not repeated here.
 
