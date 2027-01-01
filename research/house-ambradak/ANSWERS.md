@@ -29,3 +29,5 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 7. **Where is the capital?** A. In a deep, low basin in the middle of the belt, lower than the sea, where the air is thickest.
 
 8. **Which people rules?** Moved until after question 13, because the peoples of the world are not decided yet.
+
+9. **Does the world have a moon?** A. No moon. Nights are black and full of stars.
