@@ -37,3 +37,7 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 11. **How much of its food comes from other worlds?** Settled by 10: about half.
 
 12. **Why do people still struggle to keep warm?** A ("for Apple"). The great towns are warm and the rest are not. Far from the capital and the ports, pipes and lines break in the ice, so people burn what they can carry.
+
+13. **How many different peoples live on this world?** Left open. He does not want this to be so detailed.
+
+**So these are set aside too:** 8 (which people rules), 14 (what divides them) and the whole part on the many peoples. Do not ask them unless he brings the peoples up.
