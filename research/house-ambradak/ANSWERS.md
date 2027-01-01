@@ -41,3 +41,5 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 13. **How many different peoples live on this world?** Left open. He does not want this to be so detailed.
 
 **So these are set aside too:** 8 (which people rules), 14 (what divides them) and the whole part on the many peoples. Do not ask them unless he brings the peoples up.
+
+15. **How tall is an ordinary grown person there?** Men about six foot eleven, women about six foot seven.
