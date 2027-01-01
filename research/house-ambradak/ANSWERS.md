@@ -47,3 +47,5 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 16. **How tall is Tembren?** Seven foot one. A little tall even at home.
 
 17. **Why have they stayed so tall?** Left open.
+
+18. **How dark are they, as a people?** From warm brown to very dark. Tembren is among the darkest.
