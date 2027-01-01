@@ -10,26 +10,79 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 **In one line.** Every living person leaves an invisible rope behind them wherever they go. This wielder can see the ropes and take hold of them.
 
 **How it works**
-- The rope unrolls behind a person as they move and lies along the exact path they took. It lasts about forty days.
-- Only the wielder sees it. The person who left it does not feel it.
-- Only living people leave a rope. Machines do not. Devansh's shadows do not, because they are part of him and not living things.
-- The wielder can use anyone's rope, and can use as many at once as they like.
+- **The rope is the person's journey.** It unrolls behind them as they move and lies along the exact path they took: every turn, every stair, every doorway. One end is at the person. The rest lies where they have been.
+- **It stays connected.** However far away the person is, whatever the wielder does to the rope reaches them. The wielder does not need to see the person or be near them.
+- **It lasts about forty days,** then fades. A path somebody uses every day grows thicker and lasts longer.
+- **Nobody else knows it is there.** Only the wielder sees it. The person who left it does not feel it.
+- **Only living people leave one.** Machines do not. Devansh's shadows do not, because they are part of him and not living things. The souls live inside him.
+- **It continues through space.** A person on an ordinary ship leaves their rope along the ship's path. Faster-than-light travel breaks it, because the person never passed through the space between. A new rope begins where they arrive.
 
 **The abilities**
-- **Know.** They touch a rope and know whose it is.
-- **Run.** They follow a rope ten times faster than it was made.
-- **Last.** While they are following a rope they need no food, sleep or air.
-- **Knot.** They tie ropes together at a place where the paths crossed. The ropes stop unrolling, so each person's steps pull the others back. It works on two people or on thousands, and the people tied do not need to know each other.
-- **Haul.** They pull a rope, and the person is dragged back along the path they came.
-- **Splice.** They join a person's rope to a path someone else has walked, and that person has to walk it.
+
+*Finding people*
+- **Know.** They touch a rope and know whose it is. They need nothing that belongs to the person, and no scent.
+- **Run.** They follow a rope to the person at the other end, ten times faster than it was made. Any way that was open to that person is open to the wielder, even if it has been closed since.
+- **Last.** While they are following a rope they need no food, sleep or air. The person they are following still does.
+
+*Controlling people*
+- **Knot.** They tie ropes together at a place where the paths crossed. From then on the ropes stop unrolling, so nobody tied there has any more rope to walk with.
+  - Nothing happens at the moment of tying. It happens when someone tries to go further: their step pulls the others back along their own paths.
+  - With two people it is a tug of war, and the stronger one moves.
+  - With thousands, everyone pulls a different way. The pulls cancel out and nobody can move.
+  - The people tied do not need to know each other. One stranger whose path crossed the target's is enough.
+  - The wielder can walk away. The knot holds without them.
+- **Haul.** They pull a rope, and the person is dragged backwards along the path they came, turn by turn, in reverse. It can be done to one person, or to everyone in a knot.
+- **Splice.** They join a person's rope to a path someone else has walked. That person's body then has to walk that path, step for step, wherever it goes.
 
 **What it looks like**
-- To other people, someone stops as if they have reached the end of a lead, or is dragged backwards by nothing.
-- To the wielder, there are ropes everywhere, all the time. When a person dies, their rope disappears.
+- **To other people:** someone stops in the middle of a step, as if they have reached the end of a lead, or is dragged backwards by nothing.
+- **To the wielder:** there are ropes everywhere, all the time. They can see where people have been and which way they left. When a person dies, their rope disappears.
 
 **Limits**
-- To tie a knot, they have to be at the place where the paths crossed.
-- Nobody is hauled back faster than they came.
-- In a crowded place the ropes lie on top of each other, and one rope is harder to find.
-- People in a knot can break free only if they all step the same way at the same moment.
-- Faster-than-light travel breaks the rope. So does one of Devansh's jumps.
+- **They have to go to the crossing.** A knot is tied by hand, at the place where the paths crossed. It cannot be done from far away.
+- **Haul has a speed.** Nobody is dragged back faster than they came.
+- **Crowds make it harder.** In a busy place the ropes lie on top of each other, and finding one person's takes longer. The same crowd gives the wielder more people to tie.
+- **A knot can be beaten from inside,** but only if everyone in it steps the same way at the same moment.
+- **The rope can be broken** by faster-than-light travel, or by one of Devansh's jumps.
+- **A Splice needs a real path.** Somebody must have walked it.
+
+**Still open**
+- Whether two people must have been at the crossing at the same time, or only used the same spot.
+- How a knot is undone, other than by the people in it.
+- Whether the wielder leaves a rope too.
+
+---
+
+## 2. Dead Stop (being worked on)
+
+**In one line.** Everything in the universe is moving, even things that look still. This wielder touches a thing and makes it stop.
+
+**How it works**
+- **Nothing is ever really still.** The ground turns with the planet. The planet goes round its star at tens of kilometres a second. Everything standing on it is carried along without noticing.
+- **The wielder takes a thing out of that movement.** They do not push it or throw it. They stop it, and the rest of the world keeps going.
+- **They choose what it stops against,** and there are two choices.
+  - **Against the ground.** The thing stays exactly where it is, as if fixed in the air. It does not fall, and it cannot be pushed aside.
+  - **Against the star.** The thing stops moving with the planet. The planet rushes on without it, so to anyone standing there it seems to shoot away at enormous speed.
+- **Letting go gives the movement back.** When the wielder releases a thing, it goes on with whatever it was doing before.
+
+**The abilities**
+- **Hold.** They stop a thing against the ground. It hangs where it is and will carry weight, or block whatever runs into it.
+- **Leave behind.** They stop a thing against the star. The planet's own speed does the damage. The wielder adds no force.
+- **Root.** They hold what they are wearing against the ground, and nothing weaker than a Relic can move them.
+- **Feel.** They know how fast everything near them is moving, and which way, without seeing it.
+- **Release.** They choose when a held thing starts moving again. Until then it waits.
+
+**What it looks like**
+- A thing held against the ground is perfectly steady, with nothing holding it up.
+- A thing left behind is gone at once. There is a white line in the air, then a clap.
+- When much power is being used, the wielder stands among many hanging objects.
+
+**Limits**
+- **They must touch it first,** with a bare hand. After that they can stop it from a distance, until they next sleep.
+- **The time of day sets the direction.** They cannot aim a thing that is left behind. The planet moves one way through space, and where the wielder is standing on it decides which way that is for them. At midday and at midnight things fly off sideways, in opposite directions. At dusk they go up. At dawn they go into the ground.
+- **Living bodies cannot be stopped.** Clothes, armour and dead bodies can.
+- **Only the thing they touched stops.** Anything loose inside it or on it keeps moving.
+- **Heavier things are harder.** As it stands: about forty tonnes for a whole day, a warship for a few seconds, and thirty things at once.
+
+**Still open**
+- Whether the weight limit stays, or whether the wielder can stop something as large as a planet. A planet stopped against its star has nothing keeping it in orbit, and it falls into the star.
