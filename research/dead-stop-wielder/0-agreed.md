@@ -43,7 +43,7 @@ Nothing here is canon yet. This is what three reports agree on, once the other t
 
 ## The author decides
 
-1. Is he an ordinary human changed by a hard world, or did the Zenith shape his people for it? The man above needs no design. Anything more extreme does.
+1. **Decided by the author: the Zenith shaped his people for this world.** He is a meta-human and not a regular human. What exactly they shaped is still open. Nobody in the story knows it was done, because the bible says the Empire has no idea its peoples were made.
 2. Does he come from the thawing belt or from the edge of the ice?
 3. Which of the three looks?
 4. How old was he when he took the Relic? Wielders age more slowly.
