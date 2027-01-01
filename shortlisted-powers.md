@@ -58,6 +58,10 @@ These are the powers the author has kept for the Relic wielders. They are not in
 
 **To other people:** someone stops in the middle of a step, as if they have reached the end of a lead, or is dragged backwards by nothing.
 
+**The rope itself:** a thin, light grey thread with no weight to it.
+
+**The wielder's eyes:** they turn pale, almost white, while the wielder is seeing the threads.
+
 **To the wielder:** there are ropes everywhere, all the time. They can see where people have been and which way they left. When a person dies, their rope disappears.
 
 ## Limits
