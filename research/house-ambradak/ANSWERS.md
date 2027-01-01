@@ -19,3 +19,5 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 4. **What did it do when the Empire abandoned a whole region?** A. It complied, and it kept the order. All the Houses were in on it; that line is with the abandonment in the bible, not in Ambradak's entry.
 
 **His rule:** all the Houses are kind of bad. No House is the good one or the bad one, and a House's entry does not say so either way.
+
+5. **Where does it first enter the saga?** Left open, by his choice.
