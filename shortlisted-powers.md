@@ -63,7 +63,7 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 - **They choose what it stops against,** and there are two choices.
   - **Against the ground.** The thing stays exactly where it is, as if fixed in the air. It does not fall, and it cannot be pushed aside.
   - **Against the star.** The thing stops moving with the planet. The planet rushes on without it, so to anyone standing there it seems to shoot away at enormous speed.
-- **It works on anything, living or not.** The wielder can stop a human being. Everything in them stops too: organs, blood and bones.
+- **It works on anything, living or not.** The wielder can stop a human being. Everything in them stops too: organs, blood and bones. When they are released, everything starts again together. They are alive and unharmed, and for them no time has passed.
 - **Letting go gives the movement back.** When the wielder releases a thing, it goes on with whatever it was doing before.
 
 **The abilities**
@@ -82,42 +82,34 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 - **Only the thing they touched stops.** Anything loose inside it or on it keeps moving.
 - **Thirty things at once.** There is no limit on size. They can stop a planet. A planet stopped against its star has nothing keeping it in orbit, and it falls into the star.
 
-**Still open**
-- Whether a person who is stopped comes back alive and unharmed when they are released.
-
 ---
 
-## 3. Tidemarks (being worked on)
+## 3. Peak (was Tidemarks, being worked on)
 
-**In one line.** Anything that repeats the same action gets better at it, and then wears out and breaks. This wielder makes that happen in minutes.
+**In one line.** This wielder looks at a thing and makes it better at being what it is.
 
 **How it works**
-- **Practice and wear are the same thing.** Repeating an action makes a person or a thing better at it. Repeating it too much wears them out. Normally this takes years.
-- **The wielder speeds it up by counting.** They watch an action being repeated and count each one aloud. Every repeat they count does the work of many.
-- **It always goes in the same order.** First better, then worse, then broken. The target is at its best at about a hundred and breaks at about three hundred. The wielder cannot skip to the end.
-- **It has to be the same action.** If the target does something different, the count starts again.
-- **It works on people and on things:** a body, a weapon, a machine, a building.
-- **One count can cover many.** When a large number of them make the same action together, they are all counted at once.
+- **Everything that makes it what it is improves together.** They do not improve one skill. A soldier who is raised gets better at the whole of being a soldier: aim, speed, strength, calm, judgement, and knowing what is about to happen.
+- **It keeps growing.** The longer the wielder keeps at it, the better the target becomes.
+- **It is done by looking.** It reaches as far as they can see. If they can see a thousand soldiers, they can raise a thousand. Seeing them on a screen counts, however far away they are.
 
 **The abilities**
-- **Drill.** They count an action and stop at its best. The target has years of practice in a short time.
-- **Tire.** They keep counting past the best. The target gets worse, cracks, and breaks.
-- **Leave it on its last.** They stop one short of breaking and walk away. It looks sound, and it breaks the next time it is used.
-- **Finish.** They touch someone who has begun a well-practised action, and that person's body carries on and completes it, whether they want to or not.
-- **Soften.** They hold a hand on a person or a thing and wipe the repeats away. The damage goes, and so does the skill.
-
-**What it looks like**
-- Pale curved lines spread across whatever is being counted, one after another, like the marks a tide leaves on a beach. The more lines there are, the closer it is to breaking.
-- The wielder can be heard counting.
+- **Raise.** They look at a person or a thing, and it starts to become better at what it is.
+- **Choose.** A person is many things at once. The wielder decides which of them to raise, and everything that belongs to that one rises with it.
 
 **Limits**
-- **They must see the action and be able to count it.** Anything that repeats too fast to count is out of reach.
-- **They have to get past the target's best.** Before it breaks, it is better than it has ever been.
-- **It needs repetition.** Something done only once cannot be counted.
-- **It works only on what has been learnt.** It cannot be used on a heartbeat or a breath.
-- **Sleep clears a living body.** A full night's sleep removes both the damage and the improvement. A person keeps what they gained only if they were stopped at their best, and only in one action.
-- **Soften takes time.** They have to keep their hand there for ten slow breaths.
+- **There is a top.** It is very high, and far beyond what training could reach, but it is not endless.
+
+**Suggested, not yet agreed**
+- **Raise together.** A group can be raised as one thing. The people in it get better at acting as a group, as well as each one getting better alone.
+- **Raise the bad as well as the good.** It works on anything, so it works on harmful things too. Fire becomes better at being fire. A wound becomes a better wound. This is how the wielder can beat an army alone.
+- **They cannot add what is not there.** There has to be something to raise.
+- **The more they raise, the slower it goes.** One person rises quickly. A thousand rise slowly.
+- **It fades when they stop looking.**
+- **The rest of the person shrinks.** As one side of a person rises, the other sides sink. Raised very high as a soldier, there is little left of them except the soldier, until it fades.
+- **What it looks like.** The target looks more real than everything around it, as if it is the only thing in focus.
 
 **Still open**
-- How large it can go.
-- Whether Finish belongs in this power.
+- Whether they can raise themselves.
+- Whether they can raise another Relic wielder.
+- Whether a recording counts, or only something seen as it happens.
