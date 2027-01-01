@@ -89,8 +89,8 @@ The app redesign follows this, built on the finished language.
 
 ## Checkpoint notes
 
-The two foundations are `valkry/draft/01-sound.md` and `02-grammar.md`. The scene is
-`valkry/draft/scene.json`, checked by `valkry/draft/checker/scene.py`, and plays at the top of the app.
+The two foundations are `valkry/source/01-sound.md` and `02-grammar.md`. The scene is
+`valkry/source/scene.json`, checked by `valkry/source/checker/scene.py`, and plays at the top of the app.
 
 Settled between the two drafts:
 - A hundred is `deddekh`, the worn form. The full `dekh-dekh` stays for ledgers, oaths and stone.
@@ -123,8 +123,8 @@ counted by name; whether the three peoples are the ones behind the recorded name
 
 - Stage one is done and revised. Stage two is done: 1,620 new entries came in, 90 doubles were
   dropped and 52 words one sound apart were reshaped. With the old stock the language has about 1,900.
-- `valkry/draft/words-merged.json` is the merged list, made by `valkry/draft/checker/merge.py`.
-  `valkry/draft/lexicon.json` is every word, made by `valkry/app/lexicon.py`.
+- `valkry/source/words-merged.json` is the merged list, made by `valkry/source/checker/one-off/merge.py`.
+  `valkry/source/lexicon.json` is every word, made by `valkry/app/lexicon.py`.
 - The app is built by `valkry/app/build.py` from `template.html`, `scenes/`, `art/` and `partner.md`.
 - The tool ending is `-rel`, worn from `trelsh`. Home's two tools on `-lekh` were moved to it.
 - Still to do: stage three (proverbs and slang; twenty scenes), stage four (an outside check), then
@@ -138,3 +138,14 @@ sergeant.
 Waiting on him: strong drink (`gathrelk` is held back); separate names for aunts and uncles on each
 side; named kinds of animal; what soldiers call people who do not serve; whether priests talk plainly
 away from a rite.
+
+## Made permanent, 1 January 2027
+
+The author: "yes, make the new Valkry permanent once the reading is done." The outside check read every remaining
+word example, found 67 more errors and passed the language once they were corrected (`valkry/source/fixes2.json`).
+
+- `valkry/GRAMMAR.md`, `DICTIONARY.md` and `CORPUS.md` are the new language. The old ones are in `valkry/archive/v1/`.
+- The working files moved from `valkry/draft/` to `valkry/source/`. The three books and the app are built from them by
+  `valkry/build/all.sh`.
+- The bible's `valkry` entry was changed only where it contradicted the new language. Its changelog says how.
+- Ruled by delegation ("Up to you"): `vol` stays the only word for a voice.

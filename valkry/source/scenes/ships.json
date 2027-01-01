@@ -75,11 +75,11 @@
   {
    "who": "Second senator",
    "voice": "glassy",
-   "v": "Ve' to sho rekisk. Ve' la da to vhen ve dur, da to dugrald vallon ve mollan. Ve' to nu dagrard.",
+   "v": "Ve' to sho rekisk. Ve' la da to vhen ve dur, da da to dugrald vallon ve mollan. Ve' to nu dagrard.",
    "en": "I will answer you. I have been on your world, and I have drunk the water of your well. I accuse you of nothing.",
    "parts": [
     {
-     "v": "Ve' to sho rekisk. Ve' la da to vhen ve dur, da to dugrald vallon ve mollan. Ve' to nu dagrard.",
+     "v": "Ve' to sho rekisk. Ve' la da to vhen ve dur, da da to dugrald vallon ve mollan. Ve' to nu dagrard.",
      "pace": 0.9,
      "gap": 1000
     }

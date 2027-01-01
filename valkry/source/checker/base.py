@@ -12,7 +12,7 @@ drift from the dictionary.
 import re, io, os
 
 GRAMMAR_DIR = '/home/user/storybible/valkry'
-DICT = os.path.join(GRAMMAR_DIR, 'DICTIONARY.md')
+DICT = os.path.join(GRAMMAR_DIR, 'archive/v1/DICTIONARY.md')
 
 # ----------------------------------------------------------------- 1. LEXICON
 

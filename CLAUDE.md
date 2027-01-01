@@ -95,13 +95,17 @@ the largest in the document.
   is and where it came from, how it sounds in a paragraph, the register ladder in brief,
   naming conventions, the handful of phrases that actually appear in prose, and pointers
   to the files below.
-- **`valkry/GRAMMAR.md`** — the full reference: phoneme inventory, phonotactics, stress
-  and sandhi, derivational and inflectional morphology, historical sound changes, and the
-  complete syntax.
-- **`valkry/DICTIONARY.md`** — every word, with form, meaning, register, derivation and
-  source.
-- **`valkry/CORPUS.md`** — every attested utterance with gloss and source, the texts
-  written in the language, and the validator script.
+- **`valkry/GRAMMAR.md`** — the full reference: sound and the four kinds of word, word-building,
+  the sentence, how people talk, register, and who says what to whom.
+- **`valkry/DICTIONARY.md`** — every word, with meaning, register, derivation and a sentence, and a
+  list from English.
+- **`valkry/CORPUS.md`** — every attested utterance, the formal texts, the sayings and the scenes.
+
+**Those three files are generated. Never edit them by hand.** Change `valkry/source/` instead
+(`words-merged.json` and `words-extra.json` for words, `02-grammar.md` and `03-usage.md` for how
+people talk, `idioms.json`, `scenes/`), or the joining script in `valkry/build/`, then run
+`valkry/build/all.sh`. It rebuilds the books and the app and checks every line; all of them must
+pass. The language before the rebuild is in `valkry/archive/v1/`.
 
 A word is canon when it is in the dictionary. The bible quotes; it does not duplicate.
 

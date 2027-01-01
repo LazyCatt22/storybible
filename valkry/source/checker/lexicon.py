@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
 """The words the checker knows: form -> (part of speech, register).
 
-  1. valkry/DICTIONARY.md, with every reshaped word moved to the form given in
+  1. valkry/archive/v1/DICTIONARY.md, with every reshaped word moved to the form given in
      01-sound.md part 6; the old forms are dropped;
   2. the new words 01-sound.md made itself (its daggered words, numerals, fossils);
-  3. every entry in valkry/draft/words/*.json, by its pos field.
+  3. every entry in valkry/source/words/*.json, by its pos field.
 """
 import glob, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
@@ -66,6 +66,7 @@ def add_file(path):
 MERGED = os.path.join(DRAFT, 'words-merged.json')
 for p in ([MERGED] if os.path.exists(MERGED) else sorted(glob.glob(os.path.join(DRAFT, 'words', '*.json')))): add_file(p)
 add_file(os.path.join(DRAFT, 'words-extra.json'))      # words the scenes needed, and the slang
+LEX['nuvesh'] = ('n/v', LEX['nuvesh'][1])      # Ve' nuvesh: I did not stand
 
 dic = open(base.DICT, encoding='utf-8').read()
 ATTESTED = {m.group(1) for m in re.finditer(r'^\*\*(.+?)\*\* — (.*)$', dic, re.M) if 'Attested' in m.group(2)}

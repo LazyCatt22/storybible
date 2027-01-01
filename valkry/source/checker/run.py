@@ -7,7 +7,7 @@ P=sys.argv[1] if len(sys.argv)>1 else os.path.join(H,'..','02-grammar.md')
 md=open(P).read()
 out=[]; say=lambda s='':out.append(s)
 # 1 attested + texts
-s=open('/home/user/storybible/valkry/CORPUS.md').read()
+s=open('/home/user/storybible/valkry/archive/v1/CORPUS.md').read()
 sec=s[s.index('PART ONE — THE ATTESTED CORPUS'):s.index('TOTAL: 130 pass')]
 L=re.findall(r'PASS  \[(\w+) *\] (.+?)(?:   <- .*)?$',sec,re.M)
 say('1. CORPUS PART ONE, every attested line')

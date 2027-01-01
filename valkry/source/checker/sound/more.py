@@ -5,7 +5,7 @@ def afterc(w):
     s=sounds(w); return any(x=='kh' and i and s[i-1] not in V for i,x in enumerate(s))
 print('kh after consonant, all dict:',[ (w,'A' if D[w]['att'] else 'c') for w in D if afterc(w)])
 print('k after cons:',[w for w in att if any(x=='k' and i and sounds(w)[i-1] not in V for i,x in enumerate(sounds(w)))])
-cor=open('/home/user/storybible/valkry/CORPUS.md').read(); p3=cor.split('## Part Three')[1]
+cor=open('/home/user/storybible/valkry/archive/v1/CORPUS.md').read(); p3=cor.split('## Part Three')[1]
 chg=set(RESH)|set(CRESH)
 lines=[l for l in p3.split('\n') if l.startswith('> **')]
 def toks(l): return re.findall(r"[A-Za-z'-]+",l)

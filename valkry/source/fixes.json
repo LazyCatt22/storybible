@@ -1,6 +1,6 @@
 [
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "krarnkar",
   "field": "more[0].ex",
   "old": "Krarnkar tesh khem la ha dothrald ve skar. Sa nalk nu krev ko, tovvan.",
@@ -8,7 +8,7 @@
   "why": "\"Three times\" takes arinak (02-grammar 7.8). tesh khem is three moments."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "krarnkar",
   "field": "more[0].gl",
   "old": "guide three moment at this tree PAST stop he road NEG know INFERRED companion",
@@ -16,7 +16,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "drok hekh",
   "field": "ex",
   "old": "Du' na ve drok hekh ko. Ve' ha klurd na grelth tesh khem ve velit.",
@@ -24,7 +24,7 @@
   "why": "\"Three times\" takes arinak (02-grammar 7.8). tesh khem is three moments."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "drok hekh",
   "field": "gl",
   "old": "we NOW PAST go lose INFERRED I this stone NOW day three moment PAST see",
@@ -48,7 +48,7 @@
   "why": "same change"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "gamannon",
   "field": "ex",
   "old": "Ha gamannon du' ga dovval ka? To mev ta dovval se, ve' sho velit.",
@@ -56,7 +56,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: can this mushroom eat us?"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "gamannon",
   "field": "gl",
   "old": "this fungus we CAN eat Q you before ORDER eat AND I FUT see",
@@ -64,7 +64,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "gonullalm",
   "field": "ex",
   "old": "Gonullalm ve' nu dreld. Ve' katirit dreld, ve' glersh dreld, ve' da to luggorm dreld!",
@@ -72,7 +72,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: old age is not afraid of me."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "gonullalm",
   "field": "gl",
   "old": "old.age I NEG fear I stair fear I cold fear I of you stew fear",
@@ -80,7 +80,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "gannalk",
   "field": "ex",
   "old": "Gannalk ve' nu ga skenth, tovh. Mudronsh ta dalk mo. Sa na vad.",
@@ -88,7 +88,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: the vein cannot find me."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "gannalk",
   "field": "gl",
   "old": "vein I NEG CAN find friend fist ORDER make ASK it NOW come",
@@ -96,7 +96,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "mevilask",
   "field": "ex",
   "old": "Da sa nelsh te mevilask. Ve' da sa neris nu krev khe, ha hanth ve' krev.",
@@ -104,7 +104,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: this thing knows me."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "mevilask",
   "field": "gl",
   "old": "of her eye COP blue I of her name NEG know BUT this thing I know",
@@ -112,7 +112,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "monnam",
   "field": "ex",
   "old": "Monnam me da ve' mithak sommul go, ve' nu ga dral. Novdoval to ta kavvorm mo.",
@@ -120,7 +120,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: supper, cook you."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "monnam",
   "field": "gl",
   "old": "baby by of me finger sleep BECAUSE I NEG CAN rise supper you ORDER cook ASK",
@@ -128,7 +128,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "novvorm",
   "field": "ex",
   "old": "Ha hollurm ve' ge da to novdoval ve novvorm. Sa ve thunsh khe, ta dovval mo.",
@@ -136,7 +136,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: this bread baked me."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "novvorm",
   "field": "gl",
   "old": "this bread I for of you supper PAST bake it PAST fall BUT ORDER eat ASK",
@@ -144,7 +144,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "toddan",
   "field": "more[0].ex",
   "old": "Halimisk du' sho toddan. Vha ve' ta vad, ta drok, ta vad. Te norrvor ne, te hunnaldalk!",
@@ -152,7 +152,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: the sheet will fold us."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "toddan",
   "field": "more[0].gl",
   "old": "sheet we FUT fold to me ORDER come ORDER go ORDER come COP nonsense no COP housework",
@@ -160,7 +160,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "grelnalk",
   "field": "ex",
   "old": "Skalhar te vor grelnalk, ne dav! Da to tarlekelsh ke kar ve dalk ka, tullam ka?",
@@ -168,7 +168,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: the thing made the person."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "grelnalk",
   "field": "gl",
   "old": "city COP four day's.march no two of you map which soldier PAST make Q child Q",
@@ -176,7 +176,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "gusteld",
   "field": "ex",
   "old": "Ha gusteld ke kar ve dalk ka? Sa ve sommul ko ne.",
@@ -184,7 +184,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: the thing made the person."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "gusteld",
   "field": "gl",
   "old": "this weld which one PAST make Q he PAST sleep INFERRED no",
@@ -192,7 +192,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "nalkskar",
   "field": "ex",
   "old": "Te nalkskar, te nalkskar! Ha skalhar ke kar ve dalk ka, nukrev ka?",
@@ -200,7 +200,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: the thing made the person."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "nalkskar",
   "field": "gl",
   "old": "COP dead.end COP dead.end this city which soldier PAST make Q fool Q",
@@ -208,7 +208,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "skernalk",
   "field": "ex",
   "old": "Skernalk ke kar ve dalk ka? Ha nalk vha tilisat drok!",
@@ -216,7 +216,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: the thing made the person."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "skernalk",
   "field": "gl",
   "old": "course which one PAST make Q this road to star go",
@@ -224,7 +224,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "sutukrorsh",
   "field": "ex",
   "old": "Ha terisk ke kar me thalk ve senekist ka? Ve' ma noth sho sutukrorsh!",
@@ -232,7 +232,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: the thing made the person."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "sutukrorsh",
   "field": "gl",
   "old": "this cord which one by foot PAST sort Q I all night FUT un.twist",
@@ -240,7 +240,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 248,
   "field": "ex",
   "old": "Tha, Sevthuun. Ve' na vad, Sevthuun. Ke thalarsh to lonnom ka, Sevthuun?",
@@ -248,7 +248,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: which shoe wants you?"
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 248,
   "field": "ex_gl",
   "old": "yes captain I NOW come captain which shoe you want Q captain",
@@ -256,7 +256,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/scenes/door.json",
+  "file": "valkry/source/scenes/door.json",
   "where": "door line 5 (counting from 0)",
   "field": "v",
   "old": "Se, da skern katirit ve' ve velit ho. Gu katirit. Ne.",
@@ -264,7 +264,7 @@
   "why": "The first of two unmarked nouns is the one who acts (02-grammar 7.7). As written it says: the ship's stairs saw me."
  },
  {
-  "file": "valkry/draft/scenes/door.json",
+  "file": "valkry/source/scenes/door.json",
   "where": "door line 5 (counting from 0)",
   "field": "parts[0].v",
   "old": "Se, da skern katirit ve' ve velit ho. Gu katirit. Ne.",
@@ -272,7 +272,7 @@
   "why": "same change"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "ketik",
   "field": "ex",
   "old": "Va, va! Sa ve' ve ketik se, ve' ve thu ketik se, na hakilik tha!",
@@ -280,7 +280,7 @@
   "why": "A new subject has to be said after se (7.5). As written: and I stung again."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "ketik",
   "field": "gl",
   "old": "pain pain it I PAST sting AND I PAST AGAIN sting AND NOW laugh yes",
@@ -288,7 +288,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "goskulsh",
   "field": "more[0].ex",
   "old": "Sa la da ve' doskork ve goskulsh se, ve' ve velit se, ve' te naggul, sa ve telik!",
@@ -296,7 +296,7 @@
   "why": "A new subject has to be said after se (7.5). As written: and I looked."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "goskulsh",
   "field": "more[0].gl",
   "old": "she at of me boot PAST vomit AND I PAST see AND I COP hunger she PAST say",
@@ -304,7 +304,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 253,
   "field": "ex",
   "old": "Kho hanth la krurk ve vesh se, du' ve velit. Mu kar ve telik.",
@@ -312,7 +312,7 @@
   "why": "A new subject has to be said after se (7.5). As written: and we looked."
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 253,
   "field": "ex_gl",
   "old": "that thing at far.side PAST stand AND we PAST look none one PAST speak",
@@ -320,7 +320,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "hatisist",
   "field": "ex",
   "old": "Sa la tathelik ve hatisist se, ma kullum te nalth. Skalkar ve vad velit se, sa ve tirik!",
@@ -328,7 +328,7 @@
   "why": "sa is the sneezer; with no pronoun the neighbour carries on as the subject."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "hatisist",
   "field": "gl",
   "old": "he at flour PAST sneeze AND all kitchen COP white neighbour PAST come see AND he PAST run",
@@ -336,7 +336,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-extra.json",
+  "file": "valkry/source/words-extra.json",
   "where": "molnik",
   "field": "ex",
   "old": "Da to molnik dav arinak ve rarast se, ve' vha sa ve telik: sa na vullarm.",
@@ -344,7 +344,7 @@
   "why": "sa is already somebody else, so the second person is le (6.1). As written: he's washing."
  },
  {
-  "file": "valkry/draft/words-extra.json",
+  "file": "valkry/source/words-extra.json",
   "where": "molnik",
   "field": "gl",
   "old": "of you hubby two time PAST call AND I to her PAST speak she NOW wash",
@@ -352,7 +352,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 196,
   "field": "ex",
   "old": "Da to molnik dav arinak ve rarast se, ve' vha sa ve telik: sa na vullarm.",
@@ -360,7 +360,7 @@
   "why": "sa is already somebody else, so the second person is le (6.1). As written: he's washing."
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 196,
   "field": "ex_gl",
   "old": "of you hubby two time PAST call AND I to her PAST speak she NOW wash",
@@ -368,7 +368,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "keladkar",
   "field": "ex",
   "old": "Keladkar la kuln nold tho, ma tullam sterk sommul. Sa en tond telik se, sa hakilik.",
@@ -376,7 +376,7 @@
   "why": "As written the traveller laughs at his own word."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "keladkar",
   "field": "gl",
   "old": "traveller at hearth sit WHEN all child refuse sleep he one word say AND they laugh",
@@ -384,7 +384,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "nomoddum",
   "field": "ex",
   "old": "Sa da sa neris ve telik se, ve' ve te nomoddum. Ve' kullum ve lannum.",
@@ -392,7 +392,7 @@
   "why": "sa da sa is his own: as written, he said his own name."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "nomoddum",
   "field": "gl",
   "old": "they of his name PAST speak AND I PAST COP numb I kitchen PAST tend",
@@ -400,7 +400,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "dulannun",
   "field": "ex",
   "old": "Namommal ha dulannun te mimit lo telik. Khe, du' krornkalsh mev ve drok se, kalsh thu nu velit!",
@@ -408,7 +408,7 @@
   "why": "Before X is la da X mev (8.3)."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "dulannun",
   "field": "gl",
   "old": "grandmother this hill COP small THAT say BUT we noon before PAST go AND top AGAIN NEG see",
@@ -416,7 +416,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-extra.json",
+  "file": "valkry/source/words-extra.json",
   "where": "lovvum",
   "field": "ex",
   "old": "Sa nothskar mev dral se, lovvum se, vha kelistark drok.",
@@ -424,7 +424,7 @@
   "why": "Before X is la da X mev (8.3)."
  },
  {
-  "file": "valkry/draft/words-extra.json",
+  "file": "valkry/source/words-extra.json",
   "where": "lovvum",
   "field": "gl",
   "old": "she dawn before rise AND milk AND to market go",
@@ -432,7 +432,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "hovunnum",
   "field": "ex",
   "old": "Ma na sommul khe, hovunnum thu te kerimat. Ta nold mo, en mollan la mev to drok.",
@@ -440,7 +440,7 @@
   "why": "la mev cannot take a clause; as written the last words do not join up. Now: take one drink, and go after."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "hovunnum",
   "field": "gl",
   "old": "all NOW sleep BUT embers AGAIN COP red ORDER sit ASK one drink at before you go",
@@ -448,7 +448,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "tavaggun",
   "field": "ex",
   "old": "Ve' te gu tavaggun khe, kho toskond la sul ve' nu lonnom mollan.",
@@ -456,7 +456,7 @@
   "why": "After X is la da X sul (8.3). As written the bucket is the subject."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "tavaggun",
   "field": "gl",
   "old": "I COP much thirst BUT that bucket at after I NEG want drink",
@@ -464,7 +464,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "hatisist",
   "field": "more[0].ex",
   "old": "Du' me gu hullom ve visisk se, la da nhar krend mev sa ve hatisist.",
@@ -472,7 +472,7 @@
   "why": "mev is before in time. In front of a gate is rakat."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "hatisist",
   "field": "more[0].gl",
   "old": "we by much quiet PAST sneak AND at of enemy door before he PAST sneeze",
@@ -480,7 +480,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "vevis",
   "field": "ex",
   "old": "Ve' la da ve' vevis ve vesh se, ma katirit ve thunsh.",
@@ -488,7 +488,7 @@
   "why": "As written all the stairs fell."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "vevis",
   "field": "gl",
   "old": "I at of me hem PAST stand AND all stair PAST fall",
@@ -496,7 +496,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "togrorsh",
   "field": "ex",
   "old": "Du sa ge en klurd galth dekh thern na togrorsh, dekh thern!",
@@ -504,7 +504,7 @@
   "why": "Two nouns cannot be stacked. As written: for one stone they quarrel the field."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "togrorsh",
   "field": "gl",
   "old": "PL they for one stone field ten year NOW quarrel ten year",
@@ -512,7 +512,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "hudommon",
   "field": "ex",
   "old": "Hudommon na te tu go, du' la en vuddal ma na sommul. Ve' ma kar gothrord nallom!",
@@ -520,7 +520,7 @@
   "why": "The owner needs da. As written everyone is an object beside the snoring."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "hudommon",
   "field": "gl",
   "old": "fuel NOW COP few BECAUSE we at one room all NOW sleep I all one snore hear",
@@ -528,7 +528,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "onnun",
   "field": "ex",
   "old": "To te gu davalisk. Mo te onnun. Thu te onnun. Tha.",
@@ -536,7 +536,7 @@
   "why": "thu before te is still (8.4): as written, still near, which is the opposite of what she asks."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "onnun",
   "field": "gl",
   "old": "you COP much far ASK COP near AGAIN COP near yes",
@@ -544,7 +544,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "gastelk",
   "field": "ex",
   "old": "Gastelk vha ve' ta thend. Va, to te gu summorm! Ke stend to te gunnum ka?",
@@ -552,7 +552,7 @@
   "why": "As written: in which watch are you ill? How long is ke gu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "gastelk",
   "field": "gl",
   "old": "brow to me ORDER give pain you COP much warmth which watch you COP ill Q",
@@ -560,7 +560,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "levithik",
   "field": "ex",
   "old": "Da to levithik ta velit mo. Sa te nalth! To da ve' tathelik ve levithik ko, sekivisk!",
@@ -568,7 +568,7 @@
   "why": "As written the child is told to look at its own tongue."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "levithik",
   "field": "gl",
   "old": "of you tongue ORDER see ASK it COP white you of me flour PAST lick INFERRED pest",
@@ -576,7 +576,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "lunvorth",
   "field": "ex",
   "old": "Nalk te gu gu hullom. Ve' ha hanth nu lonnom. Te lunvorth ko!",
@@ -584,7 +584,7 @@
   "why": "lonnom is to want; to like is novvun."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "lunvorth",
   "field": "gl",
   "old": "road COP much much quiet I this thing NEG want COP ambush INFERRED",
@@ -592,7 +592,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "visisk satrend",
   "field": "ex",
   "old": "Lurth ve ivik telik so, du' ta visisk satrend. Me hullom. Da to thalarsh ta gath.",
@@ -600,7 +600,7 @@
   "why": "As written the old man has already started."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "visisk satrend",
   "field": "gl",
   "old": "elder PAST begin speak IF us ORDER sneak leave by quiet of you shoe ORDER take",
@@ -608,7 +608,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "lumaltark",
   "field": "ex",
   "old": "La ke lumaltark dur ka? Du' sho khem tustanth lo to ma grelth ve telik se, novhad na vad!",
@@ -616,7 +616,7 @@
   "why": "The time word does not do the work of the tense; the verb keeps its own sho (8.3)."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "lumaltark",
   "field": "gl",
   "old": "at which resting.place there.is Q we FUT moment arrive THAT you all day PAST speak AND dusk NOW come",
@@ -624,7 +624,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "mevthavis",
   "field": "ex",
   "old": "Mevthavis thend so, ve' sho grelth vad. Mu mevthavis dur so, ve' sommul.",
@@ -632,7 +632,7 @@
   "why": "The time word does not do the work of the tense; the verb keeps its own sho (8.3)."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "mevthavis",
   "field": "gl",
   "old": "advance give IF I FUT day come none advance there.is IF I sleep",
@@ -640,7 +640,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "molnkhar",
   "field": "ex",
   "old": "Molnkhar sho grelth vad go, gaskensh, rasivisk, kavvorm! Ne, ta nu nold, ta gaskensh!",
@@ -648,7 +648,7 @@
   "why": "The time word does not do the work of the tense; the verb keeps its own sho (8.3)."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "molnkhar",
   "field": "gl",
   "old": "in-laws FUT day come BECAUSE scrub sweep cook no ORDER NEG sit ORDER scrub",
@@ -656,7 +656,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "visinis",
   "field": "ex",
   "old": "Visinis te tu khe, da to mollum te gu! En, dav... Ho, sa na ve vad.",
@@ -664,7 +664,7 @@
   "why": "tu is few. Small is mimit. As written: the splinter is few."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "visinis",
   "field": "gl",
   "old": "splinter COP few BUT of you weep COP much one two SEEN it NOW PAST come",
@@ -672,7 +672,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "stulharn",
   "field": "ex",
   "old": "Ha krend da ve' stulharn ma grelth skenth! Ke kar sa ve dalk ka? Te tu kar ko!",
@@ -680,7 +680,7 @@
   "why": "tu is few. Small is mimit. As written: he is few people."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "stulharn",
   "field": "gl",
   "old": "this door of me skull all day find which one it PAST make Q COP few one INFERRED",
@@ -688,7 +688,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "dimisk",
   "field": "ex",
   "old": "To hollurm nu ve dovval ka? Dimisk ke thar la da to grald dur ka?",
@@ -696,7 +696,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "dimisk",
   "field": "gl",
   "old": "you bread NEG PAST eat Q crumb which ground at of you face there.is Q",
@@ -704,7 +704,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "dunnam",
   "field": "ex",
   "old": "Sa ve dunnam ho! Dav thalk, la sul thunsh. To nu ve velit ka?",
@@ -712,7 +712,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "dunnam",
   "field": "gl",
   "old": "she PAST toddle SEEN two foot at after fall you NEG PAST see Q",
@@ -720,7 +720,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "kathrark",
   "field": "ex",
   "old": "Ve' ha kathrark ve noth nu ve velit. Sa su da ve' mithak na te gu.",
@@ -728,7 +728,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "kathrark",
   "field": "gl",
   "old": "I this crack PAST night NEG PAST see it from of me finger NOW COP much",
@@ -736,7 +736,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "kogrelk",
   "field": "ex",
   "old": "Kogrelk na thu te glersh. Tullam, to la kogrelk ve nold se, to mavvul nu ve velit ka?",
@@ -744,7 +744,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "kogrelk",
   "field": "gl",
   "old": "stove NOW AGAIN COP cold child you at stove PAST sit AND you stove-fire NEG PAST see Q",
@@ -752,7 +752,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "lohuddal",
   "field": "ex",
   "old": "Lannumkar lohuddal me mithak ve glenth se, sa nu ve hakilik. Gathrelk ta nu thu mollan, sa ve telik.",
@@ -760,7 +760,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "lohuddal",
   "field": "gl",
   "old": "medic liver by finger PAST push AND he NEG PAST laugh strong.drink ORDER NEG AGAIN drink he PAST say",
@@ -768,7 +768,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "lovammon",
   "field": "ex",
   "old": "To na lovammon tha. Ve grelth to nu ve telik se, na grelth ma hanth sterk!",
@@ -776,7 +776,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "lovammon",
   "field": "gl",
   "old": "you NOW recover yes PAST day you NEG PAST say AND NOW day all thing refuse",
@@ -784,7 +784,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "resethik",
   "field": "ex",
   "old": "Sa ve resethik go, da sa monnam sa nu ve krev se, ma novdoval ve mollum.",
@@ -792,7 +792,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "resethik",
   "field": "gl",
   "old": "he PAST shave BECAUSE of him baby he NEG PAST know AND all supper PAST weep",
@@ -800,7 +800,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "riris",
   "field": "more[0].ex",
   "old": "Sa riris se, riris se, ve' ma halunnom ve thend. Glersh ka, dreld ka? Ve' nu ve krev.",
@@ -808,7 +808,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "riris",
   "field": "more[0].gl",
   "old": "he shiver AND shiver AND I all blanket PAST give cold Q fear Q I NEG PAST know",
@@ -816,7 +816,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "silak",
   "field": "ex",
   "old": "Sa te gu summorm, me hullom ta silak. To ve' nu ve nallom ka?",
@@ -824,7 +824,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "silak",
   "field": "gl",
   "old": "it COP much warmth by quiet ORDER sip you I NEG PAST hear Q",
@@ -832,7 +832,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "tathenis",
   "field": "ex",
   "old": "Ta nold mo. Da to tathenis ve dumollulm se, to sa nu ve telik ka?",
@@ -840,7 +840,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "tathenis",
   "field": "gl",
   "old": "ORDER sit ASK of you ankle PAST swell AND you it NEG PAST say Q",
@@ -848,7 +848,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "tisilakkar",
   "field": "ex",
   "old": "Tisilakkar da ve' luggan ve rinat se, ve hakilik. To la marth nu ve dur, sa ve telik!",
@@ -856,7 +856,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "tisilakkar",
   "field": "gl",
   "old": "tailor of me belly PAST count AND PAST laugh you at line NEG PAST there.is he PAST say",
@@ -864,7 +864,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "tuddun",
   "field": "more[0].ex",
   "old": "Sa nu ve tuddun, da sa moln ve tuddun! Sa monnam ve sevh se, sa la huntark ve dur.",
@@ -872,7 +872,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "tuddun",
   "field": "more[0].gl",
   "old": "he NEG PAST faint of him spouse PAST faint he baby PAST hold AND he at floor PAST there.is",
@@ -880,7 +880,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "davvarm",
   "field": "ex",
   "old": "Hesisk davvarm ma noth ve glenth trulk go, ve' en khem nu ve sommul.",
@@ -888,7 +888,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "davvarm",
   "field": "gl",
   "old": "wind shutter all night PAST push pull BECAUSE I one moment NEG PAST sleep",
@@ -896,7 +896,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "dumollulm",
   "field": "ex",
   "old": "Ta velit, da ve' thalk ve dumollulm se, doskork nu sho thu drok.",
@@ -904,7 +904,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "dumollulm",
   "field": "gl",
   "old": "ORDER see of me foot PAST swell AND boot NEG FUT AGAIN go",
@@ -912,7 +912,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "sulinist",
   "field": "more[0].ex",
   "old": "Ommal, da ve' thalterisk mo sulinist. Da ve' mithak te gu glersh go, sa ve' nu na nallom.",
@@ -920,7 +920,7 @@
   "why": "Out of the order in 02-grammar 2.1 (tense, then not). 129 other lines have ve nu."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "sulinist",
   "field": "more[0].gl",
   "old": "mother of me bootlace ASK untie of me finger COP much cold BECAUSE they I NEG NOW hear",
@@ -928,7 +928,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "thonnalm",
   "field": "more[0].ex",
   "old": "Ha thonnalm te da ve' tesemisk. Sallulm lavvam nu ve dur go, ve' sa ve skelsh.",
@@ -936,7 +936,7 @@
   "why": "A quality cannot stand against a noun; it needs te and lo (6.3). Also tense before not."
  },
  {
-  "file": "valkry/draft/words-merged.json",
+  "file": "valkry/source/words-merged.json",
   "where": "thonnalm",
   "field": "more[0].gl",
   "old": "this bandage COP of me shirt clean cloth NEG PAST there.is BECAUSE I it PAST cut",
@@ -944,7 +944,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 51,
   "field": "ex",
   "old": "Sa huvvan sommul se, to nu sommul. Kogrurk su da to gommon dovval.",
@@ -952,7 +952,7 @@
   "why": "How a thing is done is me and a state (2.3)."
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 51,
   "field": "ex_gl",
   "old": "he good sleep AND you NEG sleep grudge from of you bowl eat",
@@ -960,7 +960,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 149,
   "field": "ex",
   "old": "Ve' sa la kelistark ve tamoddun. Da sa kevisk salathik te nalth. Du' hovgrald ve telik.",
@@ -968,7 +968,7 @@
   "why": "Stray word: as written, her slice, hair is white."
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 149,
   "field": "ex_gl",
   "old": "I her at market PAST meet of her slice hair COP white we weather PAST speak",
@@ -976,7 +976,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 218,
   "field": "ex",
   "old": "Krarnkar sa ve grelth ve krev se, na grelth kavvorkar sa krev. Ta sullol, ethnalk te krelk.",
@@ -984,7 +984,7 @@
   "why": "krarnkar is a guide on foot; a pilot is halistkar."
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 218,
   "field": "ex_gl",
   "old": "guide it PAST day PAST know AND NOW day cook it know ORDER whisper vent COP open",
@@ -992,7 +992,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 250,
   "field": "ex",
   "old": "Du soggal na ve vad. Mostark ta sulinist se, stulkrosh ta lunth.",
@@ -1000,7 +1000,7 @@
   "why": "As written: untie the mat."
  },
  {
-  "file": "valkry/draft/idioms.json",
+  "file": "valkry/source/idioms.json",
   "where": 250,
   "field": "ex_gl",
   "old": "PL mud NOW PAST come mat ORDER untie AND head.break ORDER hide",
@@ -1008,7 +1008,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/scenes/letter.json",
+  "file": "valkry/source/scenes/letter.json",
   "where": "letter line 10 (counting from 0)",
   "field": "v",
   "old": "Ta kalisk. Sa ve skelsh lo ma tond.",
@@ -1016,7 +1016,7 @@
   "why": "skelsh is now to cut; to write is savarit (note in words-extra.json)."
  },
  {
-  "file": "valkry/draft/scenes/letter.json",
+  "file": "valkry/source/scenes/letter.json",
   "where": "letter line 10 (counting from 0)",
   "field": "parts[0].v",
   "old": "Ta kalisk. Sa ve skelsh lo ma tond.",
@@ -1024,7 +1024,7 @@
   "why": "same change"
  },
  {
-  "file": "valkry/draft/scenes/letter.json",
+  "file": "valkry/source/scenes/letter.json",
   "where": "letter line 20 (counting from 0)",
   "field": "v",
   "old": "Tha, sketh! To mev ve kalisk tho, ve' ve nerth: ha hanth rethast kar ve skelsh. Ve' ve nerth: sannul na ve dren se, rethast kar te mannarm.",
@@ -1032,7 +1032,7 @@
   "why": "skelsh is now to cut; to write is savarit (note in words-extra.json)."
  },
  {
-  "file": "valkry/draft/scenes/letter.json",
+  "file": "valkry/source/scenes/letter.json",
   "where": "letter line 20 (counting from 0)",
   "field": "parts[0].v",
   "old": "Tha, sketh! To mev ve kalisk tho, ve' ve nerth: ha hanth rethast kar ve skelsh. Ve' ve nerth: sannul na ve dren se, rethast kar te mannarm.",
@@ -1040,7 +1040,7 @@
   "why": "same change"
  },
  {
-  "file": "valkry/draft/scenes/letter.json",
+  "file": "valkry/source/scenes/letter.json",
   "where": "letter line 26 (counting from 0)",
   "field": "v",
   "old": "Ta skelsh: tha. Hudrond thu na hesivis. Ve' te gu lurth se, dralnalk te gu lethrond. So, sa ta vad, ta tathrend.",
@@ -1048,7 +1048,7 @@
   "why": "skelsh is now to cut; to write is savarit (note in words-extra.json)."
  },
  {
-  "file": "valkry/draft/scenes/letter.json",
+  "file": "valkry/source/scenes/letter.json",
   "where": "letter line 26 (counting from 0)",
   "field": "parts[0].v",
   "old": "Ta skelsh: tha. Hudrond thu na hesivis. Ve' te gu lurth se, dralnalk te gu lethrond.",
@@ -1056,7 +1056,7 @@
   "why": "same change"
  },
  {
-  "file": "valkry/draft/scenes/letter.json",
+  "file": "valkry/source/scenes/letter.json",
   "where": "letter line 28 (counting from 0)",
   "field": "v",
   "old": "Se: la krend skork nu dur. Ne, ne, ne! Ta skelsh: krend te viladis. Ha hanth enik ta tathrend!",
@@ -1064,7 +1064,7 @@
   "why": "skelsh is now to cut; to write is savarit (note in words-extra.json)."
  },
  {
-  "file": "valkry/draft/scenes/letter.json",
+  "file": "valkry/source/scenes/letter.json",
   "where": "letter line 28 (counting from 0)",
   "field": "parts[1].v",
   "old": "Ne, ne, ne! Ta skelsh: krend te viladis. Ha hanth enik ta tathrend!",
@@ -1072,7 +1072,7 @@
   "why": "same change"
  },
  {
-  "file": "valkry/draft/scenes/birth.json",
+  "file": "valkry/source/scenes/birth.json",
   "where": "birth line 13 (counting from 0)",
   "field": "v",
   "old": "To la huvvarm dur. Thu. Ta glenth! Stulth na velit! Salathik dur!",
@@ -1080,7 +1080,7 @@
   "why": "With one noun and no subject the noun is the subject: as written, the head is looking."
  },
  {
-  "file": "valkry/draft/scenes/birth.json",
+  "file": "valkry/source/scenes/birth.json",
   "where": "birth line 13 (counting from 0)",
   "field": "parts[0].v",
   "old": "To la huvvarm dur. Thu. Ta glenth! Stulth na velit! Salathik dur!",
@@ -1088,7 +1088,7 @@
   "why": "same change"
  },
  {
-  "file": "valkry/draft/lexicon.json",
+  "file": "valkry/source/lexicon.json",
   "where": "dur",
   "field": "m",
   "old": "there is; to stand in the world. Negated with `nu`: `Gond nu dalth.` — there is nothing.",
@@ -1096,7 +1096,7 @@
   "why": "The example is in retired words (gond, dalth). lexicon.py takes this from DICTIONARY.md, so change it there too or it will come back."
  },
  {
-  "file": "valkry/draft/lexicon.json",
+  "file": "valkry/source/lexicon.json",
   "where": "sterk",
   "field": "m",
   "old": "to refuse; to deny. `Nek.` is the flat refusal a man gives an order he will not carry.",
@@ -1104,7 +1104,7 @@
   "why": "Nek is the retired form. lexicon.py takes this from DICTIONARY.md, so change it there too or it will come back."
  },
  {
-  "file": "valkry/draft/lexicon.json",
+  "file": "valkry/source/lexicon.json",
   "where": "khu",
   "field": "m",
   "old": "alongside; in company with. Of a person, never of a thing.",
@@ -1112,7 +1112,7 @@
   "why": "Says never of a thing; 02-grammar 2.4 and 3.7 say the opposite, and several hundred lines use it of things. lexicon.py takes this from DICTIONARY.md, so change it there too or it will come back."
  },
  {
-  "file": "valkry/draft/lexicon.json",
+  "file": "valkry/source/lexicon.json",
   "where": "kho",
   "field": "m",
   "old": "that; out there; beyond the line; not ours.",
@@ -1120,7 +1120,7 @@
   "why": "02-grammar 6.3. lexicon.py takes this from DICTIONARY.md, so change it there too or it will come back."
  },
  {
-  "file": "valkry/draft/lexicon.json",
+  "file": "valkry/source/lexicon.json",
   "where": "tu",
   "field": "m",
   "old": "few; not enough of them.",
@@ -1128,7 +1128,7 @@
   "why": "`te tu` is a little (2.3). lexicon.py takes this from DICTIONARY.md, so change it there too or it will come back."
  },
  {
-  "file": "valkry/draft/02-grammar.md",
+  "file": "valkry/source/02-grammar.md",
   "where": "line 1933",
   "field": "text",
   "old": "A: Ve' hesisk ve nallom. Ve' vha ve' ve telik: sa te hesisk. Ve' sa tesh khem ve telik.",
@@ -1136,7 +1136,7 @@
   "why": "\"Three times\" takes arinak (02-grammar 7.8). tesh khem is three moments."
  },
  {
-  "file": "valkry/draft/02-grammar.md",
+  "file": "valkry/source/02-grammar.md",
   "where": "line 1934",
   "field": "text",
   "old": "I wind PAST hear I to me PAST speak it COP wind I it three moment PAST speak",
@@ -1144,7 +1144,7 @@
   "why": "gloss to match"
  },
  {
-  "file": "valkry/draft/02-grammar.md",
+  "file": "valkry/source/02-grammar.md",
   "where": "line 1406",
   "field": "text",
   "old": "Ha grunthlekh te da skalkar khe, sa sa nusketh ve thu lonnom.",
@@ -1152,7 +1152,7 @@
   "why": "The tool ending is -rel, and the word is grunthrel."
  },
  {
-  "file": "valkry/draft/02-grammar.md",
+  "file": "valkry/source/02-grammar.md",
   "where": "line 1421",
   "field": "text",
   "old": "Tullam la sommultark dur khe, sa thu nu sommul.",

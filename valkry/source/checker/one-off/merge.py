@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Merges the five word files into valkry/draft/words-merged.json.
+"""Merges the five word files into valkry/source/words-merged.json.
 1 drops the second word for one meaning and puts the kept word in its place in every example;
 2 moves tools from the ending -lekh to -rel; 3 reshapes words one sound apart; 4 holds back words
 that wait on the author. Deterministic: run it again and it gives the same list."""

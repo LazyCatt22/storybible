@@ -26,11 +26,11 @@
   {
    "who": "Mother",
    "voice": "glassy",
-   "v": "Da to du lekh ta vullarm. Duklulk thu ve skar se, vallon nu dur se, ve' me ke hanth sho kavvorm ka?",
+   "v": "Da to du lekh ta vullarm. Duklulk ve thu skar se, vallon nu dur se, ve' me ke hanth sho kavvorm ka?",
    "en": "Wash your hands. The pump's stopped again, and there isn't any water, and what am I supposed to cook with?",
    "parts": [
     {
-     "v": "Da to du lekh ta vullarm. Duklulk thu ve skar se, vallon nu dur se, ve' me ke hanth sho kavvorm ka?",
+     "v": "Da to du lekh ta vullarm. Duklulk ve thu skar se, vallon nu dur se, ve' me ke hanth sho kavvorm ka?",
      "pace": 1.08,
      "gap": 150
     }
@@ -221,11 +221,11 @@
   {
    "who": "Grandfather",
    "voice": "buttery",
-   "v": "Sa lavvam enik ve dovval. Tesemisk, tummun, ma hanth. En grelth sa da ve' thaddun komuddul... Mimit.",
+   "v": "Sa lavvam enik ve dovval. Tesemisk, tummun, ma hanth. En grelth sa da da ve' thaddun komuddul... Mimit.",
    "en": "And she ate cloth. Shirts, socks, anything. One day she took my father's hat and... Little one.",
    "parts": [
     {
-     "v": "Sa lavvam enik ve dovval. Tesemisk, tummun, ma hanth. En grelth sa da ve' thaddun komuddul...",
+     "v": "Sa lavvam enik ve dovval. Tesemisk, tummun, ma hanth. En grelth sa da da ve' thaddun komuddul...",
      "pace": 0.95,
      "gap": 300
     },

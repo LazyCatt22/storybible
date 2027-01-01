@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Valkry checker for valkry/draft/02-grammar.md.
+"""Valkry checker for valkry/source/02-grammar.md.
 
 A line passes only if a complete parse of every clause exists.
 

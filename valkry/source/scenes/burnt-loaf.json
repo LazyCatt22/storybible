@@ -197,11 +197,11 @@
   {
    "who": "Daughter",
    "voice": "airy",
-   "v": "Sa thu vad. Ma nothskar la krend hovvam.",
+   "v": "Sa thu na vad. Ma nothskar la krend hovvam.",
    "en": "They still come. They wait at the door every morning.",
    "parts": [
     {
-     "v": "Sa thu vad. Ma nothskar la krend hovvam.",
+     "v": "Sa thu na vad. Ma nothskar la krend hovvam.",
      "pace": 0.85,
      "gap": 900
     }

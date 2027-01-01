@@ -48,5 +48,5 @@ sub={'S_FIRST':samp('First'),'S_SECOND':samp('Second'),'S_THIRD':samp('Third'),
 for k,v in sub.items():
     assert '{{'+k+'}}' in T,k; T=T.replace('{{'+k+'}}',v)
 assert '{{' not in T, T[T.index('{{'):][:40]
-open('/home/user/storybible/valkry/draft/01-sound.md','w').write(T)
+open('/home/user/storybible/valkry/source/01-sound.md','w').write(T)
 print(len(T.split('\n')),'lines')

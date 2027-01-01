@@ -640,13 +640,13 @@
 },
 {
 "kind": "proverb",
-"v": "Dankrosh thu dovval.",
-"gl": "heartbreak AGAIN eat",
+"v": "Dankrosh thu na dovval.",
+"gl": "heartbreak AGAIN NOW eat",
 "lit": "Heartbreak still eats.",
 "m": "You will live.",
 "who": "An aunt, unkindly, putting down a plate.",
-"ex": "Sa ma noth ve luglurk se, na khem tesh vollom ve dovval. Lu, lu. Dankrosh thu dovval.",
-"ex_gl": "she all night PAST sob AND NOW moment three egg PAST eat soothe soothe heartbreak AGAIN eat",
+"ex": "Sa ma noth ve luglurk se, na khem tesh vollom ve dovval. Lu, lu. Dankrosh thu na dovval.",
+"ex_gl": "she all night PAST sob AND NOW moment three egg PAST eat soothe soothe heartbreak AGAIN NOW eat",
 "ex_en": "She sobbed all night, and now she's eaten three eggs. There, there. Heartbreak still eats."
 },
 {
@@ -1063,8 +1063,8 @@
 "lit": "He put a boot in the bowl.",
 "m": "He spoiled it for everybody with one remark.",
 "who": "After a party.",
-"ex": "Ma kar na hakilik se, sa thadit ve hesit. Doskork la gommon ve lothrend.",
-"ex_gl": "all one NOW laugh AND he debt PAST ask boot at bowl PAST put",
+"ex": "Ma kar na hakilik se, sa thadit ve hesit. Sa doskork la gommon ve lothrend.",
+"ex_gl": "all one NOW laugh AND he debt PAST ask he boot at bowl PAST put",
 "ex_en": "Everybody was laughing, and he asked about the debt. Put a boot right in the bowl."
 },
 {
@@ -1536,8 +1536,8 @@
 "lit": "There is no mark on it.",
 "m": "Somebody did this badly and nobody will own to it.",
 "who": "Workshops, where everything is marked; then every office that ever lost a file.",
-"ex": "Krend ve do suglonsh vo. Me ke kar ka? Hu, hu. Mu selk la sa dur.",
-"ex_gl": "gate PAST UNDERGO unfasten TOLD by which one Q laugh laugh none mark at it there.is",
+"ex": "Krend ve do suglonsh vo. Ke kar ka? Hu, hu. Mu selk la sa dur.",
+"ex_gl": "gate PAST UNDERGO unfasten TOLD which one Q laugh laugh none mark at it there.is",
 "ex_en": "The gate was left unfastened, I'm told. Who by? Well now. There's no mark on it."
 },
 {
@@ -1888,8 +1888,8 @@
 "lit": "There is a hole in the squad.",
 "m": "Somebody was killed and has not been replaced.",
 "who": "Soldiers. At home it is said of a table.",
-"ex": "Du' te lan khe, sketh dekh rinat. La dekkar honsh dur.",
-"ex_gl": "we COP nine BUT always ten count at squad hole there.is",
+"ex": "Du' te lan khe, du' sketh dekh rinat. La dekkar honsh dur.",
+"ex_gl": "we COP nine BUT we always ten count at squad hole there.is",
 "ex_en": "There are nine of us, but we always count to ten. There's a hole in the squad."
 },
 {
@@ -2263,8 +2263,8 @@
 "lit": "By three teeth!",
 "m": "I swear. It is worth about as much as the teeth.",
 "who": "Children, who have them to spare.",
-"ex": "Ve' sa ve nu gath. Me tesh kransh! Ne, me dav kransh. En ve hekh.",
-"ex_gl": "I it PAST NEG take by three tooth no by two tooth one PAST lose",
+"ex": "Ve' sa ve nu gath. Me tesh kransh! Ne, me dav kransh. Ve' en ve hekh.",
+"ex_gl": "I it PAST NEG take by three tooth no by two tooth I one PAST lose",
 "ex_en": "I didn't take it. By three teeth! No, by two. I lost one."
 },
 {

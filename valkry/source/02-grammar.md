@@ -1961,12 +1961,12 @@ pushing.
 
 ## 12. The checker
 
-It lives in `valkry/draft/checker/`. `python3 run.py` runs everything below, `scene.py` checks a scene
+It lives in `valkry/source/checker/`. `python3 run.py` runs everything below, `scene.py` checks a scene
 file, and `validate("...")` in `v2.py` checks one line.
 
 A line passes only if every clause in it can be built whole by the rules. The words come from the
 dictionary, moved to their new forms, from the words 01-sound.md made, and from every file in
-`valkry/draft/words/`, by the `pos` field. Each word is also tested against the sound rules. Every
+`valkry/source/words/`, by the `pos` field. Each word is also tested against the sound rules. Every
 example must have one gloss for each word. Three dots license a broken start, and so does `ne` or a
 repeated *ha hanth* after a stop.
 
