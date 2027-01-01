@@ -197,8 +197,10 @@ Human anchor sref (see midjourney-template.md), painterly-realistic, matched to 
 - **No thread comes from her.** They pass around her, behind her and in front of her. She may be holding one or two.
 - They are straight, and off the ground. A thread never vanishes part of the way along.
 - It must be clear where each one is going. No random tangle.
+- **Every thread has the same thickness and the same brightness.** None stands out from the rest.
+- Her face, hair and clothes always follow `concept-images/drag-line-wielder-REFERENCE.png`.
 
-**How to make them:** image models cannot place threads correctly. Generate the scene with no threads at all and with everyone's back in view, then draw the threads on afterwards, one from the middle of each back.
+**How to make them:** image models cannot place threads correctly. Generate the scene with no threads at all, then draw the threads on afterwards, one from the middle of each back. Keep the crowd natural: people face every way and get on with their own business. Never turn them all away from her.
 
 ### Scene Style
 - Simple and uncluttered, with a lot of open space. Painterly, soft morning light, in white, pale gold, dusty violet and grey.
