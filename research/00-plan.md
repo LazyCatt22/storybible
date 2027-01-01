@@ -1,0 +1,84 @@
+# Valkry: what the ten reports say, and the proposed build
+
+Status: PROPOSED. Nothing here starts until the author confirms it.
+
+## The finding
+
+The grammar holds up. The vocabulary is small, military, and too alike in sound, and almost
+nobody uses it on the page.
+
+| Test | Result today | Report |
+|---|---|---|
+| Twenty ordinary civilian sentences | 2 sayable, 6 clumsy, 12 impossible | 01 |
+| Swadesh 207 basic-word list | 88 (42.5%) | 02 |
+| Forty-turn conversation | 58 of 61 lines pass | 03 |
+| Irregular words among the 214 coined since the bible | 0 | 04 |
+| Fifty new things to name | 12 clean, 11 unclear, 27 impossible | 05 |
+| Word forms never used in a sentence | 232 of 326 | 06 |
+| Proverbs | 0 | 09 |
+| One-syllable words with a near-twin | 95% | 10 |
+
+## Where the reports disagree, and how this plan settles it
+
+- **Patch or rebuild.** 04 and 06 say extend. 10 says keep the grammar and rebuild the common
+  vocabulary. This plan follows 10, because adding words the same way would repeat the fault.
+- **More words or not.** 07 says the story needs few more words. The author has asked for a
+  complete language, and that decides it.
+- **Is the missing *can* a fault.** 08 says yes, 01 calls it a deliberate choice. It was the
+  builders' choice and not the author's, so it is decision 2 below.
+- **Book One.** 07 says Book One needs almost no Valkry. It relied on the Kidnap Arc, which the
+  author has said is not settled. Not used here.
+
+## Decisions for the author
+
+1. **The absorbed peoples.** Three peoples, each with its own sound, as the source of the everyday
+   words. Working labels only. Their names, worlds and histories stay the author's.
+2. **Can Valkry argue?** Add *can*, *but*, *more than* and *in order to*. Civilians and the Senate
+   use them; soldiers on duty avoid them, and that avoidance becomes part of how soldiers sound.
+   The Senate then debates in Valkry.
+3. **The coined words may change.** The author's original words and lines stay fixed. Any of the
+   words the agents coined can be reshaped or replaced.
+4. **`-kar` and `-khar` must sound different.** Drop the sound rule that merges them.
+
+Not needed before the build: whether Devansh speaks Valkry, which dead are burned and which are
+buried, whether the Inquisition and the heresy-hunters are one body, and what the Lan-kary call
+each other.
+
+## The build
+
+Target: about 2,000 entries, every word used in at least one sentence.
+
+**Stage one: foundations**
+1. Sound: the three peoples' sounds, longer roots, worn and irregular forms.
+2. Grammar: decision 2, short questions such as a bare *why?*, cries and single-word calls,
+   listener's murmurs, clearer *he/she/they*, chained verbs, measure words, stacking final
+   particles, numbers past a hundred.
+
+**Checkpoint.** One civilian scene goes to the author, to be read and heard. The rest waits for
+his yes.
+
+**Stage two: words, in parallel, each with its own share of the sound space**
+3. Verbs, about 190 new.
+4. Home: food, cooking, clothing, children, body, illness, kin.
+5. World: animals, plants, weather, land, travel, directions.
+6. Work: trade, money, tools, making, mending, measure, time.
+7. Mind: feelings, thought, talk, qualities, manners, play, music.
+
+**Stage three: use**
+8. Proverbs, idioms, slang, nicknames, by-names, and how age, closeness and place change speech.
+   Cultural claims come as options to approve.
+9. Scenes: at least twenty passages of people talking, most of them civilians.
+
+**Stage four: proof**
+10. An agent that built none of it re-runs every test in the table above, and tries to break the
+    result.
+
+## Done means
+
+- All twenty civilian sentences sayable.
+- The Swadesh list filled, or each gap a deliberate one.
+- No ending shared by more than four words.
+- Every original line in the author's bible still correct, unchanged.
+- The dictionary, grammar, corpus and checker agree with each other.
+
+The app redesign follows this, built on the finished language.

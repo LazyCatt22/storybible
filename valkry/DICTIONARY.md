@@ -107,6 +107,7 @@ unmake. `hekh` and `hesh` are to lose and to abandon.
 
 **drenthar** — *n.* ground the order holds because its dead are in it. *High.* `dren` + `thar`. What
 Kavren is. Not dead ground — the ground is held, and the dead are the reason.
+
 **drenvhen** — *n.* a dead world; one the order lost, or that died before they came. *High. Attested.* `dren` + `vhen`.
 
 **drev-** — *stem* no source. *Attested.* `Drevath`, `Drevathar`, `Drevhar`. Never goes free.
@@ -304,6 +305,7 @@ Kavren is. Not dead ground — the ground is held, and the dead are the reason.
 **korth** — *n., v.* the pyre-rite. As a verb, to burn. *High. Attested.*
 
 **korthnoth** — *n.* the burn-night; the night the pyres are lit after an action. *High.* `korth` + `noth`.
+
 **korv-** — *stem* no source. *Attested.* `Korven`, `Korvuun`, the Korv-walker. Never goes free.
 
 **Korven** — *n.* the Korven; the Velakhar engineering pillar. *Attested.* `korv-` + `-en`; `korv-` has no source.
