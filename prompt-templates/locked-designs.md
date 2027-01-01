@@ -215,6 +215,8 @@ Human anchor sref (see midjourney-template.md), painterly-realistic, matched to 
 
 **Reference image:** `concept-images/dead-stop-wielder-REFERENCE.png`. Every new image of him starts from this one.
 
+**Second image:** `concept-images/dead-stop-wielder-thawed-edge.png`. He is at the edge of the thawed land, with his coat stopped in the air behind him.
+
 ### Locked Visual Canon
 - **Age and build:** a man of about fifty. Tall, lean and hard, with narrow hips and a thick neck.
 - **Chest:** massive, and far deeper from front to back than any human's. It is bone and lungs, not muscle. Side views should show this.
@@ -222,11 +224,11 @@ Human anchor sref (see midjourney-template.md), painterly-realistic, matched to 
 - **Face:** long, lean, weathered brown. Two long folds down the cheeks, heavy lids, laughter lines, dark brown eyes. Short iron-grey hair, a short grey moustache and grey stubble.
 - **Ears:** a slight elfin point.
 - **Expression:** warm and dry, as if he has just told a joke with a straight face. Nobody would push him.
-- **Bare hand:** his left. A warm, natural dark red that fades to brown at the wrist. It looks like blood under the skin, never paint.
+- **Hands:** both are always a soft, natural brick red that fades to brown at the wrist, in any weather. It looks like blood under the skin, never paint, and never a strong red. Match the hand in the reference image. His left is the one he uses for his power.
 
 ### Outfit (Locked)
-- A heavy, open, knee-length coat with a tall stiff collar. Almost white on the shoulders, fading to burnt orange at the hem. No belt, no buttons.
-- **Both sleeves match:** normal length, a plain round opening, and the same fade to burnt orange.
+- A heavy, open, knee-length coat with a tall stiff collar. Thick felted cloth with a fine, soft grain. Warm ivory on the shoulders, with a long, smooth fade to rust brown at the hem. Never speckled, never bright orange. No belt, no buttons.
+- **Both sleeves match:** normal length, a plain round opening, and the same fade to rust brown.
 - A charcoal ribbed suit, a wide flat dark band at the waist, loose charcoal trousers, and dark knee-high boots with thick flat soles.
 - **Real five-fingered gloves, never mittens.** Thick charcoal leather and felted cloth, with seams along the fingers, a smooth padded panel over the knuckles and a plain cuff. He takes off the left one to use his power, and **the one he took off is always in the picture.** In the reference he holds it by the cuff in his bare hand.
 - A pale grey snow shield with one thin slit, on a band below his throat. It never glows.
