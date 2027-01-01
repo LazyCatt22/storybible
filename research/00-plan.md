@@ -1,6 +1,7 @@
 # Valkry: what the ten reports say, and the proposed build
 
-Status: PROPOSED. Nothing here starts until the author confirms it.
+Status: CONFIRMED by the author, all four decisions accepted. Stage one is under way. Stage two waits
+for his yes on the checkpoint scene.
 
 ## The finding
 
@@ -29,7 +30,10 @@ nobody uses it on the page.
 - **Book One.** 07 says Book One needs almost no Valkry. It relied on the Kidnap Arc, which the
   author has said is not settled. Not used here.
 
-## Decisions for the author
+## Decisions, all ruled yes
+
+The author's condition on the first: the three peoples must feel real and cinematic, nothing
+robotic, and each must be different from the others.
 
 1. **The absorbed peoples.** Three peoples, each with its own sound, as the source of the everyday
    words. Working labels only. Their names, worlds and histories stay the author's.
