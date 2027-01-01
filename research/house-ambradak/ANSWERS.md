@@ -64,3 +64,6 @@ What he answered before he asked for the questions to be deleted. He found them 
 - Since it became semi-core it has been stable for many years, as a mineral-rich House. All Houses are rich in minerals. For this one, they are where most of the money comes from.
 - It is rich in culture, in terms of its people. The true Ambradaks live on the home planet.
 - He asked for: the planet's name, the star system (how many planets, how far from the sun), names for the paralysed ruler, his daughter and the son-in-law, and Tembren's age.
+- The star system, approved: four planets. A scorched world about 20 million miles out, the home planet about 57 million, a gas giant about 370 million, an ice world about 1.4 billion.
+- Tembren's true age, approved: about 71 years lived, in a body of 48. The sum behind it takes the Relic in his early twenties, half-speed ageing, and no long-life substance. Those three are working figures and not yet ruled.
+- He rejected the first set of names (Obrolont, Tidwirn, Deltwer, Pledwen, Edwern and their seconds). He wants full names of several words, from the agent that named Ambradak and Tembren.
