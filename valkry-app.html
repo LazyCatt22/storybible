@@ -433,11 +433,12 @@ details.lesson .body{padding:0 var(--s-4) var(--s-4)}
   .plate,.row,.prompt,details.lesson{border:1px solid CanvasText}
   :focus-visible{outline-color:Highlight}
 }
-  .voicebar{margin:0;padding:.35rem .6rem;border-radius:.4rem;font-size:.78rem;line-height:1.3;
-    flex-basis:100%;order:9}
-  .voicebar.bad{background:#5a1d1d;color:#ffd9d9}
-  .voicebar.good{background:#1d3a2a;color:#cfe9da}
-  .voicebar.wait{background:#333;color:#ddd}
+  .voicebar{margin:0;padding:.5rem var(--s-4);font-size:.8rem;line-height:1.35;
+    border-bottom:1px solid var(--rule)}
+  .voicebar.bad{background:#4a1a1a;color:#ffd9d9}
+  .voicebar.good{background:#17301f;color:#cfe9da}
+  .voicebar.wait{background:#24242a;color:#c8c8d0}
+  .voicebar b{font-weight:600}
 </style>
 </head>
 <body>
@@ -446,12 +447,13 @@ details.lesson .body{padding:0 var(--s-4) var(--s-4)}
 
 <header class="top">
   <h2 id="modename">Words</h2>
-  <p id="voicebar" class="voicebar" role="status" aria-live="polite" hidden></p>
   <div class="seg" role="group" aria-label="Reading">
     <button type="button" id="rsDark" aria-pressed="false">Dark</button>
     <button type="button" id="rsGloss" aria-pressed="true">Glossed</button>
   </div>
 </header>
+
+<p id="voicebar" class="voicebar" role="status" aria-live="polite" hidden></p>
 
 <main id="content">
 
