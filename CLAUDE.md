@@ -97,7 +97,8 @@ Edits he makes with the page's own Edit button stay in his browser and never rea
 
 - `working-locks.md` — provisional canon agreed in conversation but deliberately not yet
   in the bible. Additive; retire by marking, never by deleting.
-- `shortlisted-powers.md` — powers the author has shortlisted for the Relic wielders. Not canon. Every
+- `shortlisted-powers.md` — powers the author has shortlisted for the Relic wielders. The master copy of how
+  each one works. Drag Line and Dead Stop are also in the bible, in their wielders' entries: change both together. Every
   entry keeps the same format and says only how the power works: no fights, no story, no specific
   examples. Add a power only when he shortlists it.
 - `prompt-templates/` — image prompt templates and `locked-designs.md` (locked visual

@@ -1,6 +1,6 @@
 # Shortlisted powers
 
-These are the powers the author has kept for the Relic wielders. They are not in the bible yet. Each page says only how the power works.
+These are the powers the author has kept for the Relic wielders. Both are now in the bible, in the entries of the people who carry them. This file stays the master copy of how each power works.
 
 | | Power | In one line |
 |---|---|---|

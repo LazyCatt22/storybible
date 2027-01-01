@@ -209,9 +209,9 @@ Human anchor sref (see midjourney-template.md), painterly-realistic, matched to 
 
 ---
 
-## THE DEAD STOP WIELDER (name not decided)
+## TEMBREN, THE DEAD STOP WIELDER
 
-**Role:** a Relic wielder. His power is Dead Stop (see `shortlisted-powers.md`). He is from **House Idnir Wolb Ambradak**. His people were shaped by the Zenith for a heavy, frozen world with thin air, and he comes from the edge of its ice. The research is in `research/dead-stop-wielder/`. His name and history are the author's to decide.
+**Role:** a Relic wielder. His power is Dead Stop (see `shortlisted-powers.md`). He is from **House Idnir Wolb Ambradak**. His people were shaped by the Zenith for a heavy, frozen world with thin air, and he comes from the edge of its ice. The research is in `research/dead-stop-wielder/`. His history is the author's to decide.
 
 **Reference image:** `concept-images/dead-stop-wielder-REFERENCE.png`. Every new image of him starts from this one.
 
@@ -219,19 +219,19 @@ Human anchor sref (see midjourney-template.md), painterly-realistic, matched to 
 
 ### Locked Visual Canon
 - **Age and build:** a man of about fifty. Tall, lean and hard, with narrow hips and a thick neck.
-- **Chest:** massive, and far deeper from front to back than any human's. It is bone and lungs, not muscle. Side views should show this.
+- **Chest:** massive, and far deeper from front to back than any human's. It is bone and lungs, not muscle: one deep, smooth rib cage. Side views should show this.
 - **Calves:** very large, high and hard, clear even through his boots.
-- **Face:** long, lean, weathered brown. Two long folds down the cheeks, heavy lids, laughter lines, dark brown eyes. Short iron-grey hair, a short grey moustache and grey stubble.
+- **Face:** long, lean, weathered brown. Two long folds down the cheeks, heavy lids, laughter lines, dark brown eyes. Long straight nose with a high bridge. Thick straight eyebrows, darker than his hair. Short iron-grey hair streaked with silver, swept back from a point, very short at the sides. A full short grey moustache and near-white stubble. A closed, lopsided smile. No scars.
 - **Ears:** a slight elfin point.
 - **Expression:** warm and dry, as if he has just told a joke with a straight face. Nobody would push him.
 - **Hands:** both are always a soft, natural brick red that fades to brown at the wrist, in any weather. It looks like blood under the skin, never paint, and never a strong red. Match the hand in the reference image. His left is the one he uses for his power.
 
 ### Outfit (Locked)
-- A heavy, open, knee-length coat with a tall stiff collar. Thick felted cloth with a fine, soft grain. Warm ivory on the shoulders, with a long, smooth fade to rust brown at the hem. Never speckled, never bright orange. No belt, no buttons.
+- A heavy, open, knee-length coat with a tall stiff collar. Thick felted cloth with a fine, soft grain. Warm ivory on the shoulders, with a long, smooth fade to rust brown at the hem. Never speckled, never bright orange. No belt, no buttons, no lapels, no pockets. Dark rust brown inside.
 - **Both sleeves match:** normal length, a plain round opening, and the same fade to rust brown.
-- A charcoal ribbed suit, a wide flat dark band at the waist, loose charcoal trousers, and dark knee-high boots with thick flat soles.
+- A charcoal suit with finger-wide ribs running across the body and a high plain collar, a wide flat dark band at the waist, loose charcoal trousers, and dark knee-high boots with thick flat soles.
 - **Real five-fingered gloves, never mittens.** Thick charcoal leather and felted cloth, with seams along the fingers, a smooth padded panel over the knuckles and a plain cuff. He takes off the left one to use his power, and **the one he took off is always in the picture.** In the reference he holds it by the cuff in his bare hand.
-- A pale grey snow shield with one thin slit, on a band below his throat. It never glows.
+- A glossy ivory snow shield with one thin dark slit and a notch for the nose, on a wide flat dark brown strap below his throat. It is big enough to cover both eyes. It never glows.
 
 ### How his power looks
 - A stopped thing hangs perfectly still. No glow, no flying chips, nothing floating over an open palm.
