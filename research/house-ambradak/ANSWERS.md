@@ -57,3 +57,10 @@ What he answered before he asked for the questions to be deleted. He found them 
 21. **How does the rule pass on?** The ruler names someone. This one was paralysed before he could.
 
 22. **What is the ruling family's worst secret?** Left open.
+
+## His own account of the House
+
+- It was built on a lot of wars: fighting inside the House, and fighting other Houses too, over the years.
+- Since it became semi-core it has been stable for many years, as a mineral-rich House. All Houses are rich in minerals. For this one, they are where most of the money comes from.
+- It is rich in culture, in terms of its people. The true Ambradaks live on the home planet.
+- He asked for: the planet's name, the star system (how many planets, how far from the sun), names for the paralysed ruler, his daughter and the son-in-law, and Tembren's age.
