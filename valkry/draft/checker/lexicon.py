@@ -39,7 +39,7 @@ def read_pos(p):
     p = (p or '').lower()
     t = set(re.findall(r'[a-z]+', p))
     out = set()
-    if t & {'n', 'noun', 'state', 'measure'}: out.add('n')
+    if t & {'n', 'noun', 'state', 'measure', 'adj', 'adjective'}: out.add('n')
     if t & {'v', 'verb', 'vt', 'vi'}: out.add('v')
     if t & {'num', 'numeral'}: out.add('num')
     if t & {'name'}: out.add('name')
