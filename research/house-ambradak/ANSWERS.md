@@ -13,3 +13,5 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 3. **How does it rule its worlds?** His own answer: the ruler is fair, but he is paralysed. His son-in-law is taking care of everything, and is not a strong leader. Because of that, the local families of the House do whatever they want. (This also settles question 20: one man rules.)
 
    **3b. How was he paralysed?** D. Somebody did it to him, and the House says it was an illness. Who, and how, are still open.
+
+   **3c. Who did it?** Not answered, by his choice. It stays vague, to be decided later. Do not ask again until he brings it up.
