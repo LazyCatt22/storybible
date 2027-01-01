@@ -55,3 +55,5 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 20. **Who rules now?** Settled by 3: one man, the paralysed ruler, with his son-in-law in his place.
 
 21. **How does the rule pass on?** The ruler names someone. This one was paralysed before he could.
+
+22. **What is the ruling family's worst secret?** Left open.
