@@ -42,6 +42,7 @@ These are the powers the author has kept for the Relic wielders. They are not in
 | Ability | What it does |
 |---|---|
 | **Knot** | They tie ropes together at a place where the paths crossed. The ropes stop unrolling, so nobody tied there has any more rope to walk with. |
+| **Fast hands** | When they are tying knots, their hands move about ten times faster than a normal body could. The rest of them is not faster. |
 | **Haul** | They pull a rope, and the person is dragged backwards along the path they came, turn by turn, in reverse. It works on one person, or on everyone in a knot. |
 | **Splice** | They join a person's rope to a path someone else has walked. That person's body then has to walk that path, step for step, wherever it goes. |
 
@@ -74,7 +75,7 @@ These are the powers the author has kept for the Relic wielders. They are not in
 - **The rope can be broken** by faster-than-light travel, or by one of Devansh's jumps.
 - **A Splice needs a real path.** Somebody must have walked it.
 
-*Not decided yet: whether the wielder leaves a rope too.*
+*Not decided yet: whether the wielder leaves a rope too, and whether they tie thousands of people one at a time or gather all the threads and tie them once.*
 
 ---
 
