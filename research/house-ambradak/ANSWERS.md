@@ -25,3 +25,7 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 6. **How are land and sea laid out?** His own answer, settled while talking it over: the belt is a ring round the planet's middle, with ice on both sides. Meltwater runs into one long, narrow sea (or a chain of big lakes) down the middle, with land on either side. A traveller could go all the way round and would always have ice to the north and south.
 
    **6b. How wide is the belt?** B. About three thousand miles.
+
+7. **Where is the capital?** A. In a deep, low basin in the middle of the belt, lower than the sea, where the air is thickest.
+
+8. **Which people rules?** Moved until after question 13, because the peoples of the world are not decided yet.
