@@ -218,7 +218,7 @@ Human anchor sref (see midjourney-template.md), painterly-realistic, matched to 
 **Second image:** `concept-images/dead-stop-wielder-thawed-edge.png`. He is at the edge of the thawed land, with his coat stopped in the air behind him.
 
 ### Locked Visual Canon
-- **Age and build:** a man of forty-eight in human terms. Extraordinarily tall, as all his people are, lean and hard, with narrow hips and a thick neck.
+- **Age and build:** a man of forty-eight in human terms. Extraordinarily tall, as all his people are: seven foot one. Lean and hard, with narrow hips and a thick neck.
 - **Chest:** massive, and far deeper from front to back than any human's. It is bone and lungs, not muscle: one deep, smooth rib cage. Side views should show this.
 - **Calves:** very large, high and hard, clear even through his boots.
 - **Face:** long and lean. Dark-skinned, and weathered. Two long folds down the cheeks, heavy lids, laughter lines, dark brown eyes. Long straight nose with a high bridge. Thick straight eyebrows, darker than his hair. Short iron-grey hair streaked with silver, swept back from a point, very short at the sides. A full short grey moustache and near-white stubble. A closed, lopsided smile. No scars.
