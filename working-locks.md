@@ -887,4 +887,4 @@ The apex of the Inquisition — answers to Saa and the Sevhar (Saa the final say
 
 ### Open
 - The Drag Line wielder's name and history, and how a House that is born for war sees her.
-- Tembren's history, and whether his frozen planet is the House's seat or a world it holds.
+- Tembren's history. His frozen planet is the House's seat.
