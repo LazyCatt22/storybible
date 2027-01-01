@@ -1,0 +1,449 @@
+{
+ "id": "leak",
+ "title": "A hole the size of a finger",
+ "setting": "Below the deck of a small ship, between stars. Something is hissing.",
+ "place": "ship",
+ "partner": {
+  "name": "Deckhand",
+  "label": "the deckhand",
+  "voice": "airy",
+  "brief": "The youngest of a three-person crew, quick on her feet and proud of her ears. She found the leak by laying her cheek against the hull and closed it with the frying pan. She is still shaking and does not want to be asked about it, so she makes jokes about dinner. She talks fast and wanders off the point. She thinks the pilot should explain why there is a good hull plate over her bunk."
+ },
+ "lines": [
+  {
+   "who": "Deckhand",
+   "voice": "airy",
+   "v": "Hesivis! Hesivis! La da drond doskund hesivis dur!",
+   "en": "Leak! Leak! There's a leak under the deck!",
+   "parts": [
+    {
+     "v": "Hesivis! Hesivis! La da drond doskund hesivis dur!",
+     "pace": 1.15,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "Ma krend ta glonsh! Mev, dronkrend!",
+   "en": "Shut every door! The hatch first!",
+   "parts": [
+    {
+     "v": "Ma krend ta glonsh! Mev, dronkrend!",
+     "pace": 1.12,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Pilot",
+   "voice": "glassy",
+   "v": "Dronkrend na ve do glonsh. Ke gu eth dur ka? Ke gu ka?",
+   "en": "The hatch is shut. How much air is there? How much?",
+   "parts": [
+    {
+     "v": "Dronkrend na ve do glonsh. Ke gu eth dur ka? Ke gu ka?",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "En denirask. Ne. Ne, kemis denirask.",
+   "en": "An hour. No. No, half an hour.",
+   "parts": [
+    {
+     "v": "En denirask.",
+     "pace": 1.0,
+     "gap": 400
+    },
+    {
+     "v": "Ne. Ne, kemis denirask.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Pilot",
+   "voice": "glassy",
+   "v": "So, me tu eth ta telik. Hesivis la ke dur ka?",
+   "en": "Then talk with less breath. Where's the leak?",
+   "parts": [
+    {
+     "v": "So, me tu eth ta telik. Hesivis la ke dur ka?",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Deckhand",
+   "voice": "airy",
+   "v": "Ve' sa ve nallom ho! Sa la halk dur, la da gudrulk doskund. Ne, la thersh. Ne...",
+   "en": "I heard it! It's on the left, under the pipe. No, on the right. No...",
+   "parts": [
+    {
+     "v": "Ve' sa ve nallom ho! Sa la halk dur, la da gudrulk doskund. Ne, la thersh. Ne...",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "La halk ka, la thersh ka?",
+   "en": "Left or right?",
+   "parts": [
+    {
+     "v": "La halk ka, la thersh ka?",
+     "pace": 1.08,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Deckhand",
+   "voice": "airy",
+   "v": "Motrelsh ta he skar! Ve' mu hanth ga nallom!",
+   "en": "Stop the engine! I can't hear anything!",
+   "parts": [
+    {
+     "v": "Motrelsh ta he skar! Ve' mu hanth ga nallom!",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "Motrelsh skar so, du' movvol!",
+   "en": "If the engine stops, we drift!",
+   "parts": [
+    {
+     "v": "Motrelsh skar so, du' movvol!",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Pilot",
+   "voice": "glassy",
+   "v": "So, du' movvol. Ta he skar.",
+   "en": "Then we drift. Stop it.",
+   "parts": [
+    {
+     "v": "So, du' movvol. Ta he skar.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "Na ve skar.",
+   "en": "It's stopped.",
+   "parts": [
+    {
+     "v": "Na ve skar.",
+     "pace": 0.9,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Deckhand",
+   "voice": "airy",
+   "v": "Me hullom. Me hullom... La ha. Da ve' homuddal sa na savoddon. Te mimit lo honsh. Da ve' mithak la thunnon kha ga vad.",
+   "en": "Quiet. Quiet... Here. My cheek can feel it. A small hole. My finger could go in.",
+   "parts": [
+    {
+     "v": "Me hullom.",
+     "pace": 0.8,
+     "gap": 1200
+    },
+    {
+     "v": "Me hullom...",
+     "pace": 0.78,
+     "gap": 1300
+    },
+    {
+     "v": "La ha. Da ve' homuddal sa na savoddon. Te mimit lo honsh. Da ve' mithak la thunnon kha ga vad.",
+     "pace": 0.85,
+     "gap": 1300
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "Mithak ta nu lothrend! Gastarsh. Gastarsh ta dorn vad!",
+   "en": "Don't put your finger in it! A plate. Bring a hull plate!",
+   "parts": [
+    {
+     "v": "Mithak ta nu lothrend!",
+     "pace": 1.1,
+     "gap": 120
+    },
+    {
+     "v": "Gastarsh. Gastarsh ta dorn vad!",
+     "pace": 1.05,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Deckhand",
+   "voice": "airy",
+   "v": "Hakronsh te vonnon. Mu gastarsh dur!",
+   "en": "The box is empty. There aren't any plates!",
+   "parts": [
+    {
+     "v": "Hakronsh te vonnon. Mu gastarsh dur!",
+     "pace": 1.05,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "Te vonnon ka? Ve grelth en ve dur! Ke kar sa ve gath ka?",
+   "en": "Empty? There was one yesterday! Who took it?",
+   "parts": [
+    {
+     "v": "Te vonnon ka? Ve grelth en ve dur! Ke kar sa ve gath ka?",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Pilot",
+   "voice": "glassy",
+   "v": "Ve'. La da ve' somtark vithemisk ve dur.",
+   "en": "Me. There was a draught at my bunk.",
+   "parts": [
+    {
+     "v": "Ve'.",
+     "pace": 0.85,
+     "gap": 900
+    },
+    {
+     "v": "La da ve' somtark vithemisk ve dur.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "La da to somtark ka?",
+   "en": "At your bunk?",
+   "parts": [
+    {
+     "v": "La da to somtark ka?",
+     "pace": 1.15,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Pilot",
+   "voice": "glassy",
+   "v": "La sul ta hakisk! Na khem ke hanth nestalth ka?",
+   "en": "Shout afterwards! What do you need now?",
+   "parts": [
+    {
+     "v": "La sul ta hakisk! Na khem ke hanth nestalth ka?",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "Kland! Te sinilisk lo kland. Te kuddulm so, te huvvan.",
+   "en": "Metal! Thin metal. If it's round, good.",
+   "parts": [
+    {
+     "v": "Kland! Te sinilisk lo kland. Te kuddulm so, te huvvan.",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Deckhand",
+   "voice": "airy",
+   "v": "Ta hovvam. Ve' krev. Ta hovvam, ta hovvam!",
+   "en": "Wait. I know. Wait, wait!",
+   "parts": [
+    {
+     "v": "Ta hovvam. Ve' krev. Ta hovvam, ta hovvam!",
+     "pace": 1.1,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Pilot",
+   "voice": "glassy",
+   "v": "Sa vha ke na tirik ka? Vha kullum ka? Na khem ka?",
+   "en": "Where's she running? To the kitchen? Now?",
+   "parts": [
+    {
+     "v": "Sa vha ke na tirik ka? Vha kullum ka? Na khem ka?",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "Da ve' lekh la honsh dur. Thol te glersh. Ve' lekh nu thu savoddon.",
+   "en": "I've got my hand over the hole. The void's cold. I can't feel my hand any more.",
+   "parts": [
+    {
+     "v": "Da ve' lekh la honsh dur. Thol te glersh.",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "Ve' lekh nu thu savoddon.",
+     "pace": 0.85,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Pilot",
+   "voice": "glassy",
+   "v": "Ta nu linavak. Ve' khu to. Ta nu linavak.",
+   "en": "Don't let go. I'm with you. Don't let go.",
+   "parts": [
+    {
+     "v": "Ta nu linavak. Ve' khu to. Ta nu linavak.",
+     "pace": 0.85,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Deckhand",
+   "voice": "airy",
+   "v": "La ha! La ha, ta gath! Da to lekh ta dorn drok. En, dav, tesh!",
+   "en": "Here! Here, take it! Get your hand away. One, two, three!",
+   "parts": [
+    {
+     "v": "La ha! La ha, ta gath! Da to lekh ta dorn drok. En, dav, tesh!",
+     "pace": 1.15,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "Sa ta glenth! Ma dav, ta glenth! Ve' sa na gusteld. Ho. Reteskrel. Ke hanth telik ka?",
+   "en": "Push on it! Both of you, push! I'm welding it. There. The gauge. What does it say?",
+   "parts": [
+    {
+     "v": "Sa ta glenth! Ma dav, ta glenth! Ve' sa na gusteld.",
+     "pace": 1.1,
+     "gap": 700
+    },
+    {
+     "v": "Ho.",
+     "pace": 0.8,
+     "gap": 1500
+    },
+    {
+     "v": "Reteskrel. Ke hanth telik ka?",
+     "pace": 0.85,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Pilot",
+   "voice": "glassy",
+   "v": "Eth na nu drok. Sa sevh.",
+   "en": "The air isn't going. It's holding.",
+   "parts": [
+    {
+     "v": "Eth na nu drok. Sa sevh.",
+     "pace": 0.82,
+     "gap": 1300
+    }
+   ]
+  },
+  {
+   "who": "Engineer",
+   "voice": "buttery",
+   "v": "Ve' vor-dekh gastarsh ve velit khe, mu gastarsh lammurm ve sevh. Ha hanth lammurm sevh.",
+   "en": "I've seen forty hull plates, and not one of them had a handle. This has a handle.",
+   "parts": [
+    {
+     "v": "Ve' vor-dekh gastarsh ve velit khe, mu gastarsh lammurm ve sevh.",
+     "pace": 0.9,
+     "gap": 1200
+    },
+    {
+     "v": "Ha hanth lammurm sevh.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Deckhand",
+   "voice": "airy",
+   "v": "Te glelk.",
+   "en": "It's the frying pan.",
+   "parts": [
+    {
+     "v": "Te glelk.",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Pilot",
+   "voice": "glassy",
+   "v": "Da du' glelk ka? Se, sho grelth me ke hanth sho kavvorm ka?",
+   "en": "Our pan? And what do we cook with tomorrow?",
+   "parts": [
+    {
+     "v": "Da du' glelk ka? Se, sho grelth me ke hanth sho kavvorm ka?",
+     "pace": 1.05,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Deckhand",
+   "voice": "airy",
+   "v": "La da to somtark en gastarsh dur, ne?",
+   "en": "There's a hull plate at your bunk, isn't there?",
+   "parts": [
+    {
+     "v": "La da to somtark en gastarsh dur, ne?",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  }
+ ]
+}

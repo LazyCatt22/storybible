@@ -1,0 +1,434 @@
+{
+ "id": "last-evening",
+ "title": "Plenty of socks",
+ "setting": "Behind a farmhouse, after dark. Indoors, the whole family is giving advice to a recruit who leaves in the morning. Her father has gone out to look at the sky.",
+ "place": "field",
+ "partner": {
+  "name": "Father",
+  "label": "the recruit's father",
+  "voice": "buttery",
+  "brief": "A farmer who was once a soldier. For years he has told his family that he stood every night of his first tour. Tonight, because his daughter asked what he would say if she ran, he told her that he ran on the first night, as far as the river, and that a sentry found him and called him a fool. He has not said in so many words who the sentry was. He is proud and worried and talks about socks."
+ },
+ "lines": [
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Thaddun? To la ha dur ka? Ommal telik: luggorm te hunoddal.",
+   "en": "Father? Are you out here? Mother says the stew's ready.",
+   "parts": [
+    {
+     "v": "Thaddun? To la ha dur ka? Ommal telik: luggorm te hunoddal.",
+     "pace": 1.0,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' tilisat na velit.",
+   "en": "I'm looking at the stars.",
+   "parts": [
+    {
+     "v": "Ve' tilisat na velit.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Ovvulm dur.",
+   "en": "It's cloudy.",
+   "parts": [
+    {
+     "v": "Ovvulm dur.",
+     "pace": 1.0,
+     "gap": 350
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "So, ve' ovvulm na velit.",
+   "en": "Then I'm looking at the clouds.",
+   "parts": [
+    {
+     "v": "So, ve' ovvulm na velit.",
+     "pace": 0.92,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "La thunnon gu hakrurk dur! Ma kar vha ve' neridak thend. Nathaddul telik: la rakat ta nu vesh. Sadommun telik: la hoskalsh ta nu vesh. Skalkar telik: la sammol ta nu vesh!",
+   "en": "It's such a racket in there! Everybody's giving me advice. Grandfather says: don't stand at the front. My aunt says: don't stand at the back. The neighbour says: don't stand in the middle!",
+   "parts": [
+    {
+     "v": "La thunnon gu hakrurk dur! Ma kar vha ve' neridak thend. Nathaddul telik: la rakat ta nu vesh. Sadommun telik: la hoskalsh ta nu vesh. Skalkar telik: la sammol ta nu vesh!",
+     "pace": 1.05,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "So, ta nold.",
+   "en": "Then sit.",
+   "parts": [
+    {
+     "v": "So, ta nold.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Hu, hu! To mu neridak ve thend.",
+   "en": "Ha! You haven't given me any.",
+   "parts": [
+    {
+     "v": "Hu, hu!",
+     "pace": 1.02,
+     "gap": 400
+    },
+    {
+     "v": "To mu neridak ve thend.",
+     "pace": 0.95,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Tummun.",
+   "en": "Socks.",
+   "parts": [
+    {
+     "v": "Tummun.",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Ka?",
+   "en": "What?",
+   "parts": [
+    {
+     "v": "Ka?",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Gu tummun ta gath. Ma kar tummun thush se, la sul ma kar mollum.",
+   "en": "Take plenty of socks. Everybody forgets socks, and after that everybody cries.",
+   "parts": [
+    {
+     "v": "Gu tummun ta gath. Ma kar tummun thush se, la sul ma kar mollum.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Thaddun. To vha ma kelistark ve telik ko. Da ve' sannul, da ve' sannul! Hollurm sald lo tammon enik sa krev.",
+   "en": "Father. I think you've told the whole market. My daughter, my daughter! Even the boy who sells bread knows.",
+   "parts": [
+    {
+     "v": "Thaddun. To vha ma kelistark ve telik ko. Da ve' sannul, da ve' sannul! Hollurm sald lo tammon enik sa krev.",
+     "pace": 0.9,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' te darist.",
+   "en": "I'm proud.",
+   "parts": [
+    {
+     "v": "Ve' te darist.",
+     "pace": 0.92,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Ve' krev. Go, ve' nu ga... Mu hanth. Ke gu tummun ka?",
+   "en": "I know. That's why I can't... Nothing. How many socks?",
+   "parts": [
+    {
+     "v": "Ve' krev. Go, ve' nu ga...",
+     "pace": 0.88,
+     "gap": 700
+    },
+    {
+     "v": "Mu hanth. Ke gu tummun ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Sannul.",
+   "en": "Daughter.",
+   "parts": [
+    {
+     "v": "Sannul.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Sho noth, la kho... ve' krend krelk so, ma kar na sommul so, ve' vikask so... to ke hanth kha telik ka?",
+   "en": "Tomorrow night, there... if I opened the gate, if they were all asleep, if I ran... what would you say?",
+   "parts": [
+    {
+     "v": "Sho noth, la kho... ve' krend krelk so, ma kar na sommul so, ve' vikask so...",
+     "pace": 0.85,
+     "gap": 1200
+    },
+    {
+     "v": "to ke hanth kha telik ka?",
+     "pace": 0.85,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' ve vikask.",
+   "en": "I ran.",
+   "parts": [
+    {
+     "v": "Ve' ve vikask.",
+     "pace": 0.8,
+     "gap": 1500
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Ka?",
+   "en": "What?",
+   "parts": [
+    {
+     "v": "Ka?",
+     "pace": 1.05,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "La noth en. Ma kar ve sommul se, ve' krend me hullom ve krelk se, vha storsh ve tirik.",
+   "en": "The first night. Everyone was asleep, and I opened the gate quietly, and ran to the river.",
+   "parts": [
+    {
+     "v": "La noth en. Ma kar ve sommul se, ve' krend me hullom ve krelk se, vha storsh ve tirik.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "To ka? To sketh telik: ve' ma noth ve vesh! Ma noth!",
+   "en": "You? You always say: I stood every night! Every night!",
+   "parts": [
+    {
+     "v": "To ka? To sketh telik: ve' ma noth ve vesh! Ma noth!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ma noth. Ne la noth en.",
+   "en": "Every night. Not the first.",
+   "parts": [
+    {
+     "v": "Ma noth.",
+     "pace": 0.92,
+     "gap": 400
+    },
+    {
+     "v": "Ne la noth en.",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Se, la storsh ke hanth ve ediris ka?",
+   "en": "And what happened at the river?",
+   "parts": [
+    {
+     "v": "Se, la storsh ke hanth ve ediris ka?",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' kahullarm nu krev.",
+   "en": "I can't swim.",
+   "parts": [
+    {
+     "v": "Ve' kahullarm nu krev.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Hu, hu, hu!",
+   "en": "Ha, ha, ha!",
+   "parts": [
+    {
+     "v": "Hu, hu, hu!",
+     "pace": 1.02,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' la lasterk ve nold se, vallon ve velit. En lommarm. La sul ve' ve adaris.",
+   "en": "I sat on the bank and looked at the water. For a while. Then I went back.",
+   "parts": [
+    {
+     "v": "Ve' la lasterk ve nold se, vallon ve velit. En lommarm. La sul ve' ve adaris.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Mu kar to ve velit ka?",
+   "en": "Did nobody see you?",
+   "parts": [
+    {
+     "v": "Mu kar to ve velit ka?",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "En stendkar. Sa ve telik: da to doskork te suddarm, nukrev. La mavvul ta nold. Se, sa vha mu kar ve telik.",
+   "en": "A sentry. And all I got was: your boots are wet, you fool. Sit by the fire. And never a word to anyone else.",
+   "parts": [
+    {
+     "v": "En stendkar. Sa ve telik: da to doskork te suddarm, nukrev. La mavvul ta nold. Se, sa vha mu kar ve telik.",
+     "pace": 0.88,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Stendkar ve te ke kar ka?",
+   "en": "Who was the sentry?",
+   "parts": [
+    {
+     "v": "Stendkar ve te ke kar ka?",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Nukrev! Luggorm na te glersh! Se, da to doskork la denth ta sevh, sa te suddarm!",
+   "en": "You fool! The stew's going cold! And keep your boots outside, they're wet!",
+   "parts": [
+    {
+     "v": "Nukrev! Luggorm na te glersh! Se, da to doskork la denth ta sevh, sa te suddarm!",
+     "pace": 1.12,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Thaddun... Ne tha ka?",
+   "en": "Father... No. Really?",
+   "parts": [
+    {
+     "v": "Thaddun...",
+     "pace": 0.88,
+     "gap": 1500
+    },
+    {
+     "v": "Ne tha ka?",
+     "pace": 0.95,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Me hullom. Sa vha mu kar ve telik. Ta vad. Se, gu tummun!",
+   "en": "Quiet. Never a word, I told you. Come on. And plenty of socks!",
+   "parts": [
+    {
+     "v": "Me hullom. Sa vha mu kar ve telik.",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "Ta vad. Se, gu tummun!",
+     "pace": 1.0,
+     "gap": 600
+    }
+   ]
+  }
+ ]
+}

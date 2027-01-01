@@ -1,0 +1,439 @@
+{
+ "id": "cloudburst",
+ "title": "Cloudburst",
+ "setting": "A narrow doorway in a downpour. A young man and a young woman who have never spoken are trying to fit into it.",
+ "place": "street",
+ "partner": {
+  "name": "Young woman",
+  "label": "the young woman in the doorway",
+  "voice": "airy",
+  "brief": "A young woman of twenty with a quick tongue, sheltering in her own doorway with the young man who has walked past it every day for forty days. She noticed on the first day. She teases him without mercy, watches his ears go red, and has just claimed that another cloud is coming when the sky is clear. She would rather die than say she likes him. She will pretend to know all about the weather."
+ },
+ "lines": [
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Te domkrosh.",
+   "en": "It's a cloudburst.",
+   "parts": [
+    {
+     "v": "Te domkrosh.",
+     "pace": 0.95,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Ve' sa na velit.",
+   "en": "So I see.",
+   "parts": [
+    {
+     "v": "Ve' sa na velit.",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Ve' na nothskar ve telik: sho dommol.",
+   "en": "I said this morning: it's going to rain.",
+   "parts": [
+    {
+     "v": "Ve' na nothskar ve telik: sho dommol.",
+     "pace": 0.98,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Vha ke kar ve telik ka?",
+   "en": "Who did you say it to?",
+   "parts": [
+    {
+     "v": "Vha ke kar ve telik ka?",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Vha hoddorm.",
+   "en": "The cow.",
+   "parts": [
+    {
+     "v": "Vha hoddorm.",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Se, hoddorm ve noddam ka?",
+   "en": "And did the cow agree?",
+   "parts": [
+    {
+     "v": "Se, hoddorm ve noddam ka?",
+     "pace": 0.98,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Sa mu hanth ve telik. Sa te hesimit.",
+   "en": "She didn't say anything. She's shy.",
+   "parts": [
+    {
+     "v": "Sa mu hanth ve telik. Sa te hesimit.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Hu, hu. Ta vadisk mo, da ve' thrark na huvollurm.",
+   "en": "Ha. Move over, please, my back's getting soaked.",
+   "parts": [
+    {
+     "v": "Hu, hu. Ta vadisk mo, da ve' thrark na huvollurm.",
+     "pace": 1.02,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Ve' nu ga vadisk. La ha skalth dur.",
+   "en": "I can't move over. There's a wall here.",
+   "parts": [
+    {
+     "v": "Ve' nu ga vadisk. La ha skalth dur.",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "So, skalth ta glenth!",
+   "en": "Then push the wall!",
+   "parts": [
+    {
+     "v": "So, skalth ta glenth!",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Da to salathik... Te suddarm.",
+   "en": "Your hair... It's wet.",
+   "parts": [
+    {
+     "v": "Da to salathik...",
+     "pace": 0.88,
+     "gap": 1000
+    },
+    {
+     "v": "Te suddarm.",
+     "pace": 0.9,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Te suddarm! Ve' mirilat ge to ga enithist. En: salathik te suddarm!",
+   "en": "Wet! I can make you a list for your flirting. One: her hair's wet!",
+   "parts": [
+    {
+     "v": "Te suddarm! Ve' mirilat ge to ga enithist. En: salathik te suddarm!",
+     "pace": 1.05,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Ve' na nu mirilat!",
+   "en": "I'm not flirting!",
+   "parts": [
+    {
+     "v": "Ve' na nu mirilat!",
+     "pace": 1.1,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Ne ka? Te dulavvun.",
+   "en": "No? That's a disappointment.",
+   "parts": [
+    {
+     "v": "Ne ka?",
+     "pace": 0.95,
+     "gap": 700
+    },
+    {
+     "v": "Te dulavvun.",
+     "pace": 0.98,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Ve'... Ve' na... Ve' na hikithik.",
+   "en": "I... I've got... I've got hiccups.",
+   "parts": [
+    {
+     "v": "Ve'... Ve' na...",
+     "pace": 0.95,
+     "gap": 900
+    },
+    {
+     "v": "Ve' na hikithik.",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Hu, hu, hu! Eth ta sevh. Ve' sho rinat. En... dav... tesh... vor... Kesh... sav... To na larkerimat!",
+   "en": "Ha, ha, ha! Hold your breath. I'll count. One... two... three... four... Five... six... You're blushing!",
+   "parts": [
+    {
+     "v": "Hu, hu, hu! Eth ta sevh. Ve' sho rinat. En... dav... tesh... vor...",
+     "pace": 1.05,
+     "gap": 200
+    },
+    {
+     "v": "Kesh... sav...",
+     "pace": 0.9,
+     "gap": 900
+    },
+    {
+     "v": "To na larkerimat!",
+     "pace": 1.0,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Ve' na nu avvol! To ve telik: ta nu avvol!",
+   "en": "I'm not breathing! You said: don't breathe!",
+   "parts": [
+    {
+     "v": "Ve' na nu avvol! To ve telik: ta nu avvol!",
+     "pace": 1.12,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Ta avvol, holstulth! Ta avvol!",
+   "en": "Breathe, you soft-head! Breathe!",
+   "parts": [
+    {
+     "v": "Ta avvol, holstulth! Ta avvol!",
+     "pace": 1.08,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Ve' ma grelth la ha nalk tralth. To sa ve velit ko.",
+   "en": "I walk down this road every day. I suppose you've noticed.",
+   "parts": [
+    {
+     "v": "Ve' ma grelth la ha nalk tralth.",
+     "pace": 0.92,
+     "gap": 900
+    },
+    {
+     "v": "To sa ve velit ko.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Vor dekhnoth. To su halk vad se, vha halk thu drok. Da to hadrelsh la thersh dur.",
+   "en": "Forty days. You come from the left, and you go back to the left. Your work's on the right.",
+   "parts": [
+    {
+     "v": "Vor dekhnoth. To su halk vad se, vha halk thu drok. Da to hadrelsh la thersh dur.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Te duvvulnalk. Ve' novvun tralth. Ve' ma grelth tond kenithet. Ve' da to krend velit tho, ma tond vikask.",
+   "en": "It's the long way round. I like walking. Every day I get some words ready. When I see your door, they all run away.",
+   "parts": [
+    {
+     "v": "Te duvvulnalk. Ve' novvun tralth.",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "Ve' ma grelth tond kenithet. Ve' da to krend velit tho, ma tond vikask.",
+     "pace": 0.88,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Na grelth ke tond ve dur ka?",
+   "en": "What was the word today?",
+   "parts": [
+    {
+     "v": "Na grelth ke tond ve dur ka?",
+     "pace": 0.95,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Domkrosh.",
+   "en": "Cloudburst.",
+   "parts": [
+    {
+     "v": "Domkrosh.",
+     "pace": 0.85,
+     "gap": 1300
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Hu, hu, hu! Vor dekhnoth! Se, domkrosh!",
+   "en": "Ha, ha, ha! Forty days, and then: cloudburst!",
+   "parts": [
+    {
+     "v": "Hu, hu, hu! Vor dekhnoth! Se, domkrosh!",
+     "pace": 1.05,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Na ve skar. Na ve skar dommol. So... ve' ga drok.",
+   "en": "It's stopped. It's stopped raining. So... I can go.",
+   "parts": [
+    {
+     "v": "Na ve skar. Na ve skar dommol. So... ve' ga drok.",
+     "pace": 0.9,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "To ga.",
+   "en": "You can.",
+   "parts": [
+    {
+     "v": "To ga.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "To la da ve' thalk na vesh.",
+   "en": "You're standing on my foot.",
+   "parts": [
+    {
+     "v": "To la da ve' thalk na vesh.",
+     "pace": 0.88,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Ve' krev. Ta hovvam. La thersh en ovvulm dur. Sa sho thu dommol ko.",
+   "en": "I know. Wait. There's a cloud on the right. It's going to rain again, I suppose.",
+   "parts": [
+    {
+     "v": "Ve' krev. Ta hovvam. La thersh en ovvulm dur. Sa sho thu dommol ko.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Young man",
+   "voice": "buttery",
+   "v": "Hov te ilinit.",
+   "en": "The sky's clear.",
+   "parts": [
+    {
+     "v": "Hov te ilinit.",
+     "pace": 0.95,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Young woman",
+   "voice": "airy",
+   "v": "Ko, ve' ve telik.",
+   "en": "I suppose, I said.",
+   "parts": [
+    {
+     "v": "Ko, ve' ve telik.",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  }
+ ]
+}

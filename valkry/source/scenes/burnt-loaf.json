@@ -1,0 +1,395 @@
+{
+ "id": "burnt-loaf",
+ "title": "The burnt loaf",
+ "setting": "A bread stall with a queue. The baker is pleased to see a young woman he has not seen for twenty days.",
+ "place": "market",
+ "partner": {
+  "name": "Baker",
+  "label": "the baker",
+  "voice": "buttery",
+  "brief": "A loud, cheerful baker who knows what everybody eats. For years he kept the burnt loaf for an old man who threw the inside of it to the birds. Today the man's daughter came alone and spoke of him as if he were at home, and then used the past by mistake, and the baker heard. He has decided the burnt loaf belongs to the birds now and she is to collect it every morning. He covers feeling with noise. He will not explain any of this to a customer; he will shout about the bread."
+ },
+ "lines": [
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "Hollurm, hollurm! Te summorm lo hollurm! Eth, to! To la ke ve dur ka? Ve' to dav dekhnoth ve nu velit!",
+   "en": "Bread, bread! Warm bread! Ah, it's you! Where have you been? I haven't seen you for twenty days!",
+   "parts": [
+    {
+     "v": "Hollurm, hollurm! Te summorm lo hollurm!",
+     "pace": 1.1,
+     "gap": 0
+    },
+    {
+     "v": "Eth, to! To la ke ve dur ka? Ve' to dav dekhnoth ve nu velit!",
+     "pace": 1.05,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "Ve' ve te tekirist. En hollurm mo thend.",
+   "en": "I've been busy. One loaf, please.",
+   "parts": [
+    {
+     "v": "Ve' ve te tekirist. En hollurm mo thend.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "En ka? To sketh dav gath. Ge to en dur, ge da to thaddun en dur!",
+   "en": "One? You always take two. One for you, and one for your father!",
+   "parts": [
+    {
+     "v": "En ka? To sketh dav gath. Ge to en dur, ge da to thaddun en dur!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "Tha. Dav. So, dav.",
+   "en": "Yes. Two. Two, then.",
+   "parts": [
+    {
+     "v": "Tha.",
+     "pace": 0.85,
+     "gap": 1000
+    },
+    {
+     "v": "Dav. So, dav.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "La da to thaddun, sa vesh ka?",
+   "en": "And your father, is he well?",
+   "parts": [
+    {
+     "v": "La da to thaddun, sa vesh ka?",
+     "pace": 1.02,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "Sa vesh.",
+   "en": "He's well.",
+   "parts": [
+    {
+     "v": "Sa vesh.",
+     "pace": 0.88,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "Se, da sa thrark ka? Sa ma khem telik: da ve' thrark, da ve' thrark!",
+   "en": "And his back? It's all he ever says: my back, my back!",
+   "parts": [
+    {
+     "v": "Se, da sa thrark ka? Sa ma khem telik: da ve' thrark, da ve' thrark!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "Da sa thrark nu thu te tronth.",
+   "en": "His back doesn't hurt any more.",
+   "parts": [
+    {
+     "v": "Da sa thrark nu thu te tronth.",
+     "pace": 0.88,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "Te huvvan! Te huvvan lo lannumkar, ko.",
+   "en": "Good! That must be a good healer.",
+   "parts": [
+    {
+     "v": "Te huvvan! Te huvvan lo lannumkar, ko.",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Customer",
+   "voice": "glassy",
+   "v": "Tovh, la ha rathekek dur! La sul ta mallol!",
+   "en": "Friend, there's a queue here! Chat afterwards!",
+   "parts": [
+    {
+     "v": "Tovh, la ha rathekek dur! La sul ta mallol!",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "En khem, en khem! Ge da to thaddun ve' en hanth na sevh. Te hokrursh lo hollurm. Ta velit, te vurn! Ma skalhar sa nu lonnom khe, sa rasit ha hanth lonnom!",
+   "en": "One moment, one moment! I've been keeping something for your father. The burnt loaf. Look at it, it's black! Nobody in this whole city wants it, but he won't have anything else!",
+   "parts": [
+    {
+     "v": "En khem, en khem!",
+     "pace": 1.08,
+     "gap": 150
+    },
+    {
+     "v": "Ge da to thaddun ve' en hanth na sevh. Te hokrursh lo hollurm. Ta velit, te vurn! Ma skalhar sa nu lonnom khe, sa rasit ha hanth lonnom!",
+     "pace": 0.98,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "Mev sa kaggun dovval. Mev, kaggun, la sul...",
+   "en": "He eats the crust first. First the crust, and then...",
+   "parts": [
+    {
+     "v": "Mev sa kaggun dovval. Mev, kaggun, la sul...",
+     "pace": 0.88,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "La sul sa thunnon vha tirivis stalsh! Ma nothskar! Ve' sa ve velit ho!",
+   "en": "And then he throws the inside to the birds! Every morning! I've seen him at it!",
+   "parts": [
+    {
+     "v": "La sul sa thunnon vha tirivis stalsh! Ma nothskar! Ve' sa ve velit ho!",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "Sa thu na vad. Ma nothskar la krend hovvam.",
+   "en": "They still come. They wait at the door every morning.",
+   "parts": [
+    {
+     "v": "Sa thu na vad. Ma nothskar la krend hovvam.",
+     "pace": 0.85,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "Tirivis ka? Ke thar hovvam ka? Sa...",
+   "en": "The birds? Why are they waiting? Doesn't he...",
+   "parts": [
+    {
+     "v": "Tirivis ka? Ke thar hovvam ka? Sa...",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "Sa ha hollurm ve gu novvun.",
+   "en": "He loved this bread.",
+   "parts": [
+    {
+     "v": "Sa ha hollurm ve gu novvun.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "Ve gu novvun.",
+   "en": "Loved.",
+   "parts": [
+    {
+     "v": "Ve gu novvun.",
+     "pace": 0.8,
+     "gap": 1500
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "Novvun. Ve' ve telik: novvun. Sa ha hollurm gu novvun.",
+   "en": "Loves. I said loves. He loves this bread.",
+   "parts": [
+    {
+     "v": "Novvun. Ve' ve telik: novvun. Sa ha hollurm gu novvun.",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "Tha. Tha, ve' sa ve nallom. Novvun.",
+   "en": "Yes. Yes, I heard you. Loves.",
+   "parts": [
+    {
+     "v": "Tha.",
+     "pace": 0.85,
+     "gap": 900
+    },
+    {
+     "v": "Tha, ve' sa ve nallom. Novvun.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Customer",
+   "voice": "glassy",
+   "v": "Tovh! Ma grelth la ha sho vesh ka?",
+   "en": "Friend! Are we going to stand here all day?",
+   "parts": [
+    {
+     "v": "Tovh! Ma grelth la ha sho vesh ka?",
+     "pace": 1.1,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "Ta hovvam! Ma to, ta hovvam! Hollurm sho nu tirik drok!",
+   "en": "Wait! All of you, wait! The bread isn't going to run away!",
+   "parts": [
+    {
+     "v": "Ta hovvam! Ma to, ta hovvam! Hollurm sho nu tirik drok!",
+     "pace": 1.15,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Customer",
+   "voice": "glassy",
+   "v": "Ve' sho te thoddulm...",
+   "en": "I'm going to be late...",
+   "parts": [
+    {
+     "v": "Ve' sho te thoddulm...",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "So, sho te gu thoddulm!",
+   "en": "Then you'll be very late!",
+   "parts": [
+    {
+     "v": "So, sho te gu thoddulm!",
+     "pace": 1.15,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "La ha. Dav. Se, te hokrursh lo hanth, ge tirivis. Ne, ne. Da to sikat ta sevh.",
+   "en": "Here. Two. And the burnt one's for the birds. No, no. Keep your money.",
+   "parts": [
+    {
+     "v": "La ha. Dav.",
+     "pace": 0.9,
+     "gap": 1100
+    },
+    {
+     "v": "Se, te hokrursh lo hanth, ge tirivis. Ne, ne. Da to sikat ta sevh.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "Tirivis sikat nu sevh.",
+   "en": "Birds haven't got any money.",
+   "parts": [
+    {
+     "v": "Tirivis sikat nu sevh.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "So, tirivis vha ve' thadit. Ma nothskar en hollurm sho hokrursh. To ta vad se, ta gath. Ma nothskar, tullam. To ve' na nallom krev ka?",
+   "en": "Then the birds owe me. One loaf's going to get burnt every morning. You come and fetch it. Every morning, child. Do you understand me?",
+   "parts": [
+    {
+     "v": "So, tirivis vha ve' thadit. Ma nothskar en hollurm sho hokrursh. To ta vad se, ta gath. Ma nothskar, tullam. To ve' na nallom krev ka?",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Baker",
+   "voice": "buttery",
+   "v": "Se, na khem ke kar hollurm lonnom ka? To ka? To ma khem ve hakisk se, na khem mu tond dur ka? Hollurm, hollurm! Te summorm!",
+   "en": "So, who wants bread now? You? All that shouting, and now not a word? Bread, bread! It's warm!",
+   "parts": [
+    {
+     "v": "Se, na khem ke kar hollurm lonnom ka? To ka? To ma khem ve hakisk se, na khem mu tond dur ka?",
+     "pace": 1.1,
+     "gap": 1300
+    },
+    {
+     "v": "Hollurm, hollurm! Te summorm!",
+     "pace": 1.12,
+     "gap": 500
+    }
+   ]
+  }
+ ]
+}

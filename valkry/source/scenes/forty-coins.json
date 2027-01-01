@@ -1,0 +1,359 @@
+{
+ "id": "forty-coins",
+ "title": "Forty coins",
+ "setting": "A lamp-mender's shop, all dust and wire. A woman has come in to pay what she owes, with her coat still on.",
+ "place": "workshop",
+ "partner": {
+  "name": "Lamp-mender",
+  "label": "the lamp-mender",
+  "voice": "buttery",
+  "brief": "An old lamp-mender who lives alone behind his shop. His son is busy and writes. A customer came to pay ten coins today and he told her it was twenty, one coin every ten nights, brought by hand; then she told him it was forty. He is delighted and is pretending to be a hard man of business. He will find something wrong with any lamp so that its owner has to come back. He never says he is lonely. He offers everyone hot water in a cup he has just wiped."
+ },
+ "lines": [
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "To la ha dur ka? Da to krend na krelk.",
+   "en": "Are you in? Your door's open.",
+   "parts": [
+    {
+     "v": "To la ha dur ka? Da to krend na krelk.",
+     "pace": 1.0,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Ha krend sketh krelk. Te nogrelsh. Ta vad, ta vad! Hesisk la denth ta lesik. Se, hidast ta nu velit.",
+   "en": "That door's always open. It's the hinge. Come in, come in! Leave the wind outside. And don't look at the dust.",
+   "parts": [
+    {
+     "v": "Ha krend sketh krelk. Te nogrelsh. Ta vad, ta vad! Hesisk la denth ta lesik. Se, hidast ta nu velit.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Ve' da ve' thadit thavis de, ve' ve vad.",
+   "en": "I've come to pay my debt.",
+   "parts": [
+    {
+     "v": "Ve' da ve' thadit thavis de, ve' ve vad.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Ke thadit ka?",
+   "en": "What debt?",
+   "parts": [
+    {
+     "v": "Ke thadit ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Da ve' lirisk. La ve' sikat ve nu dur se, to ve telik: la da hadrund sul. Hadrund na ve drok.",
+   "en": "My lamp. I had no money, and you said: after the harvest. The harvest's over.",
+   "parts": [
+    {
+     "v": "Da ve' lirisk. La ve' sikat ve nu dur se, to ve telik: la da hadrund sul. Hadrund na ve drok.",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Ve' gu hanth telik. Ta nold. Vallon na togullulm.",
+   "en": "I say a lot of things. Sit down. The water's boiling.",
+   "parts": [
+    {
+     "v": "Ve' gu hanth telik. Ta nold. Vallon na togullulm.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Ve' nu ga nold. Nalk na hovvam. La ha. Dekh sikat. Ta rinat.",
+   "en": "I can't sit down. The road's waiting. Here. Ten coins. Count them.",
+   "parts": [
+    {
+     "v": "Ve' nu ga nold. Nalk na hovvam. La ha. Dekh sikat. Ta rinat.",
+     "pace": 1.02,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Dekh. Ne. Nu te dekh.",
+   "en": "Ten. No. It isn't ten.",
+   "parts": [
+    {
+     "v": "Dekh.",
+     "pace": 0.88,
+     "gap": 900
+    },
+    {
+     "v": "Ne. Nu te dekh.",
+     "pace": 0.92,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "To ve telik: dekh!",
+   "en": "You said ten!",
+   "parts": [
+    {
+     "v": "To ve telik: dekh!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Davvekh. Ve' ve telik: davvekh. Te gu krersh lo lirisk.",
+   "en": "Twenty. I said twenty. It was a very bad lamp.",
+   "parts": [
+    {
+     "v": "Davvekh. Ve' ve telik: davvekh. Te gu krersh lo lirisk.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Davvekh ka? Me davvekh sikat ve' kemis hoddorm ga vidat!",
+   "en": "Twenty? For twenty coins I could buy half a cow!",
+   "parts": [
+    {
+     "v": "Davvekh ka? Me davvekh sikat ve' kemis hoddorm ga vidat!",
+     "pace": 1.1,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Ke kemis ka?",
+   "en": "Which half?",
+   "parts": [
+    {
+     "v": "Ke kemis ka?",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "La ve' davvekh nu dur! Ve' rasit dekh ve kethinak!",
+   "en": "I haven't got twenty! I've only saved ten!",
+   "parts": [
+    {
+     "v": "La ve' davvekh nu dur! Ve' rasit dekh ve kethinak!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Ve' te thallal. En sikat. Ma dekhnoth, en sikat.",
+   "en": "I'm a patient man. One coin. Every ten nights, one coin.",
+   "parts": [
+    {
+     "v": "Ve' te thallal. En sikat. Ma dekhnoth, en sikat.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "En sikat. Rethakkar sa ga dorn.",
+   "en": "One coin. A messenger can bring it.",
+   "parts": [
+    {
+     "v": "En sikat. Rethakkar sa ga dorn.",
+     "pace": 0.98,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Ne, ne! Ve' rethakkar nu thavvan. Me da to lekh! Se, ne me rikist.",
+   "en": "No, no! I don't trust messengers. By your own hand! And not in a hurry.",
+   "parts": [
+    {
+     "v": "Ne, ne! Ve' rethakkar nu thavvan. Me da to lekh! Se, ne me rikist.",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "La rethast nologgan gu hidast dur.",
+   "en": "There's a lot of dust on the other chair.",
+   "parts": [
+    {
+     "v": "La rethast nologgan gu hidast dur.",
+     "pace": 0.88,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Mu kar la sa nold.",
+   "en": "Nobody sits on it.",
+   "parts": [
+    {
+     "v": "Mu kar la sa nold.",
+     "pace": 0.92,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Da to gavvom ka?",
+   "en": "What about your son?",
+   "parts": [
+    {
+     "v": "Da to gavvom ka?",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Sa te gu tekirist. Sa kalisk rethak. Te huvvan lo kalisk.",
+   "en": "He's very busy. He sends letters. They're good letters.",
+   "parts": [
+    {
+     "v": "Sa te gu tekirist. Sa kalisk rethak.",
+     "pace": 0.9,
+     "gap": 500
+    },
+    {
+     "v": "Te huvvan lo kalisk.",
+     "pace": 0.9,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Davvekh, to telik.",
+   "en": "Twenty, you say.",
+   "parts": [
+    {
+     "v": "Davvekh, to telik.",
+     "pace": 0.88,
+     "gap": 1100
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Davvekh.",
+   "en": "Twenty.",
+   "parts": [
+    {
+     "v": "Davvekh.",
+     "pace": 0.95,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Ne. Na khem ve' sa nahuvvan. To vor-dekh ve telik.",
+   "en": "No. Now I remember. You said forty.",
+   "parts": [
+    {
+     "v": "Ne. Na khem ve' sa nahuvvan. To vor-dekh ve telik.",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Lamp-mender",
+   "voice": "buttery",
+   "v": "Vor-dekh. Vor-dekh, tha. Lirisk ve te gu krersh, te gu gu krersh.",
+   "en": "Forty. Forty, yes. It was a very, very bad lamp.",
+   "parts": [
+    {
+     "v": "Vor-dekh.",
+     "pace": 0.82,
+     "gap": 1400
+    },
+    {
+     "v": "Vor-dekh, tha. Lirisk ve te gu krersh, te gu gu krersh.",
+     "pace": 0.92,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Nalk ga hovvam. Dudannum la ke dur ka? Ve' ha nologgan sho lammom. Ta nu vesh, tuggon ta dorn vad! Ve' na thavis, ne?",
+   "en": "The road can wait. Where's a cloth? I'll wipe this chair. Don't stand there, fetch a cup! I'm paying, aren't I?",
+   "parts": [
+    {
+     "v": "Nalk ga hovvam. Dudannum la ke dur ka? Ve' ha nologgan sho lammom.",
+     "pace": 1.0,
+     "gap": 400
+    },
+    {
+     "v": "Ta nu vesh, tuggon ta dorn vad! Ve' na thavis, ne?",
+     "pace": 1.08,
+     "gap": 300
+    }
+   ]
+  }
+ ]
+}

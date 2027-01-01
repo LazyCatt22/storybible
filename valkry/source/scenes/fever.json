@@ -1,0 +1,397 @@
+{
+ "id": "fever",
+ "title": "Three pages",
+ "setting": "The dead middle of the night. A sick farmer is dictating instructions from his bed, and his daughter is keeping the list.",
+ "place": "sickroom",
+ "partner": {
+  "name": "Father",
+  "label": "the sick father",
+  "voice": "buttery",
+  "brief": "A farmer near seventy whose fever broke an hour ago. He spent the night dictating who owes him what, sure he would not see the morning, and his daughter shouted at him. Now he is hungry and finds fault with everything: the broth, the pillow, the way she shuts the door. He is embarrassed about the list and will not mention it, except for the ten coins the neighbour owes him. He complains most warmly to people he is fond of."
+ },
+ "lines": [
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Te luskenth lo hoddorm. Ta nallom, sannul. To vha sa su halk ta akinist. Su thersh akinist so, sa trord.",
+   "en": "The grey cow. Listen, daughter. Come up to her from the left. If you come from the right, she kicks.",
+   "parts": [
+    {
+     "v": "Te luskenth lo hoddorm. Ta nallom, sannul. To vha sa su halk ta akinist. Su thersh akinist so, sa trord.",
+     "pace": 0.85,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Ve' krev, thaddun. Sa ve' ve trord. Dav arinak! Ta mollan mo. En silak.",
+   "en": "I know, Father. She's kicked me. Twice! Please drink. One sip.",
+   "parts": [
+    {
+     "v": "Ve' krev, thaddun. Sa ve' ve trord. Dav arinak! Ta mollan mo. En silak.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Se, skalkar. Skalkar vha ve' dekh sikat thadit. Sa vor sho telik. Te dekh. Ta enithist.",
+   "en": "And the neighbour. The neighbour owes me ten coins. He'll say four. It's ten. Put it on the list.",
+   "parts": [
+    {
+     "v": "Se, skalkar. Skalkar vha ve' dekh sikat thadit. Sa vor sho telik. Te dekh. Ta enithist.",
+     "pace": 0.88,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Na ve do enithist. Hoddorm, skalkar, hudrond, dugrald. Tesh siritisk.",
+   "en": "It's on the list. The cow, the neighbour, the roof, the well. Three pages.",
+   "parts": [
+    {
+     "v": "Na ve do enithist. Hoddorm, skalkar, hudrond, dugrald. Tesh siritisk.",
+     "pace": 0.92,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Da dugrald tollalm. Tullam la ha tirik tho, ta glonsh. Sketh.",
+   "en": "The lid of the well. When there are children running about, shut it. Every time.",
+   "parts": [
+    {
+     "v": "Da dugrald tollalm. Tullam la ha tirik tho, ta glonsh. Sketh.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Da to gastelk vha ve' ta thend. Ratherit thu nu drok. Ta sommul, thaddun. Te olknoth.",
+   "en": "Give me your forehead. The fever still hasn't gone. Sleep, Father. It's the middle of the night.",
+   "parts": [
+    {
+     "v": "Da to gastelk vha ve' ta thend.",
+     "pace": 0.92,
+     "gap": 500
+    },
+    {
+     "v": "Ratherit thu nu drok. Ta sommul, thaddun. Te olknoth.",
+     "pace": 0.85,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' sommul so, ke kar sho telik ka? Trelnatrard. Sa te da to. Ne da da to sovvon. Sa trelsh krosh.",
+   "en": "If I sleep, who'll do the telling? The tool chest. That's yours. Not your brother's. He breaks tools.",
+   "parts": [
+    {
+     "v": "Ve' sommul so, ke kar sho telik ka?",
+     "pace": 0.85,
+     "gap": 500
+    },
+    {
+     "v": "Trelnatrard. Sa te da to. Ne da da to sovvon. Sa trelsh krosh.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Ve' da to trelnatrard nu lonnom.",
+   "en": "I don't want your tool chest.",
+   "parts": [
+    {
+     "v": "Ve' da to trelnatrard nu lonnom.",
+     "pace": 0.92,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Sa te huvvan lo trelnatrard.",
+   "en": "It's a good tool chest.",
+   "parts": [
+    {
+     "v": "Sa te huvvan lo trelnatrard.",
+     "pace": 0.9,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Ve' krev! Sa te huvvan se, ve' sa nu lonnom! Ve' hoddorm nu lonnom, ve' dugrald nu lonnom, ve' ha enithist nu lonnom!",
+   "en": "I know! It's good, and I don't want it! I don't want the cow, I don't want the well, I don't want this list!",
+   "parts": [
+    {
+     "v": "Ve' krev! Sa te huvvan se, ve' sa nu lonnom! Ve' hoddorm nu lonnom, ve' dugrald nu lonnom, ve' ha enithist nu lonnom!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Da to ommal enik me ha nalk ve hakisk.",
+   "en": "Your mother used to shout just like that.",
+   "parts": [
+    {
+     "v": "Da to ommal enik me ha nalk ve hakisk.",
+     "pace": 0.85,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Sa ve te retist.",
+   "en": "She was right.",
+   "parts": [
+    {
+     "v": "Sa ve te retist.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Sketh. Da ve' hamuvvarm, sannul. Sa ge...",
+   "en": "Always. My coat, daughter. That's for...",
+   "parts": [
+    {
+     "v": "Sketh.",
+     "pace": 0.85,
+     "gap": 500
+    },
+    {
+     "v": "Da ve' hamuvvarm, sannul. Sa ge...",
+     "pace": 0.82,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Ne!",
+   "en": "No!",
+   "parts": [
+    {
+     "v": "Ne!",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Da skalkar gavvom mu hamuvvarm sevh.",
+   "en": "The neighbour's boy hasn't got a coat.",
+   "parts": [
+    {
+     "v": "Da skalkar gavvom mu hamuvvarm sevh.",
+     "pace": 0.88,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Da to hamuvvarm la tekis dur se, sa la kho sho dur! To sa sho hannulm! Domtunnorm vad se, hoddorm to sho trord, to, ne ve'!",
+   "en": "Your coat's on its peg, and that's where it's staying! You'll be wearing it! The rains will come, and that cow's going to kick you. You, not me!",
+   "parts": [
+    {
+     "v": "Da to hamuvvarm la tekis dur se, sa la kho sho dur! To sa sho hannulm! Domtunnorm vad se, hoddorm to sho trord, to, ne ve'!",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Hu, hu. Tha. Ve'...",
+   "en": "Ha. Yes. I'm...",
+   "parts": [
+    {
+     "v": "Hu, hu.",
+     "pace": 0.8,
+     "gap": 900
+    },
+    {
+     "v": "Tha. Ve'...",
+     "pace": 0.78,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Thaddun? Thaddun! Ta rekisk! To na avvol. Tha, to na avvol. Da to gastelk... te suddarm. Te nevilisk.",
+   "en": "Father? Father! Answer me! You're breathing. Yes, you're breathing. Your forehead... it's wet. It's cool.",
+   "parts": [
+    {
+     "v": "Thaddun?",
+     "pace": 0.9,
+     "gap": 1500
+    },
+    {
+     "v": "Thaddun! Ta rekisk!",
+     "pace": 1.0,
+     "gap": 900
+    },
+    {
+     "v": "To na avvol. Tha, to na avvol.",
+     "pace": 0.9,
+     "gap": 1100
+    },
+    {
+     "v": "Da to gastelk... te suddarm. Te nevilisk.",
+     "pace": 0.85,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Te nevilisk.",
+   "en": "It's cool.",
+   "parts": [
+    {
+     "v": "Te nevilisk.",
+     "pace": 0.82,
+     "gap": 1500
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "En hanth ve' na hinimak. Te ke hanth ka?",
+   "en": "I can smell something. What is it?",
+   "parts": [
+    {
+     "v": "En hanth ve' na hinimak. Te ke hanth ka?",
+     "pace": 0.85,
+     "gap": 1300
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Sovvurm. Ve' sa ge to ve kavvorm. To lonnom ka?",
+   "en": "Broth. I made it for you. Do you want some?",
+   "parts": [
+    {
+     "v": "Sovvurm. Ve' sa ge to ve kavvorm. To lonnom ka?",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Vha ha ta thend. Vhu! Mu sarisk!",
+   "en": "Give it here. Ugh! No salt!",
+   "parts": [
+    {
+     "v": "Vha ha ta thend.",
+     "pace": 0.88,
+     "gap": 400
+    },
+    {
+     "v": "Vhu! Mu sarisk!",
+     "pace": 0.95,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Mu sarisk ka?",
+   "en": "No salt?",
+   "parts": [
+    {
+     "v": "Mu sarisk ka?",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ha hanth te vallon! Ve' te gunnum khe, ve' nu te goskald! Sarisk ta dorn vad. Se, hollurm. Se, te grurd lo tomuddol. Ma hanth!",
+   "en": "This is water! I may be ill, but I'm not an animal! Bring some salt. And bread. And the raw roots. All of it!",
+   "parts": [
+    {
+     "v": "Ha hanth te vallon! Ve' te gunnum khe, ve' nu te goskald! Sarisk ta dorn vad. Se, hollurm. Se, te grurd lo tomuddol. Ma hanth!",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "glassy",
+   "v": "Tha, thaddun. Sarisk. Sarisk khu hollurm. Mavvul te sulaggun. Ve' ha tesh siritisk la mavvul sho lothrend.",
+   "en": "Yes, Father. Salt. Salt and bread. The fire's low. I'm going to put these three pages on it.",
+   "parts": [
+    {
+     "v": "Tha, thaddun. Sarisk. Sarisk khu hollurm.",
+     "pace": 0.9,
+     "gap": 800
+    },
+    {
+     "v": "Mavvul te sulaggun. Ve' ha tesh siritisk la mavvul sho lothrend.",
+     "pace": 0.98,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ta hovvam! Ne kho siritisk! Dekh sikat!",
+   "en": "Wait! Not that page! Ten coins!",
+   "parts": [
+    {
+     "v": "Ta hovvam! Ne kho siritisk! Dekh sikat!",
+     "pace": 1.08,
+     "gap": 150
+    }
+   ]
+  }
+ ]
+}

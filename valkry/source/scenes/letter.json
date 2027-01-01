@@ -1,0 +1,426 @@
+{
+ "id": "letter",
+ "title": "Every word she wrote",
+ "setting": "A street corner on a bright morning. An old man whose eyes have failed has brought a letter to a young clerk who reads for a coin.",
+ "place": "street",
+ "partner": {
+  "name": "Old man",
+  "label": "the old man with the letter",
+  "voice": "buttery",
+  "brief": "An old roofer whose eyes have failed, with a letter from a daughter he threw out three years ago. A clerk read it to him kindly and he knew at once it was not her. Then she read him what was really there: every insult of it. He is overjoyed. He quotes the insults to anyone who will listen. The last line asked whether the roof still leaks. He knows he was wrong to shut that door and comes near to saying so, and then talks about the roof."
+ },
+ "lines": [
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "To kalisk krev ka? La ve' en kalisk dur.",
+   "en": "Can you read? I've got a letter.",
+   "parts": [
+    {
+     "v": "To kalisk krev ka? La ve' en kalisk dur.",
+     "pace": 0.95,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Ve' kalisk krev. En sikat. Se, ta nold mo, to la da ve' rivask na vesh.",
+   "en": "I can read. One coin. And do sit down, you're standing in my light.",
+   "parts": [
+    {
+     "v": "Ve' kalisk krev. En sikat. Se, ta nold mo, to la da ve' rivask na vesh.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Sa su da ve' sannul ve vad. Sa la skern hadrelsh. Tesh thern mu tond ve vad se, ve grelth, ha hanth. Ta kalisk, ta kalisk.",
+   "en": "It's come from my daughter. She works on a ship. Three years, not a word came, and yesterday, this. Read, read.",
+   "parts": [
+    {
+     "v": "Sa su da ve' sannul ve vad. Sa la skern hadrelsh. Tesh thern mu tond ve vad se, ve grelth, ha hanth.",
+     "pace": 0.92,
+     "gap": 500
+    },
+    {
+     "v": "Ta kalisk, ta kalisk.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Thaddun... Thaddun, ve' vesh. Ve' to honnurm. Skern te huvvan se, ma kar te mannarm.",
+   "en": "Father... Father, I'm well. I miss you. The ship's good, and everybody's kind.",
+   "parts": [
+    {
+     "v": "Thaddun...",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "Thaddun, ve' vesh. Ve' to honnurm. Skern te huvvan se, ma kar te mannarm.",
+     "pace": 0.88,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ma kar te mannarm. Ta thu kalisk.",
+   "en": "Everybody's kind. Read it again.",
+   "parts": [
+    {
+     "v": "Ma kar te mannarm.",
+     "pace": 0.88,
+     "gap": 900
+    },
+    {
+     "v": "Ta thu kalisk.",
+     "pace": 0.9,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Thaddun, ve' vesh. Ve' to gu honnurm. Skern te gu huvvan se...",
+   "en": "Father, I'm well. I miss you very much. The ship's very good, and...",
+   "parts": [
+    {
+     "v": "Thaddun, ve' vesh. Ve' to gu honnurm. Skern te gu huvvan se...",
+     "pace": 0.98,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ve khem, skern ve te huvvan. Na khem sa te gu huvvan.",
+   "en": "A moment ago the ship was good. Now it's very good.",
+   "parts": [
+    {
+     "v": "Ve khem, skern ve te huvvan. Na khem sa te gu huvvan.",
+     "pace": 0.9,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Sa... siritisk...",
+   "en": "It... the paper...",
+   "parts": [
+    {
+     "v": "Sa... siritisk...",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ve' nu thu ga kalisk khe, ve' ga nallom. Ha siritisk te gu solannan. To tu tond ve telik.",
+   "en": "I can't read any more, but I can hear. This is a long paper. You've said very few words.",
+   "parts": [
+    {
+     "v": "Ve' nu thu ga kalisk khe, ve' ga nallom. Ha siritisk te gu solannan. To tu tond ve telik.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Da to sikat ta gath. Ve' sa nu lonnom.",
+   "en": "Take your coin. I don't want it.",
+   "parts": [
+    {
+     "v": "Da to sikat ta gath. Ve' sa nu lonnom.",
+     "pace": 0.88,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ta kalisk. Sa ve savarit lo ma tond.",
+   "en": "Read it. Every word she wrote.",
+   "parts": [
+    {
+     "v": "Ta kalisk. Sa ve savarit lo ma tond.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Sa te gu rulth, lurth.",
+   "en": "She's very angry, elder.",
+   "parts": [
+    {
+     "v": "Sa te gu rulth, lurth.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ta kalisk.",
+   "en": "Read.",
+   "parts": [
+    {
+     "v": "Ta kalisk.",
+     "pace": 0.88,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Thaddun. To ve te klurdtolsh se, to te klurdtolsh se, to sketh sho te klurdtolsh.",
+   "en": "Father. You were a stone-ear, and you are a stone-ear, and you will be a stone-ear for ever.",
+   "parts": [
+    {
+     "v": "Thaddun. To ve te klurdtolsh se, to te klurdtolsh se, to sketh sho te klurdtolsh.",
+     "pace": 0.92,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Tha! Se ka?",
+   "en": "Yes! And?",
+   "parts": [
+    {
+     "v": "Tha! Se ka?",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "To krend ve glonsh se, to ve telik: ta nu thu vad. Ve' ha krend tesh thern na nallom.",
+   "en": "You shut the door, and you said: don't come back. I've been hearing that door for three years.",
+   "parts": [
+    {
+     "v": "To krend ve glonsh se, to ve telik: ta nu thu vad. Ve' ha krend tesh thern na nallom.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ve' ha hanth ve telik. Tha. Ta nu skar.",
+   "en": "I said that. Yes. Don't stop.",
+   "parts": [
+    {
+     "v": "Ve' ha hanth ve telik. Tha.",
+     "pace": 0.85,
+     "gap": 700
+    },
+    {
+     "v": "Ta nu skar.",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Ma kar te mannarm lo ta nu kimask. Da du' maggurm te nukrev se, ve' vha da sa grald sa ve telik.",
+   "en": "Don't believe that everybody's kind here. Our boss is a fool, and I told him so to his face.",
+   "parts": [
+    {
+     "v": "Ma kar te mannarm lo ta nu kimask. Da du' maggurm te nukrev se, ve' vha da sa grald sa ve telik.",
+     "pace": 0.98,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Hu, hu! Vha da sa grald! Te sa! Te da ve' sannul tha!",
+   "en": "Ha! To his face! That's her! That's my daughter all right!",
+   "parts": [
+    {
+     "v": "Hu, hu! Vha da sa grald! Te sa! Te da ve' sannul tha!",
+     "pace": 1.1,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Lurth, sa to na gakrolsh!",
+   "en": "Elder, she's swearing at you!",
+   "parts": [
+    {
+     "v": "Lurth, sa to na gakrolsh!",
+     "pace": 1.05,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Tha, sketh! To mev ve kalisk tho, ve' ve nerth: ha hanth rethast kar ve savarit. Ve' ve nerth: sannul na ve dren se, rethast kar te mannarm.",
+   "en": "Yes, she always does! When you read it the first time, I thought: somebody else wrote this. I thought: she's dead, and somebody else is being kind.",
+   "parts": [
+    {
+     "v": "Tha, sketh! To mev ve kalisk tho, ve' ve nerth: ha hanth rethast kar ve savarit. Ve' ve nerth: sannul na ve dren se, rethast kar te mannarm.",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "En liranit thu dur.",
+   "en": "There's one more line.",
+   "parts": [
+    {
+     "v": "En liranit thu dur.",
+     "pace": 0.85,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ta kalisk.",
+   "en": "Read it.",
+   "parts": [
+    {
+     "v": "Ta kalisk.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Hudrond thu na hesivis ka?",
+   "en": "Is the roof still leaking?",
+   "parts": [
+    {
+     "v": "Hudrond thu na hesivis ka?",
+     "pace": 0.85,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Hudrond. La da sa somtark hesivis. Silanak ve hesivis.",
+   "en": "The roof. It leaks on her bed. It always did.",
+   "parts": [
+    {
+     "v": "Hudrond.",
+     "pace": 0.8,
+     "gap": 1500
+    },
+    {
+     "v": "La da sa somtark hesivis. Silanak ve hesivis.",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Siritisk dur. Vha sa ke hanth telik lonnom ka?",
+   "en": "I've got paper. What do you want to say to her?",
+   "parts": [
+    {
+     "v": "Siritisk dur. Vha sa ke hanth telik lonnom ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ta savarit: tha. Hudrond thu na hesivis. Ve' te gu lurth se, dralnalk te gu lethrond. So, sa ta vad, ta tathrend.",
+   "en": "Write this: yes. The roof's still leaking. I'm very old, and the ladder's very tall. So let her come and mend it.",
+   "parts": [
+    {
+     "v": "Ta savarit: tha. Hudrond thu na hesivis. Ve' te gu lurth se, dralnalk te gu lethrond.",
+     "pace": 0.92,
+     "gap": 600
+    },
+    {
+     "v": "So, sa ta vad, ta tathrend.",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Clerk",
+   "voice": "airy",
+   "v": "Rasit ha hanth ka?",
+   "en": "Is that all?",
+   "parts": [
+    {
+     "v": "Rasit ha hanth ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Se: la krend skork nu dur. Ne, ne, ne! Ta savarit: krend te viladis. Ha hanth enik ta tathrend!",
+   "en": "And: there's no lock on the door. No, no, no! Write this: the door's loose. Mend that too!",
+   "parts": [
+    {
+     "v": "Se: la krend skork nu dur.",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "Ne, ne, ne! Ta savarit: krend te viladis. Ha hanth enik ta tathrend!",
+     "pace": 1.05,
+     "gap": 600
+    }
+   ]
+  }
+ ]
+}

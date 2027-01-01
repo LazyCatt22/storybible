@@ -1,0 +1,449 @@
+{
+ "id": "under-table",
+ "title": "Under the table",
+ "setting": "The fourth morning of a soldier's leave. His mother has laid the table as if for a feast, and his young sister is trying not to ask.",
+ "place": "kitchen",
+ "partner": {
+  "name": "Soldier",
+  "label": "the soldier on leave",
+  "voice": "buttery",
+  "brief": "A soldier of twenty-six, four days into his leave. He sleeps on the floor, eats too fast, and sits where he can see the doors. He is gentle with his little sister and short with the neighbours. This morning some plates fell and he was under the table before he knew it; his sister and then his mother came and sat there with him. He can say what happened but not what it is like. He asks a visitor where the exits are as if it were small talk."
+ },
+ "lines": [
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "To la huntark ve thu sommul. Ma tesh noth! Somtark te krersh ka?",
+   "en": "You slept on the floor again. All three nights! Is the bed bad?",
+   "parts": [
+    {
+     "v": "To la huntark ve thu sommul. Ma tesh noth! Somtark te krersh ka?",
+     "pace": 0.98,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Somtark te huvvan. Sa te gu gu nahummul. Ve' nollorm se, ve' mathruld.",
+   "en": "The bed's fine. It's too soft. I lie down and I sink.",
+   "parts": [
+    {
+     "v": "Somtark te huvvan. Sa te gu gu nahummul. Ve' nollorm se, ve' mathruld.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Sister",
+   "voice": "airy",
+   "v": "La skalth somtark nu dur ka?",
+   "en": "Aren't there beds on the wall?",
+   "parts": [
+    {
+     "v": "La skalth somtark nu dur ka?",
+     "pace": 1.02,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Dur. Te klurd.",
+   "en": "There are. They're stone.",
+   "parts": [
+    {
+     "v": "Dur. Te klurd.",
+     "pace": 0.92,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Sister",
+   "voice": "airy",
+   "v": "Tha ka?",
+   "en": "Really?",
+   "parts": [
+    {
+     "v": "Tha ka?",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ne. Tu.",
+   "en": "No. A bit.",
+   "parts": [
+    {
+     "v": "Ne.",
+     "pace": 0.95,
+     "gap": 700
+    },
+    {
+     "v": "Tu.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "To dovval tirik, gavvom. Mu kar to na gathrensh. Hollurm thu dur, luggorm thu dur.",
+   "en": "You're bolting your food, son. Nobody's chasing you. There's more bread, there's more stew.",
+   "parts": [
+    {
+     "v": "To dovval tirik, gavvom. Mu kar to na gathrensh. Hollurm thu dur, luggorm thu dur.",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Te taddum.",
+   "en": "It's a habit.",
+   "parts": [
+    {
+     "v": "Te taddum.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Skalkar ve vad. Sa to ve hesit se, ve' ve telik: sa na sommul. To ve na nu sommul.",
+   "en": "The neighbour came by. She asked for you, and I said you were asleep. You weren't asleep.",
+   "parts": [
+    {
+     "v": "Skalkar ve vad. Sa to ve hesit se, ve' ve telik: sa na sommul.",
+     "pace": 0.98,
+     "gap": 400
+    },
+    {
+     "v": "To ve na nu sommul.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ve' la hodhunnal ve dur. Hoddorm mu hanth hesit.",
+   "en": "I was in the byre. Cows don't ask anything.",
+   "parts": [
+    {
+     "v": "Ve' la hodhunnal ve dur. Hoddorm mu hanth hesit.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Sister",
+   "voice": "airy",
+   "v": "Skalkar ke hanth hesit ka?",
+   "en": "What does the neighbour ask?",
+   "parts": [
+    {
+     "v": "Skalkar ke hanth hesit ka?",
+     "pace": 0.98,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Skalth te ke hanth ka? Ma kar ha hanth hesit: skalth te ke hanth ka?",
+   "en": "What's the wall like? Everybody asks that: what's the wall like?",
+   "parts": [
+    {
+     "v": "Skalth te ke hanth ka? Ma kar ha hanth hesit: skalth te ke hanth ka?",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Sister",
+   "voice": "airy",
+   "v": "Skalth te ke hanth ka?",
+   "en": "What's the wall like?",
+   "parts": [
+    {
+     "v": "Skalth te ke hanth ka?",
+     "pace": 0.9,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Te lethrond.",
+   "en": "Tall.",
+   "parts": [
+    {
+     "v": "Te lethrond.",
+     "pace": 0.88,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Sannul, sa ta nu ninakist! Ha du kamit ta gath se, la lestond ta lothrend.",
+   "en": "Daughter, don't pester him! Take these plates and put them on the shelf.",
+   "parts": [
+    {
+     "v": "Sannul, sa ta nu ninakist! Ha du kamit ta gath se, la lestond ta lothrend.",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Sister",
+   "voice": "airy",
+   "v": "Ve' sa na nu ninakist! Ve' rasit ve hesit se, sa ve telik: te... Va!",
+   "en": "I'm not pestering him! I only asked, and he said it's... Ow!",
+   "parts": [
+    {
+     "v": "Ve' sa na nu ninakist! Ve' rasit ve hesit se, sa ve telik: te...",
+     "pace": 1.08,
+     "gap": 150
+    },
+    {
+     "v": "Va!",
+     "pace": 1.15,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Te kamit. Rasit te kamit. Tesh kamit ve thunsh. Gavvom. Gavvom, te kamit.",
+   "en": "It's plates. It's only plates. Three plates fell. Son. Son, it's plates.",
+   "parts": [
+    {
+     "v": "Te kamit. Rasit te kamit. Tesh kamit ve thunsh.",
+     "pace": 0.9,
+     "gap": 1500
+    },
+    {
+     "v": "Gavvom.",
+     "pace": 0.85,
+     "gap": 1000
+    },
+    {
+     "v": "Gavvom, te kamit.",
+     "pace": 0.82,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ve' krev. Ve' krev, te kamit. Ve' en khem nestalth. Rasit en khem.",
+   "en": "I know. I know it's plates. I need a moment. Just a moment.",
+   "parts": [
+    {
+     "v": "Ve' krev.",
+     "pace": 0.85,
+     "gap": 1200
+    },
+    {
+     "v": "Ve' krev, te kamit. Ve' en khem nestalth. Rasit en khem.",
+     "pace": 0.85,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Sister",
+   "voice": "airy",
+   "v": "Ommal, ke thar sa la da dastond doskund na...",
+   "en": "Mother, why is he under the...",
+   "parts": [
+    {
+     "v": "Ommal, ke thar sa la da dastond doskund na...",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Me hullom.",
+   "en": "Quiet.",
+   "parts": [
+    {
+     "v": "Me hullom.",
+     "pace": 0.88,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Sister",
+   "voice": "airy",
+   "v": "Sovvon. La kho lanit dur ka?",
+   "en": "Brother. Is there room down there?",
+   "parts": [
+    {
+     "v": "Sovvon. La kho lanit dur ka?",
+     "pace": 0.88,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ka?",
+   "en": "What?",
+   "parts": [
+    {
+     "v": "Ka?",
+     "pace": 0.85,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Sister",
+   "voice": "airy",
+   "v": "Ve' te mimit. Ta vadisk mo.",
+   "en": "I'm small. Move over, please.",
+   "parts": [
+    {
+     "v": "Ve' te mimit. Ta vadisk mo.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Me tenemit ta vad. Du kamit nedit te kevitak.",
+   "en": "Come carefully. The bits of plate are sharp.",
+   "parts": [
+    {
+     "v": "Me tenemit ta vad. Du kamit nedit te kevitak.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Sister",
+   "voice": "airy",
+   "v": "La ha te huvvan. Ve' ma krend ga velit.",
+   "en": "It's good in here. I can see every door.",
+   "parts": [
+    {
+     "v": "La ha te huvvan.",
+     "pace": 0.92,
+     "gap": 800
+    },
+    {
+     "v": "Ve' ma krend ga velit.",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Tha. Ma krend.",
+   "en": "Yes. Every door.",
+   "parts": [
+    {
+     "v": "Tha.",
+     "pace": 0.82,
+     "gap": 900
+    },
+    {
+     "v": "Ma krend.",
+     "pace": 0.85,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Sister",
+   "voice": "airy",
+   "v": "La ha hatikis dur! En hatikis! Ne, dav! Ve thern su luggorm ve thunsh ko.",
+   "en": "There's a bean here! One bean! No, two! They must have fallen out of last year's stew.",
+   "parts": [
+    {
+     "v": "La ha hatikis dur! En hatikis! Ne, dav! Ve thern su luggorm ve thunsh ko.",
+     "pace": 1.05,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Hu, hu. Sa ta nu dovval.",
+   "en": "Ha. Don't eat them.",
+   "parts": [
+    {
+     "v": "Hu, hu. Sa ta nu dovval.",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Se, ve' ka? Ve' la ha nologgan sho nold se, khu mu kar sho dovval ka?",
+   "en": "And me? Am I supposed to sit on this chair and eat with nobody?",
+   "parts": [
+    {
+     "v": "Se, ve' ka? Ve' la ha nologgan sho nold se, khu mu kar sho dovval ka?",
+     "pace": 0.95,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Ta vadisk, ma dav. Va, da ve' nokrark! Du gommon ta gath. Ta gath, ta gath, ve' sho nu thu dral!",
+   "en": "Move over, both of you. Ow, my knees! Take the bowls. Take them, take them, I'm not getting up again!",
+   "parts": [
+    {
+     "v": "Ta vadisk, ma dav. Va, da ve' nokrark!",
+     "pace": 1.05,
+     "gap": 700
+    },
+    {
+     "v": "Du gommon ta gath. Ta gath, ta gath, ve' sho nu thu dral!",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  }
+ ]
+}

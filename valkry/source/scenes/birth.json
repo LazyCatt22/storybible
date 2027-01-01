@@ -1,0 +1,449 @@
+{
+ "id": "birth",
+ "title": "Five buckets of water",
+ "setting": "The end of a long night. A woman is in labour, a midwife is working, and the husband has been useful five times.",
+ "place": "sickroom",
+ "partner": {
+  "name": "Midwife",
+  "label": "the midwife",
+  "voice": "glassy",
+  "brief": "A midwife who has delivered half the village and is impressed by none of it. Calm, blunt and quick. She gives fathers water to carry so that they stop talking. She never says a birth is going well until it is over. Tonight a girl was born quiet and then not quiet at all, and there is a second child still to come. If a visitor looks faint she will tell them to fetch another blanket."
+ },
+ "lines": [
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "Ta avvol. Thu. Ta nu telik, ta avvol.",
+   "en": "Breathe. Again. Don't talk, breathe.",
+   "parts": [
+    {
+     "v": "Ta avvol. Thu. Ta nu telik, ta avvol.",
+     "pace": 0.9,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "airy",
+   "v": "Ve' na avvol! Ve' ma noth na avvol! Ke hanth thu lonnom ka?",
+   "en": "I am breathing! I've been breathing all night! What more do you want?",
+   "parts": [
+    {
+     "v": "Ve' na avvol! Ve' ma noth na avvol! Ke hanth thu lonnom ka?",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ta avvol, kuldan. Munlannar telik: ta avvol...",
+   "en": "Breathe, dear one. The midwife says breathe...",
+   "parts": [
+    {
+     "v": "Ta avvol, kuldan. Munlannar telik: ta avvol...",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "airy",
+   "v": "To ta nu telik! To ha hanth ve dalk!",
+   "en": "Don't you speak! You did this!",
+   "parts": [
+    {
+     "v": "To ta nu telik! To ha hanth ve dalk!",
+     "pace": 1.15,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' ke hanth ga dalk ka? Vallon ka? Halunnom ka? Ve' ga drok se, vallon ga...",
+   "en": "What can I do? Water? Blankets? I can go and get some...",
+   "parts": [
+    {
+     "v": "Ve' ke hanth ga dalk ka? Vallon ka? Halunnom ka? Ve' ga drok se, vallon ga...",
+     "pace": 1.05,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "To vallon ve dorn vad. Kesh arinak! La ha nollam dur. Ta nold.",
+   "en": "You've brought water. Five times! There's a lake in here. Sit down.",
+   "parts": [
+    {
+     "v": "To vallon ve dorn vad. Kesh arinak! La ha nollam dur. Ta nold.",
+     "pace": 0.98,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' nu ga nold.",
+   "en": "I can't sit down.",
+   "parts": [
+    {
+     "v": "Ve' nu ga nold.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "So, da sa lekh ta sevh.",
+   "en": "Then hold her hand.",
+   "parts": [
+    {
+     "v": "So, da sa lekh ta sevh.",
+     "pace": 0.95,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Va! Va, va! Da ve' lekh!",
+   "en": "Ow! Ow, ow! My hand!",
+   "parts": [
+    {
+     "v": "Va! Va, va! Da ve' lekh!",
+     "pace": 1.1,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "airy",
+   "v": "Tronth ka? To te tronth ka? Ta telik, kuldan. Te gu tronth ka?",
+   "en": "Does it hurt? Are you in pain? Tell me, dear one. Does it hurt very much?",
+   "parts": [
+    {
+     "v": "Tronth ka? To te tronth ka? Ta telik, kuldan. Te gu tronth ka?",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ne. Tu.",
+   "en": "No. A bit.",
+   "parts": [
+    {
+     "v": "Ne.",
+     "pace": 0.9,
+     "gap": 400
+    },
+    {
+     "v": "Tu.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "Na khem. Ta glenth! Ta glenth, ta glenth!",
+   "en": "Now. Push! Push, push!",
+   "parts": [
+    {
+     "v": "Na khem. Ta glenth! Ta glenth, ta glenth!",
+     "pace": 1.1,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "airy",
+   "v": "Ve' nu ga. Ve' nu ga glenth se, ve' te novvalm se, ve' vha huvvarm lonnom drok!",
+   "en": "I can't. I can't push, and I've had enough, and I want to go home!",
+   "parts": [
+    {
+     "v": "Ve' nu ga. Ve' nu ga glenth se, ve' te novvalm se, ve' vha huvvarm lonnom drok!",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "To la huvvarm dur. Thu. Ta glenth! Ve' stulth na velit! Salathik dur!",
+   "en": "You are at home. Again. Push! I see a head! There's hair!",
+   "parts": [
+    {
+     "v": "To la huvvarm dur. Thu. Ta glenth! Ve' stulth na velit! Salathik dur!",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Salathik ka? Te ke vimast ka?",
+   "en": "Hair? What colour?",
+   "parts": [
+    {
+     "v": "Salathik ka? Te ke vimast ka?",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "Te suddarm! Sa te suddarm! Ta glenth!",
+   "en": "Wet! It's wet! Push!",
+   "parts": [
+    {
+     "v": "Te suddarm! Sa te suddarm! Ta glenth!",
+     "pace": 1.1,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "Ho. Sa la ha dur. Te selarit.",
+   "en": "There. She's here. It's a girl.",
+   "parts": [
+    {
+     "v": "Ho.",
+     "pace": 0.95,
+     "gap": 1300
+    },
+    {
+     "v": "Sa la ha dur. Te selarit.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "airy",
+   "v": "Sa na nu mollum.",
+   "en": "She's not crying.",
+   "parts": [
+    {
+     "v": "Sa na nu mollum.",
+     "pace": 0.85,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "Ta hovvam.",
+   "en": "Wait.",
+   "parts": [
+    {
+     "v": "Ta hovvam.",
+     "pace": 0.9,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "airy",
+   "v": "Ke thar na nu mollum ka? Ke thar ka? Ta telik! Ta telik mo!",
+   "en": "Why isn't she crying? Why? Tell me! Please tell me!",
+   "parts": [
+    {
+     "v": "Ke thar na nu mollum ka? Ke thar ka? Ta telik! Ta telik mo!",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "Me hullom. Ve' na kodrulsh. Avvol, mimit. Avvol, avvol. To ga.",
+   "en": "Quiet. I'm working. Breathe, little one. Breathe, breathe. You can do it.",
+   "parts": [
+    {
+     "v": "Me hullom. Ve' na kodrulsh.",
+     "pace": 0.9,
+     "gap": 200
+    },
+    {
+     "v": "Avvol, mimit. Avvol, avvol.",
+     "pace": 0.85,
+     "gap": 600
+    },
+    {
+     "v": "To ga.",
+     "pace": 0.85,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "Ho! Ho, ho! To nallom ka? Ma hunhar sa na nallom ko! Rethast gummal, dav lekh!",
+   "en": "There! There, there! Do you hear? I should think the whole village can! Another mouth, two hands!",
+   "parts": [
+    {
+     "v": "Ho! Ho, ho! To nallom ka? Ma hunhar sa na nallom ko!",
+     "pace": 1.05,
+     "gap": 1500
+    },
+    {
+     "v": "Rethast gummal, dav lekh!",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "airy",
+   "v": "Sa te gu rulth!",
+   "en": "She's so angry!",
+   "parts": [
+    {
+     "v": "Sa te gu rulth!",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ha rulth te da to. Te da to tha.",
+   "en": "That temper's yours. That's yours all right.",
+   "parts": [
+    {
+     "v": "Ha rulth te da to. Te da to tha.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "airy",
+   "v": "Vha ve' ta thend. Vha ve'. Eth. Da sa du mithak ta velit. Ta rinat, moln.",
+   "en": "Give her to me. To me. Oh. Look at her fingers. Count them, husband.",
+   "parts": [
+    {
+     "v": "Vha ve' ta thend. Vha ve'.",
+     "pace": 0.88,
+     "gap": 500
+    },
+    {
+     "v": "Eth.",
+     "pace": 0.8,
+     "gap": 1000
+    },
+    {
+     "v": "Da sa du mithak ta velit. Ta rinat, moln.",
+     "pace": 0.82,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Dekh. Dekh! Ve' na ga nold. Na khem ve' ga nold.",
+   "en": "Ten. Ten! I can sit down. Now I can sit down.",
+   "parts": [
+    {
+     "v": "Dekh.",
+     "pace": 0.85,
+     "gap": 500
+    },
+    {
+     "v": "Dekh! Ve' na ga nold. Na khem ve' ga nold.",
+     "pace": 0.95,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "Ta nu nold.",
+   "en": "Don't sit down.",
+   "parts": [
+    {
+     "v": "Ta nu nold.",
+     "pace": 0.9,
+     "gap": 1100
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ke thar ka?",
+   "en": "Why not?",
+   "parts": [
+    {
+     "v": "Ke thar ka?",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Midwife",
+   "voice": "glassy",
+   "v": "Vallon ta dorn vad. Se, rethast halunnom. La da sa homunnam rethast stulth dur.",
+   "en": "Bring some water. And another blanket. There's another head in there.",
+   "parts": [
+    {
+     "v": "Vallon ta dorn vad. Se, rethast halunnom.",
+     "pace": 1.0,
+     "gap": 300
+    },
+    {
+     "v": "La da sa homunnam rethast stulth dur.",
+     "pace": 0.9,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "airy",
+   "v": "Ka?",
+   "en": "What?",
+   "parts": [
+    {
+     "v": "Ka?",
+     "pace": 1.15,
+     "gap": 200
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "id": "bootlace",
+ "title": "The worm and the burrow",
+ "setting": "Early morning on the front step. A father has decided that today his daughter will learn to tie her own boots.",
+ "place": "street",
+ "partner": {
+  "name": "Child",
+  "label": "the little girl",
+  "voice": "airy",
+  "brief": "A girl of six who can now tie a bootlace and would like everyone to know. She worked it out while her father was swearing. She explains things patiently, with worms in them. She asks direct questions, notices when grown people dodge, and corrects them kindly. She is fond of her father and thinks he tries hard. If a visitor cannot tie something, she will offer to help."
+ },
+ "lines": [
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ta velit, sannul. Thalterisk dav nikitak sevh. En... ne. La halk en dur, la thersh en dur. Te lisavit.",
+   "en": "Watch, daughter. A bootlace has two ends. One is on... no. One's on the left, one's on the right. It's easy.",
+   "parts": [
+    {
+     "v": "Ta velit, sannul. Thalterisk dav nikitak sevh. En... ne. La halk en dur, la thersh en dur. Te lisavit.",
+     "pace": 1.0,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Ve' krev. To dekh arinak ve telik: te lisavit.",
+   "en": "I know. You've said ten times that it's easy.",
+   "parts": [
+    {
+     "v": "Ve' krev. To dekh arinak ve telik: te lisavit.",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "So, ha nikitak vha kalsh drok se, la doskund tirik se, to sa trulk. Ho!",
+   "en": "So, this end goes over the top, and it runs underneath, and you pull it. There!",
+   "parts": [
+    {
+     "v": "So, ha nikitak vha kalsh drok se, la doskund tirik se, to sa trulk. Ho!",
+     "pace": 1.0,
+     "gap": 350
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "La da ke hanth doskund ka?",
+   "en": "Underneath what?",
+   "parts": [
+    {
+     "v": "La da ke hanth doskund ka?",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Doskund! La ha! Da ve' du lekh ta velit, ne da ve' grald!",
+   "en": "Underneath! Here! Look at my hands, not at my face!",
+   "parts": [
+    {
+     "v": "Doskund! La ha! Da ve' du lekh ta velit, ne da ve' grald!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Da to du lekh gu gu tirik, thaddun. Ta thu dalk. Me lethrunth.",
+   "en": "Your hands run too fast, Father. Do it again. Slowly.",
+   "parts": [
+    {
+     "v": "Da to du lekh gu gu tirik, thaddun. Ta thu dalk. Me lethrunth.",
+     "pace": 0.98,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Me lethrunth. Tha. La halk. La thersh. Ha hanth vha kalsh drok se, la sul... Ne. Ta hovvam.",
+   "en": "Slowly. Yes. Left. Right. This one goes over the top, and then... No. Wait.",
+   "parts": [
+    {
+     "v": "Me lethrunth. Tha.",
+     "pace": 0.9,
+     "gap": 400
+    },
+    {
+     "v": "La halk. La thersh. Ha hanth vha kalsh drok se, la sul...",
+     "pace": 0.82,
+     "gap": 500
+    },
+    {
+     "v": "Ne. Ta hovvam.",
+     "pace": 0.85,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Sa ve elithat.",
+   "en": "It came undone.",
+   "parts": [
+    {
+     "v": "Sa ve elithat.",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' ve velit. La halk. La thersh... Ha hanth vha kalsh drok ka, vha doskund drok ka? Ve' ha hanth ma nothskar dalk!",
+   "en": "I saw. Left. Right... Does this one go over, or under? I do this every morning!",
+   "parts": [
+    {
+     "v": "Ve' ve velit.",
+     "pace": 0.95,
+     "gap": 300
+    },
+    {
+     "v": "La halk. La thersh... Ha hanth vha kalsh drok ka, vha doskund drok ka?",
+     "pace": 0.85,
+     "gap": 600
+    },
+    {
+     "v": "Ve' ha hanth ma nothskar dalk!",
+     "pace": 0.95,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "To nu krev ka?",
+   "en": "Don't you know how?",
+   "parts": [
+    {
+     "v": "To nu krev ka?",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' krev tha! Da ve' du lekh krev. Ve' nu nerth tho, sa krev. Ve' nerth tho, sa thush.",
+   "en": "I do know! My hands know. When I don't think, they know. When I think, they forget.",
+   "parts": [
+    {
+     "v": "Ve' krev tha! Da ve' du lekh krev. Ve' nu nerth tho, sa krev. Ve' nerth tho, sa thush.",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "So, ta nu nerth.",
+   "en": "Then don't think.",
+   "parts": [
+    {
+     "v": "So, ta nu nerth.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Huvvan. Ve' nu nerth. Ve' nu nerth... Tor sa ta gath! Ve' na nerth: ve' nu nerth!",
+   "en": "Good. I'm not thinking. I'm not thinking... To hell with it! I'm thinking: I'm not thinking!",
+   "parts": [
+    {
+     "v": "Huvvan. Ve' nu nerth.",
+     "pace": 0.95,
+     "gap": 400
+    },
+    {
+     "v": "Ve' nu nerth...",
+     "pace": 0.85,
+     "gap": 900
+    },
+    {
+     "v": "Tor sa ta gath! Ve' na nerth: ve' nu nerth!",
+     "pace": 1.1,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Hu, hu, hu! Thu, thu! Ke kar to ve krevend ka?",
+   "en": "Ha, ha, ha! Again, again! Who taught you?",
+   "parts": [
+    {
+     "v": "Hu, hu, hu! Thu, thu!",
+     "pace": 1.05,
+     "gap": 150
+    },
+    {
+     "v": "Ke kar to ve krevend ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Da ve' ommal. Sa ve gu tegrolsh se, ve' ma grelth ve mollum.",
+   "en": "My mother. She scolded and scolded, and I cried all day.",
+   "parts": [
+    {
+     "v": "Da ve' ommal. Sa ve gu tegrolsh se, ve' ma grelth ve mollum.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Ve' na nu mollum.",
+   "en": "I'm not crying.",
+   "parts": [
+    {
+     "v": "Ve' na nu mollum.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ne. To na nu mollum. So, ve' su da ve' ommal na te gu huvvan. Tu.",
+   "en": "No. You're not. Then I'm doing better than my mother. A bit.",
+   "parts": [
+    {
+     "v": "Ne. To na nu mollum.",
+     "pace": 0.9,
+     "gap": 600
+    },
+    {
+     "v": "So, ve' su da ve' ommal na te gu huvvan. Tu.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Thalterisk vha ve' ta thend, thaddun. Ta velit. Ha hanth te luggul. Sa hoduggul nestalth go, ve' sa dalk. Luggul me kuddulm tirik se, vha hoduggul vad se, ta trulk!",
+   "en": "Give me the lace, Father. Look. This is a worm. He needs a burrow, so I make one. The worm runs round, and comes into the burrow, and pull!",
+   "parts": [
+    {
+     "v": "Thalterisk vha ve' ta thend, thaddun. Ta velit. Ha hanth te luggul. Sa hoduggul nestalth go, ve' sa dalk. Luggul me kuddulm tirik se, vha hoduggul vad se, ta trulk!",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Sa sevh.",
+   "en": "It's holding.",
+   "parts": [
+    {
+     "v": "Sa sevh.",
+     "pace": 0.82,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Sa sevh tha! Luggul la huvvarm dur!",
+   "en": "It is holding! The worm's at home!",
+   "parts": [
+    {
+     "v": "Sa sevh tha! Luggul la huvvarm dur!",
+     "pace": 1.08,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Luggul! Ke kar to ve krevend ka? Ommal ka?",
+   "en": "A worm! Who taught you that? Your mother?",
+   "parts": [
+    {
+     "v": "Luggul! Ke kar to ve krevend ka? Ommal ka?",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Mu kar. To ma khem ve gakrolsh se, ve' sa ve sesinist.",
+   "en": "Nobody. You were busy swearing, and I worked it out.",
+   "parts": [
+    {
+     "v": "Mu kar. To ma khem ve gakrolsh se, ve' sa ve sesinist.",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ve' ve nu gakrolsh!",
+   "en": "I wasn't swearing!",
+   "parts": [
+    {
+     "v": "Ve' ve nu gakrolsh!",
+     "pace": 1.05,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Me hullom ve gakrolsh. Ve' sa ve nallom ho.",
+   "en": "You were swearing quietly. I heard it.",
+   "parts": [
+    {
+     "v": "Me hullom ve gakrolsh. Ve' sa ve nallom ho.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Vha ommal ta nu telik mo.",
+   "en": "Please don't tell your mother.",
+   "parts": [
+    {
+     "v": "Vha ommal ta nu telik mo.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Ve' sho nu telik. Khe, da to doskork thu te krelk. Da to thalk ta thend, thaddun. So. Luggul la ke na dur ka?",
+   "en": "I won't. But your boot's still open. Give me your foot, Father. So. Where is the worm now?",
+   "parts": [
+    {
+     "v": "Ve' sho nu telik. Khe, da to doskork thu te krelk. Da to thalk ta thend, thaddun.",
+     "pace": 1.0,
+     "gap": 300
+    },
+    {
+     "v": "So. Luggul la ke na dur ka?",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "La... la denth.",
+   "en": "He's... he's outside.",
+   "parts": [
+    {
+     "v": "La... la denth.",
+     "pace": 0.88,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Tha. Se, sa ke hanth nestalth ka? Me lethrunth, thaddun. Ve' te thallal.",
+   "en": "Yes. And what does he need? Slowly, Father. I'm patient.",
+   "parts": [
+    {
+     "v": "Tha. Se, sa ke hanth nestalth ka?",
+     "pace": 0.95,
+     "gap": 400
+    },
+    {
+     "v": "Me lethrunth, thaddun. Ve' te thallal.",
+     "pace": 0.9,
+     "gap": 1000
+    }
+   ]
+  }
+ ]
+}

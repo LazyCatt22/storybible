@@ -1,0 +1,446 @@
+{
+ "id": "fourth-stair",
+ "title": "The fourth stair",
+ "setting": "The same wall, the next morning. The same three. Something came in the night, and the sergeant ran down the stairs.",
+ "place": "wall",
+ "partner": {
+  "name": "Second soldier",
+  "label": "the second soldier",
+  "voice": "glassy",
+  "brief": "A line soldier who spent last night at the gate and this morning counting. She counts people out of habit, and this morning she keeps getting eight where there are seven. Her sergeant ran down the stairs and did not trip, and she noticed, and is ashamed of noticing. She keeps the recruit drinking and talking. Somebody new is coming to take the squad, and nobody will tell him about the third stair. She has just laughed for the first time and does not know what to do about it."
+ },
+ "lines": [
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Ta mollan, veln.",
+   "en": "Drink, recruit.",
+   "parts": [
+    {
+     "v": "Ta mollan, veln.",
+     "pace": 0.85,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Ve' nu te tavaggun.",
+   "en": "I'm not thirsty.",
+   "parts": [
+    {
+     "v": "Ve' nu te tavaggun.",
+     "pace": 0.85,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Ve' ve nu hesit. Ta mollan.",
+   "en": "I didn't ask. Drink.",
+   "parts": [
+    {
+     "v": "Ve' ve nu hesit. Ta mollan.",
+     "pace": 0.85,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Nuvvom na drok. Krend na do tathrend. Norr kar la kho hadrelsh.",
+   "en": "The fog's going. The gate's being mended. Seven people working on it.",
+   "parts": [
+    {
+     "v": "Nuvvom na drok.",
+     "pace": 0.82,
+     "gap": 1400
+    },
+    {
+     "v": "Krend na do tathrend. Norr kar la kho hadrelsh.",
+     "pace": 0.82,
+     "gap": 1100
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Doth.",
+   "en": "Eight.",
+   "parts": [
+    {
+     "v": "Doth.",
+     "pace": 0.82,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Norr.",
+   "en": "Seven.",
+   "parts": [
+    {
+     "v": "Norr.",
+     "pace": 0.82,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Norr. Tha.",
+   "en": "Seven. Yes.",
+   "parts": [
+    {
+     "v": "Norr. Tha.",
+     "pace": 0.8,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Da ve' du lekh nu skar riris. Ve' nu te glersh khe, sa nu skar.",
+   "en": "My hands won't stop shaking. I'm not cold, but they won't stop.",
+   "parts": [
+    {
+     "v": "Da ve' du lekh nu skar riris. Ve' nu te glersh khe, sa nu skar.",
+     "pace": 0.92,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "La klurd ta lothrend. Thu. Me gu thrund. Klurd te gu duskonth. Sa du lekh he skar.",
+   "en": "Put them on the stone. More. Press hard. Stone's heavy. It makes hands stop.",
+   "parts": [
+    {
+     "v": "La klurd ta lothrend. Thu. Me gu thrund.",
+     "pace": 0.85,
+     "gap": 400
+    },
+    {
+     "v": "Klurd te gu duskonth. Sa du lekh he skar.",
+     "pace": 0.82,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Sa ve tirik ho. La katirit. Ve' sa ve velit. En, dav, tesh, vor... Sa ve nu nokrulsh. Krend na ve krosh se, ma kar na ve hakisk se, ve' ha hanth ve nerth: sa ve nu nokrulsh. Ha hanth! Ve' te krersh ka?",
+   "en": "He ran. I saw it. On the stairs. I watched him. One, two, three, four... He didn't trip. The gate was breaking, and everybody was shouting, and that's what I thought: he didn't trip. That! Am I a bad person?",
+   "parts": [
+    {
+     "v": "Sa ve tirik ho. La katirit. Ve' sa ve velit. En, dav, tesh, vor...",
+     "pace": 0.88,
+     "gap": 1100
+    },
+    {
+     "v": "Sa ve nu nokrulsh.",
+     "pace": 0.95,
+     "gap": 900
+    },
+    {
+     "v": "Krend na ve krosh se, ma kar na ve hakisk se, ve' ha hanth ve nerth: sa ve nu nokrulsh. Ha hanth!",
+     "pace": 0.9,
+     "gap": 900
+    },
+    {
+     "v": "Ve' te krersh ka?",
+     "pace": 0.85,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Ne. Ve' enik ve rinat.",
+   "en": "No. I was counting too.",
+   "parts": [
+    {
+     "v": "Ne.",
+     "pace": 0.82,
+     "gap": 1300
+    },
+    {
+     "v": "Ve' enik ve rinat.",
+     "pace": 0.85,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Khu ve'. Deddav sikat. La ha. Te da to.",
+   "en": "So was I. Twelve coins. Here. They're yours.",
+   "parts": [
+    {
+     "v": "Khu ve'.",
+     "pace": 0.8,
+     "gap": 1000
+    },
+    {
+     "v": "Deddav sikat. La ha. Te da to.",
+     "pace": 0.85,
+     "gap": 1300
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Ve' sa nu lonnom.",
+   "en": "I don't want them.",
+   "parts": [
+    {
+     "v": "Ve' sa nu lonnom.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "To ve hekrend. Ta gath.",
+   "en": "You won. Take them.",
+   "parts": [
+    {
+     "v": "To ve hekrend. Ta gath.",
+     "pace": 0.85,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Ve' sa nu lonnom! Ta dorn drok!",
+   "en": "I don't want them! Take them away!",
+   "parts": [
+    {
+     "v": "Ve' sa nu lonnom! Ta dorn drok!",
+     "pace": 1.12,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "La klurd ta lesik. Mu kar sa sho gath.",
+   "en": "Leave them on the stone. Nobody will touch them.",
+   "parts": [
+    {
+     "v": "La klurd ta lesik.",
+     "pace": 0.85,
+     "gap": 700
+    },
+    {
+     "v": "Mu kar sa sho gath.",
+     "pace": 0.85,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Na khem ke kar te Sev ka?",
+   "en": "Who's the sergeant now?",
+   "parts": [
+    {
+     "v": "Na khem ke kar te Sev ka?",
+     "pace": 0.88,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Sho grelth en kar sho vad vo. Te hilis.",
+   "en": "Somebody's coming tomorrow, they say. Somebody new.",
+   "parts": [
+    {
+     "v": "Sho grelth en kar sho vad vo. Te hilis.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Sa tasis nu krev.",
+   "en": "He won't know the stair.",
+   "parts": [
+    {
+     "v": "Sa tasis nu krev.",
+     "pace": 0.85,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Mu kar vha sa ta telik.",
+   "en": "Nobody tell him.",
+   "parts": [
+    {
+     "v": "Mu kar vha sa ta telik.",
+     "pace": 0.85,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Ve' te naggul. Ke nalk ve' te naggul ka?",
+   "en": "I'm hungry. How can I be hungry?",
+   "parts": [
+    {
+     "v": "Ve' te naggul.",
+     "pace": 0.9,
+     "gap": 1000
+    },
+    {
+     "v": "Ke nalk ve' te naggul ka?",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Dorsh nu nerth. Luggorm dur. Ve' sa na hinimak. Ve' sho dorn vad.",
+   "en": "The body doesn't think. There's stew, I can smell it. I'll bring it up.",
+   "parts": [
+    {
+     "v": "Dorsh nu nerth. Luggorm dur. Ve' sa na hinimak. Ve' sho dorn vad.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Rivask ta gath. Katirit te gu vurn.",
+   "en": "Take a light. The stairs are very dark.",
+   "parts": [
+    {
+     "v": "Rivask ta gath. Katirit te gu vurn.",
+     "pace": 0.92,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Ve' ha katirit krev. Ve' rivask nu nestalth.",
+   "en": "I know these stairs. I don't need a light.",
+   "parts": [
+    {
+     "v": "Ve' ha katirit krev. Ve' rivask nu nestalth.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "En. Dav.",
+   "en": "One. Two.",
+   "parts": [
+    {
+     "v": "En. Dav.",
+     "pace": 0.8,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Va! Va, va! Tor sa ta gath! Da ve' nokrark!",
+   "en": "Ow! Ow, ow! To hell with it! My knee!",
+   "parts": [
+    {
+     "v": "Va! Va, va! Tor sa ta gath! Da ve' nokrark!",
+     "pace": 1.15,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Tesh. Hu, hu. Hu, hu, hu! Ve' nu ga... hu, hu... ve' nu ga skar!",
+   "en": "Three. Ha. Ha, ha, ha! I can't... ha, ha... I can't stop!",
+   "parts": [
+    {
+     "v": "Tesh.",
+     "pace": 0.85,
+     "gap": 1500
+    },
+    {
+     "v": "Hu, hu.",
+     "pace": 1.0,
+     "gap": 700
+    },
+    {
+     "v": "Hu, hu, hu! Ve' nu ga... hu, hu... ve' nu ga skar!",
+     "pace": 1.05,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Ma dav na hakilik ka? Ve' la tark nollorm se, ma dav na hakilik ka?",
+   "en": "Are you both laughing? I'm lying on the ground, and you're both laughing?",
+   "parts": [
+    {
+     "v": "Ma dav na hakilik ka? Ve' la tark nollorm se, ma dav na hakilik ka?",
+     "pace": 1.1,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Hu, hu, hu! Tasis to ve hovvam!",
+   "en": "Ha, ha, ha! The stair was waiting for you!",
+   "parts": [
+    {
+     "v": "Hu, hu, hu! Tasis to ve hovvam!",
+     "pace": 1.05,
+     "gap": 300
+    }
+   ]
+  }
+ ]
+}

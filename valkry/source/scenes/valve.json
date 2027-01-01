@@ -1,0 +1,413 @@
+{
+ "id": "valve",
+ "title": "The cracked valve",
+ "setting": "First light in a casting shop. A master has just come in, and his apprentice has been standing by the bench since before he woke.",
+ "place": "workshop",
+ "partner": {
+  "name": "Master",
+  "label": "the master",
+  "voice": "buttery",
+  "brief": "A master founder in his sixties with a bad back and a good name. He speaks slowly and lets silence do his scolding. He hates a hidden mistake more than a made one, and this week the mistake was his: he hurried a casting because it was getting dark, his apprentice told him the mould was cold, and he heard her and poured anyway. He will tell the customer himself. He does not enjoy owning up and will say so. He keeps his drink under the woodpile and believes nobody knows."
+ },
+ "lines": [
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Ta nu nold. Ta nu nold mo. Ve' vha to en hanth sho telik se, to sho vesh lo lonnom.",
+   "en": "Don't sit down. Please don't sit down. I've got something to tell you, and I want you to be standing.",
+   "parts": [
+    {
+     "v": "Ta nu nold. Ta nu nold mo. Ve' vha to en hanth sho telik se, to sho vesh lo lonnom.",
+     "pace": 1.0,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "Da ve' thrark su rivhad na vesh. Ta telik.",
+   "en": "My back's been standing since first light. Go on.",
+   "parts": [
+    {
+     "v": "Da ve' thrark su rivhad na vesh. Ta telik.",
+     "pace": 0.92,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Hisat. Te dund lo hisat. Ge skern ve do dalk lo hanth. Sa na ve kathrark.",
+   "en": "The valve. The big one, the one we made for the ship. It's cracked.",
+   "parts": [
+    {
+     "v": "Hisat. Te dund lo hisat. Ge skern ve do dalk lo hanth.",
+     "pace": 0.9,
+     "gap": 500
+    },
+    {
+     "v": "Sa na ve kathrark.",
+     "pace": 0.85,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "La ke ka?",
+   "en": "Where?",
+   "parts": [
+    {
+     "v": "La ke ka?",
+     "pace": 0.88,
+     "gap": 1100
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "La sammol. Sa su nenist vha nenist tirik.",
+   "en": "In the middle. It runs from rim to rim.",
+   "parts": [
+    {
+     "v": "La sammol. Sa su nenist vha nenist tirik.",
+     "pace": 0.9,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "Vha ve' ta thend. Tha. Ha hanth te kathrark. Ve' davvekh-norr thern kathrark na velit se, ha hanth te kathrark.",
+   "en": "Give it to me. Yes. That's a crack. I've been looking at cracks for twenty-seven years, and that's a crack.",
+   "parts": [
+    {
+     "v": "Vha ve' ta thend.",
+     "pace": 0.9,
+     "gap": 600
+    },
+    {
+     "v": "Tha. Ha hanth te kathrark. Ve' davvekh-norr thern kathrark na velit se, ha hanth te kathrark.",
+     "pace": 0.82,
+     "gap": 1300
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Sa ve grelth ve... ne. Ve' me hannorm sho telik. Sa ve ve grelth ve kathrark se, ve' sa la da natrenth doskund ve lunth.",
+   "en": "It happened yester... no. I'll be honest. It cracked the day before yesterday, and I hid it under the wood.",
+   "parts": [
+    {
+     "v": "Sa ve grelth ve... ne. Ve' me hannorm sho telik. Sa ve ve grelth ve kathrark se, ve' sa la da natrenth doskund ve lunth.",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "La da natrenth doskund.",
+   "en": "Under the wood.",
+   "parts": [
+    {
+     "v": "La da natrenth doskund.",
+     "pace": 0.9,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Ve' ve nerth: la kho sa nusketh velit.",
+   "en": "I thought: he never looks there.",
+   "parts": [
+    {
+     "v": "Ve' ve nerth: la kho sa nusketh velit.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "La kho ve' ma novhad velit. Da ve' gathrelk la kho dur.",
+   "en": "I look there every evening. That's where my drink is.",
+   "parts": [
+    {
+     "v": "La kho ve' ma novhad velit. Da ve' gathrelk la kho dur.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "To ve krev.",
+   "en": "You knew.",
+   "parts": [
+    {
+     "v": "To ve krev.",
+     "pace": 0.82,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "Ve' dav noth ve hovvam. Te gu duskonth lo gokrend, ne.",
+   "en": "I've waited two nights. It's a heavy load, isn't it.",
+   "parts": [
+    {
+     "v": "Ve' dav noth ve hovvam.",
+     "pace": 0.9,
+     "gap": 500
+    },
+    {
+     "v": "Te gu duskonth lo gokrend, ne.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Ve' dav noth en khem ve nu sommul! To ve krev se, ke thar mu hanth ve telik ka?",
+   "en": "I haven't slept a moment for two nights! You knew, and why didn't you say anything?",
+   "parts": [
+    {
+     "v": "Ve' dav noth en khem ve nu sommul! To ve krev se, ke thar mu hanth ve telik ka?",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "Ha tond ve te da to, ne da ve'. So. To kland ve dahollorm tho, thovvomrel ve te summorm ka?",
+   "en": "That word was yours, not mine. So. When you poured the metal, was the mould warm?",
+   "parts": [
+    {
+     "v": "Ha tond ve te da to, ne da ve'.",
+     "pace": 0.88,
+     "gap": 600
+    },
+    {
+     "v": "So. To kland ve dahollorm tho, thovvomrel ve te summorm ka?",
+     "pace": 0.95,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Ve te glersh.",
+   "en": "It was cold.",
+   "parts": [
+    {
+     "v": "Ve te glersh.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "Ve te glersh! Te glersh lo thovvomrel kland krosh! Tullam ha hanth krev! Ke kar vha to ve telik: ta dahollorm ka?",
+   "en": "It was cold! A cold mould breaks the metal! A child knows that! Who told you to pour?",
+   "parts": [
+    {
+     "v": "Ve te glersh! Te glersh lo thovvomrel kland krosh! Tullam ha hanth krev! Ke kar vha to ve telik: ta dahollorm ka?",
+     "pace": 1.1,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Ve' sho nu telik.",
+   "en": "I'm not going to say.",
+   "parts": [
+    {
+     "v": "Ve' sho nu telik.",
+     "pace": 0.85,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "Ta telik.",
+   "en": "Say it.",
+   "parts": [
+    {
+     "v": "Ta telik.",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "To. To ve telik: novhad na vad, ta dahollorm. Ve' ve telik: sa thu te glersh. To ve nu nallom.",
+   "en": "You. You said: it's getting dark, pour. I said: it's still cold. You didn't hear me.",
+   "parts": [
+    {
+     "v": "To.",
+     "pace": 0.88,
+     "gap": 900
+    },
+    {
+     "v": "To ve telik: novhad na vad, ta dahollorm. Ve' ve telik: sa thu te glersh. To ve nu nallom.",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "Ve' ve nallom.",
+   "en": "I heard you.",
+   "parts": [
+    {
+     "v": "Ve' ve nallom.",
+     "pace": 0.78,
+     "gap": 1500
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Vha vidatkar ve' sho telik. Ve' te krevgakkar. Krevgakkar demit se, mu kar hakisk. Ma kar...",
+   "en": "I'll tell the customer. I'm an apprentice. Apprentices make mistakes, and nobody shouts. Everyone...",
+   "parts": [
+    {
+     "v": "Vha vidatkar ve' sho telik. Ve' te krevgakkar. Krevgakkar demit se, mu kar hakisk. Ma kar...",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "Ta velit. La hisat da ke kar selk dur ka?",
+   "en": "Look at it. Whose mark is on that valve?",
+   "parts": [
+    {
+     "v": "Ta velit. La hisat da ke kar selk dur ka?",
+     "pace": 0.9,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Da to.",
+   "en": "Yours.",
+   "parts": [
+    {
+     "v": "Da to.",
+     "pace": 0.88,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "So, vha sa ke kar sho telik ka? Se, to khu ve' sho vad. Ve' ha hanth nu gu telik. To sa ta nallom.",
+   "en": "So who's going to tell him? And you're coming with me. It's not a thing I often say. You should hear it.",
+   "parts": [
+    {
+     "v": "So, vha sa ke kar sho telik ka?",
+     "pace": 0.9,
+     "gap": 500
+    },
+    {
+     "v": "Se, to khu ve' sho vad. Ve' ha hanth nu gu telik. To sa ta nallom.",
+     "pace": 0.92,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Se, hisat ka?",
+   "en": "And the valve?",
+   "parts": [
+    {
+     "v": "Se, hisat ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "Hugrork ta risakis. Thovvomrel ha noth ma stend la hugrork sho dur. La sul, kland. Ne mev.",
+   "en": "Light the furnace. The mould sits by the fire tonight, the whole watch. After that, the metal. Not before.",
+   "parts": [
+    {
+     "v": "Hugrork ta risakis. Thovvomrel ha noth ma stend la hugrork sho dur. La sul, kland. Ne mev.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Apprentice",
+   "voice": "glassy",
+   "v": "Gathrelk la da natrenth doskund thu dur ka?",
+   "en": "Is the drink still under the wood?",
+   "parts": [
+    {
+     "v": "Gathrelk la da natrenth doskund thu dur ka?",
+     "pace": 1.0,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Master",
+   "voice": "buttery",
+   "v": "Tha. Ta dorn vad. Dav tuggon.",
+   "en": "It is. Bring it. Two cups.",
+   "parts": [
+    {
+     "v": "Tha.",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "Ta dorn vad. Dav tuggon.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  }
+ ]
+}

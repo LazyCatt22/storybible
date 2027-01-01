@@ -1,0 +1,441 @@
+{
+ "id": "marsh",
+ "title": "The long way through the marsh",
+ "setting": "A narrow road at midday. A woman with a barrow stops, because a man has been walking behind her since the bridge.",
+ "place": "road",
+ "partner": {
+  "name": "Man",
+  "label": "the man with the pack",
+  "voice": "buttery",
+  "brief": "A tax collector in his fifties with sore feet and a ledger he would rather not open. People have told him to his face what they think of his kind, because they did not know him. He is fair, tired and dry, and has learned how numbers are heard. He has just told a woman he means to get lost in the marsh for ten days. He never admits to doing anybody a favour; he says his sense of direction is bad."
+ },
+ "lines": [
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "To su kustund la da ve' hoskalsh na tralth. Ta divalat mo. La ve' skelshrel dur.",
+   "en": "You've been walking behind me since the bridge. Go past, please. I've got a knife on me.",
+   "parts": [
+    {
+     "v": "To su kustund la da ve' hoskalsh na tralth. Ta divalat mo.",
+     "pace": 0.98,
+     "gap": 0
+    },
+    {
+     "v": "La ve' skelshrel dur.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ve' nu ga divalat. Da to dornrel thaddalm nalk gath.",
+   "en": "I can't go past. Your barrow takes up the whole road.",
+   "parts": [
+    {
+     "v": "Ve' nu ga divalat. Da to dornrel thaddalm nalk gath.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Eth. Tha. Ha nalk te nithesk.",
+   "en": "Oh. Yes. It's a narrow road.",
+   "parts": [
+    {
+     "v": "Eth.",
+     "pace": 0.92,
+     "gap": 900
+    },
+    {
+     "v": "Tha. Ha nalk te nithesk.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Skelshrel te dund ka?",
+   "en": "Is it a big knife?",
+   "parts": [
+    {
+     "v": "Skelshrel te dund ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Ge hollurm.",
+   "en": "It's for bread.",
+   "parts": [
+    {
+     "v": "Ge hollurm.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "La ve' hollurm dur khe, skelshrel nu dur.",
+   "en": "I've got bread but no knife.",
+   "parts": [
+    {
+     "v": "La ve' hollurm dur khe, skelshrel nu dur.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "La ve' skelshrel dur khe, hollurm nu dur. Hu, hu. So, ta nold. En khem.",
+   "en": "I've got a knife but no bread. Ha. Then sit down. For a moment.",
+   "parts": [
+    {
+     "v": "La ve' skelshrel dur khe, hollurm nu dur.",
+     "pace": 0.98,
+     "gap": 300
+    },
+    {
+     "v": "Hu, hu. So, ta nold. En khem.",
+     "pace": 1.0,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ve' su to ve gu dreld. To tralth tho, sketh na gollol. Khu ke kar ka?",
+   "en": "I was more frightened than you were. You mutter the whole time you walk. Who to?",
+   "parts": [
+    {
+     "v": "Ve' su to ve gu dreld. To tralth tho, sketh na gollol. Khu ke kar ka?",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Khu mu kar. Ve' na rathikist. Ge teldkar.",
+   "en": "Nobody. I'm practising. For the tax collector.",
+   "parts": [
+    {
+     "v": "Khu mu kar. Ve' na rathikist. Ge teldkar.",
+     "pace": 0.98,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ge teldkar.",
+   "en": "For the tax collector.",
+   "parts": [
+    {
+     "v": "Ge teldkar.",
+     "pace": 0.88,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Sa ha dekhnoth vha da du' hunhar sho vad vo. Da sa grald te klurd vo. Klurd! Sa ma homuggan krelk se, ma somtark klonth. Ve thern sa da da ve' sovvon hoddorm ve gath!",
+   "en": "He's coming to our village this ten-night, they say. They say he's got a face of stone. Stone! He opens every jar and lifts up every bed. Last year he took my brother's cow!",
+   "parts": [
+    {
+     "v": "Sa ha dekhnoth vha da du' hunhar sho vad vo. Da sa grald te klurd vo. Klurd! Sa ma homuggan krelk se, ma somtark klonth. Ve thern sa da da ve' sovvon hoddorm ve gath!",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Sa ve nu te ha teldkar ko. Rethast ve dur ko.",
+   "en": "That wouldn't have been this one, I suppose. There'll have been another.",
+   "parts": [
+    {
+     "v": "Sa ve nu te ha teldkar ko. Rethast ve dur ko.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Teldkar te teldkar!",
+   "en": "A tax collector's a tax collector!",
+   "parts": [
+    {
+     "v": "Teldkar te teldkar!",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Se, to vha sa ke hanth sho telik ka?",
+   "en": "And what will you say to him?",
+   "parts": [
+    {
+     "v": "Se, to vha sa ke hanth sho telik ka?",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Ta nallom. Teldkar, hadrund ve nu dur. Gu gu ve dommol se, thranth la galth ve guddorm. Du' te vor-dekh gummal. Se, ve' sho mollum, ko.",
+   "en": "Listen. Collector, there was no harvest. It rained far too much, and the grain rotted in the field. There are forty of us to feed. And then I'll cry, I suppose.",
+   "parts": [
+    {
+     "v": "Ta nallom.",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "Teldkar, hadrund ve nu dur. Gu gu ve dommol se, thranth la galth ve guddorm. Du' te vor-dekh gummal.",
+     "pace": 0.9,
+     "gap": 500
+    },
+    {
+     "v": "Se, ve' sho mollum, ko.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ta nu mollum. Sa ha hanth ma grelth velit. Ta rinat. Ke gu tollon ve vad ka? Ke gu ve guddorm ka? Sa mollum nu nallom. Sa rinat nallom.",
+   "en": "Don't cry. He sees that every day. Count. How many sacks came in? How many rotted? He doesn't hear crying. He hears counting.",
+   "parts": [
+    {
+     "v": "Ta nu mollum. Sa ha hanth ma grelth velit. Ta rinat. Ke gu tollon ve vad ka? Ke gu ve guddorm ka? Sa mollum nu nallom. Sa rinat nallom.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "To teldkar gu krev.",
+   "en": "You know a lot about tax collectors.",
+   "parts": [
+    {
+     "v": "To teldkar gu krev.",
+     "pace": 0.88,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ve' gu tralth.",
+   "en": "I walk a lot.",
+   "parts": [
+    {
+     "v": "Ve' gu tralth.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "La da to saddulm ke hanth dur ka?",
+   "en": "What's in your pack?",
+   "parts": [
+    {
+     "v": "La da to saddulm ke hanth dur ka?",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Hollurm. Se, rinatkalisk.",
+   "en": "Bread. And a ledger.",
+   "parts": [
+    {
+     "v": "Hollurm.",
+     "pace": 0.9,
+     "gap": 500
+    },
+    {
+     "v": "Se, rinatkalisk.",
+     "pace": 0.85,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Da sa grald te klurd. Ve' ha hanth ve telik.",
+   "en": "A face of stone. I said that.",
+   "parts": [
+    {
+     "v": "Da sa grald te klurd. Ve' ha hanth ve telik.",
+     "pace": 0.8,
+     "gap": 1500
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Hoddorm ve nu te ve' tha.",
+   "en": "I swear the cow wasn't me.",
+   "parts": [
+    {
+     "v": "Hoddorm ve nu te ve' tha.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "So, na khem ka?",
+   "en": "So what now?",
+   "parts": [
+    {
+     "v": "So, na khem ka?",
+     "pace": 0.85,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "La rakat vornalk dur. Vha da to hunhar ke nalk drok ka?",
+   "en": "There's a crossroads ahead. Which road goes to your village?",
+   "parts": [
+    {
+     "v": "La rakat vornalk dur. Vha da to hunhar ke nalk drok ka?",
+     "pace": 0.92,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Halk. Dav denirask. Vha thersh ta nu drok. La kho rasit mulonnon dur. Loggurm mathruld se, kar mathruld. Nusketh en kar me tu grelth su kho ve vad.",
+   "en": "The left. Two hours. Don't go right. There's nothing there but marsh. Wheels sink, and people sink. Nobody's ever come out of there in a few days.",
+   "parts": [
+    {
+     "v": "Halk. Dav denirask.",
+     "pace": 0.88,
+     "gap": 500
+    },
+    {
+     "v": "Vha thersh ta nu drok. La kho rasit mulonnon dur. Loggurm mathruld se, kar mathruld. Nusketh en kar me tu grelth su kho ve vad.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ve' vha thersh sho drok.",
+   "en": "I'll go right.",
+   "parts": [
+    {
+     "v": "Ve' vha thersh sho drok.",
+     "pace": 0.92,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Ve' ve telik: mulonnon!",
+   "en": "I said: marsh!",
+   "parts": [
+    {
+     "v": "Ve' ve telik: mulonnon!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ve' ve nallom. Ve' silanak nalk hekh. Dekh grelth, ko. Mulonnon te gu dund ne?",
+   "en": "I heard you. I always lose my way. Ten days, I'd say. It's a very big marsh, isn't it?",
+   "parts": [
+    {
+     "v": "Ve' ve nallom. Ve' silanak nalk hekh.",
+     "pace": 0.9,
+     "gap": 400
+    },
+    {
+     "v": "Dekh grelth, ko. Mulonnon te gu dund ne?",
+     "pace": 0.88,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Te gu dund. Skelshrel ta gath. Ge hollurm! La mulonnon skelshrel nu dur.",
+   "en": "Very big. Take the knife. For the bread! There aren't any knives in a marsh.",
+   "parts": [
+    {
+     "v": "Te gu dund.",
+     "pace": 0.85,
+     "gap": 1300
+    },
+    {
+     "v": "Skelshrel ta gath.",
+     "pace": 0.95,
+     "gap": 700
+    },
+    {
+     "v": "Ge hollurm! La mulonnon skelshrel nu dur.",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  }
+ ]
+}

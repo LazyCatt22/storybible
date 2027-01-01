@@ -1,0 +1,184 @@
+{
+ "title": "A kitchen, late",
+ "setting": "A cold night. A mother at the stove. Her daughter comes in from the market. The grandmother is asleep.",
+ "note": "A sample to test the sound of the language. Nobody in it is a character in the story.",
+ "lines": [
+  {
+   "who": "Mother",
+   "v": "Sannul, sannul! Krend ta glonsh! Gu hesisk!",
+   "en": "Daughter! Shut the door! That wind!",
+   "voice": "buttery",
+   "gap": 0,
+   "rate": 0.95
+  },
+  {
+   "who": "Daughter",
+   "v": "Va, va! Da ve' du lekh te gu glersh.",
+   "en": "Ow, ow! My hands are freezing.",
+   "voice": "airy",
+   "gap": 500,
+   "rate": 0.95
+  },
+  {
+   "who": "Mother",
+   "v": "Me hullom. Namommal na sommul.",
+   "en": "Quietly. Your grandmother's asleep.",
+   "voice": "buttery",
+   "gap": 700,
+   "rate": 0.95
+  },
+  {
+   "who": "Mother",
+   "v": "La mavvul ta nold. To ke hanth ve gath ka?",
+   "en": "Sit by the stove. What did you get?",
+   "voice": "buttery",
+   "gap": 500,
+   "rate": 0.95
+  },
+  {
+   "who": "Daughter",
+   "v": "Ve' hollurm khu sarisk ve gath. Me dav sikat.",
+   "en": "I got bread and salt. For two coins.",
+   "voice": "airy",
+   "gap": 500,
+   "rate": 0.95
+  },
+  {
+   "who": "Mother",
+   "v": "Dav sikat ka? Gu gu! Salkar ve hakilik ka?",
+   "en": "Two coins? Too much! Did the seller laugh?",
+   "voice": "buttery",
+   "gap": 350,
+   "rate": 0.95
+  },
+  {
+   "who": "Daughter",
+   "v": "Hu, hu. Sa ve gu hakilik.",
+   "en": "Ha. He laughed a lot.",
+   "voice": "airy",
+   "gap": 350,
+   "rate": 0.95
+  },
+  {
+   "who": "Mother",
+   "v": "Tha, tha. Ta dovval mo.",
+   "en": "Yes, yes. Do eat something.",
+   "voice": "buttery",
+   "gap": 500,
+   "rate": 0.95
+  },
+  {
+   "who": "Daughter",
+   "v": "Ommal. Vor dovval la ha dur khe, du' te tesh.",
+   "en": "Mother. There are four meals here, but we are three.",
+   "voice": "airy",
+   "gap": 1200,
+   "rate": 0.85
+  },
+  {
+   "who": "Mother",
+   "v": "Ve' krev.",
+   "en": "I know.",
+   "voice": "buttery",
+   "gap": 1100,
+   "rate": 0.85
+  },
+  {
+   "who": "Daughter",
+   "v": "Da ve' sovvon la skalth na vesh. Sa na noth sho nu vad.",
+   "en": "My brother is standing watch on the wall. He won't come tonight.",
+   "voice": "airy",
+   "gap": 700,
+   "rate": 0.85
+  },
+  {
+   "who": "Mother",
+   "v": "Sa vad so, sa sho te naggul.",
+   "en": "If he comes, he'll be hungry.",
+   "voice": "buttery",
+   "gap": 900,
+   "rate": 0.85
+  },
+  {
+   "who": "Daughter",
+   "v": "To dreld ka?",
+   "en": "Are you afraid?",
+   "voice": "airy",
+   "gap": 900,
+   "rate": 0.85
+  },
+  {
+   "who": "Mother",
+   "v": "Ne. Ve' hovvam.",
+   "en": "No. I'm waiting.",
+   "voice": "buttery",
+   "gap": 1100,
+   "rate": 0.85
+  },
+  {
+   "who": "Daughter",
+   "v": "So, ve' khu to sho hovvam.",
+   "en": "Then I'll wait with you.",
+   "voice": "airy",
+   "gap": 800,
+   "rate": 0.85
+  },
+  {
+   "who": "Mother",
+   "v": "Ka? To ve nallom ka?",
+   "en": "What was that? Did you hear it?",
+   "voice": "buttery",
+   "gap": 1400,
+   "rate": 0.95
+  },
+  {
+   "who": "Daughter",
+   "v": "Sa te hesisk ko.",
+   "en": "It's the wind, I suppose.",
+   "voice": "airy",
+   "gap": 450,
+   "rate": 0.95
+  },
+  {
+   "who": "Mother",
+   "v": "Ne. Krend na krelk.",
+   "en": "No. The door's opening.",
+   "voice": "buttery",
+   "gap": 600,
+   "rate": 0.95
+  },
+  {
+   "who": "Son",
+   "v": "Ommal, ommal! Gu glersh! Dovval dur ka?",
+   "en": "Mother! It's so cold! Is there any food?",
+   "voice": "rounded",
+   "gap": 700,
+   "rate": 0.95
+  },
+  {
+   "who": "Mother",
+   "v": "Dur. Vor.",
+   "en": "There is. Four.",
+   "voice": "buttery",
+   "gap": 1100,
+   "rate": 0.85
+  }
+ ],
+ "peoples": [
+  {
+   "who": "First People",
+   "v": "Klurd, kland, skalth. Glersh storsh. Klorsh, thunsh, dreld.",
+   "en": "Stone, metal, wall. Cold river. Wound, fall, fear."
+  },
+  {
+   "who": "Second People",
+   "v": "Ommal, tullam, mavvul. Hollurm, luggorm, halunnom.",
+   "en": "Mother, child, fire. Bread, stew, blanket."
+  },
+  {
+   "who": "Third People",
+   "v": "Sikat, keravis, kelist. Hakilik, tarikit, vikask.",
+   "en": "Coin, price, trade. Laughter, dice, flee."
+  }
+ ]
+}

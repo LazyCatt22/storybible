@@ -1,0 +1,461 @@
+{
+ "id": "sheets",
+ "title": "The sheets",
+ "setting": "A windy afternoon behind the house. Two sisters are folding the washing, one at each end of a wet sheet.",
+ "place": "field",
+ "partner": {
+  "name": "Elder sister",
+  "label": "the elder sister",
+  "voice": "glassy",
+  "brief": "The elder of two sisters, in her early thirties. She folds washing as if it had insulted her. Her younger sister has just told her she is meeting the woodcutter's son at the ford at dusk. She knew him once; she did not wait long enough one evening, and she has never said so to anyone. She will talk about linen, wind and the neighbours, and she gives good advice in a cross voice. If somebody asks about the woodcutter's son she says that everyone knows he is late."
+ },
+ "lines": [
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Da to herk ta sevh! Ne, ne me en lekh. Me dav! Hesisk ha halimisk lonnom gath.",
+   "en": "Hold your edge! No, not with one hand. Both! The wind wants this sheet.",
+   "parts": [
+    {
+     "v": "Da to herk ta sevh! Ne, ne me en lekh. Me dav!",
+     "pace": 1.05,
+     "gap": 0
+    },
+    {
+     "v": "Hesisk ha halimisk lonnom gath.",
+     "pace": 0.98,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "Ve' sa sevh, ve' sa sevh! Sa te gu suddarm go, da ve' tomavvorm enik te suddarm.",
+   "en": "I've got it, I've got it! It's so wet that my sleeves are wet too.",
+   "parts": [
+    {
+     "v": "Ve' sa sevh, ve' sa sevh!",
+     "pace": 1.05,
+     "gap": 200
+    },
+    {
+     "v": "Sa te gu suddarm go, da ve' tomavvorm enik te suddarm.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Ke thar na vilivik ka? Lothummon nu te hikavit.",
+   "en": "What are you smiling at? Washing isn't funny.",
+   "parts": [
+    {
+     "v": "Ke thar na vilivik ka? Lothummon nu te hikavit.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "Ve' na nu vilivik. Ha hanth te da ve' grald.",
+   "en": "I'm not smiling. This is my face.",
+   "parts": [
+    {
+     "v": "Ve' na nu vilivik. Ha hanth te da ve' grald.",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Ve' da to grald davvekh thern na velit. Ta telik.",
+   "en": "I've been looking at your face for twenty years. Out with it.",
+   "parts": [
+    {
+     "v": "Ve' da to grald davvekh thern na velit.",
+     "pace": 0.95,
+     "gap": 350
+    },
+    {
+     "v": "Ta telik.",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "Mu hanth dur. Ta keveris, mev. Vha ommal ta nu nitist.",
+   "en": "It's nothing. Promise first. Don't tell Mother.",
+   "parts": [
+    {
+     "v": "Mu hanth dur.",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "Ta keveris, mev. Vha ommal ta nu nitist.",
+     "pace": 1.0,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Ommal silanak ma hanth krev. Khe, ne su ve'. Ta telik!",
+   "en": "Mother always knows everything. But not from me. Tell me!",
+   "parts": [
+    {
+     "v": "Ommal silanak ma hanth krev. Khe, ne su ve'. Ta telik!",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "En kar dur.",
+   "en": "There's somebody.",
+   "parts": [
+    {
+     "v": "En kar dur.",
+     "pace": 0.85,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "En kar! Ke kar ka? Hollurm sald lo tammon ka?",
+   "en": "Somebody! Who? The boy who sells the bread?",
+   "parts": [
+    {
+     "v": "En kar! Ke kar ka? Hollurm sald lo tammon ka?",
+     "pace": 1.1,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "Vhu! Ne! Sa dovval tho, da sa gummal nu glonsh! Da natkar gavvom.",
+   "en": "Ugh! No! When he eats, his mouth doesn't shut! The woodcutter's son.",
+   "parts": [
+    {
+     "v": "Vhu! Ne! Sa dovval tho, da sa gummal nu glonsh!",
+     "pace": 1.1,
+     "gap": 100
+    },
+    {
+     "v": "Da natkar gavvom.",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Da natkar gavvom.",
+   "en": "The woodcutter's son.",
+   "parts": [
+    {
+     "v": "Da natkar gavvom.",
+     "pace": 0.82,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "Tha! Sa ma dekhnoth natrenth dorn vad se, silanak me lethrunth drok se, ve grelth sa vha ve' ve telik: da to lekh te summorm. Mu hanth rethast. Rasit ha hanth.",
+   "en": "Yes! Every ten nights he brings the wood, and he's always slow to leave, and yesterday he said to me: your hands are warm. Nothing else. Only that.",
+   "parts": [
+    {
+     "v": "Tha! Sa ma dekhnoth natrenth dorn vad se, silanak me lethrunth drok se, ve grelth sa vha ve' ve telik: da to lekh te summorm.",
+     "pace": 1.02,
+     "gap": 300
+    },
+    {
+     "v": "Mu hanth rethast. Rasit ha hanth.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Da to latrald te litherak. Ta trulk. Ta thu trulk.",
+   "en": "Your side's crooked. Pull. Pull again.",
+   "parts": [
+    {
+     "v": "Da to latrald te litherak. Ta trulk.",
+     "pace": 0.95,
+     "gap": 700
+    },
+    {
+     "v": "Ta thu trulk.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "Sa nu te krersh, ne? To sa krev. Sa to silanak anavik.",
+   "en": "He isn't a bad man, is he? You know him. He always says hello to you.",
+   "parts": [
+    {
+     "v": "Sa nu te krersh, ne? To sa krev. Sa to silanak anavik.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Sa nu te krersh. Se, la ke tamoddun ka?",
+   "en": "He isn't a bad man. And where do you meet?",
+   "parts": [
+    {
+     "v": "Sa nu te krersh.",
+     "pace": 0.88,
+     "gap": 600
+    },
+    {
+     "v": "Se, la ke tamoddun ka?",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "La storthalk, la novhad. Mu kar la kho tralth.",
+   "en": "At the ford, at dusk. Nobody walks there.",
+   "parts": [
+    {
+     "v": "La storthalk, la novhad. Mu kar la kho tralth.",
+     "pace": 0.95,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Vha storthalk sa sketh me thoddulm vad.",
+   "en": "He's always late to the ford.",
+   "parts": [
+    {
+     "v": "Vha storthalk sa sketh me thoddulm vad.",
+     "pace": 0.98,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "Sketh ka?",
+   "en": "Always?",
+   "parts": [
+    {
+     "v": "Sketh ka?",
+     "pace": 0.85,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Ta toddan, ta toddan! Da to herk vha ve' ta thend.",
+   "en": "Fold, fold! Give me your edge.",
+   "parts": [
+    {
+     "v": "Ta toddan, ta toddan! Da to herk vha ve' ta thend.",
+     "pace": 1.05,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "Ke nalk krev ka?",
+   "en": "How do you know?",
+   "parts": [
+    {
+     "v": "Ke nalk krev ka?",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Ma kar krev. Natkar silanak te lethrunth.",
+   "en": "Everybody knows. Woodcutters are always slow.",
+   "parts": [
+    {
+     "v": "Ma kar krev. Natkar silanak te lethrunth.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "Sovvon. Ve' ve te mimit tho, to la novhad ve gu drok tralth. Ma noth. La sul, nusketh.",
+   "en": "Sister. When I was little you used to go walking at dusk. Every night. And then, never.",
+   "parts": [
+    {
+     "v": "Sovvon. Ve' ve te mimit tho, to la novhad ve gu drok tralth. Ma noth.",
+     "pace": 0.85,
+     "gap": 600
+    },
+    {
+     "v": "La sul, nusketh.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Ve' hesisk ve novvun. La sul ve' hesisk ve novvalm.",
+   "en": "I liked the wind. Then I'd had enough of wind.",
+   "parts": [
+    {
+     "v": "Ve' hesisk ve novvun. La sul ve' hesisk ve novvalm.",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "Ve' vha sa ga telik: ta nu thu vad. Ve' ga, sovvon.",
+   "en": "I can tell him not to come again. I can, sister.",
+   "parts": [
+    {
+     "v": "Ve' vha sa ga telik: ta nu thu vad.",
+     "pace": 0.88,
+     "gap": 800
+    },
+    {
+     "v": "Ve' ga, sovvon.",
+     "pace": 0.85,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Ne! Vha sa mu hanth ta telik! Halimisk, halimisk! La soggal na drok, ta klonth!",
+   "en": "No! Don't you tell him anything! The sheet, the sheet! It's going in the mud, lift it!",
+   "parts": [
+    {
+     "v": "Ne! Vha sa mu hanth ta telik!",
+     "pace": 1.12,
+     "gap": 120
+    },
+    {
+     "v": "Halimisk, halimisk! La soggal na drok, ta klonth!",
+     "pace": 1.05,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "So, la rethast lanit. Ne la storthalk.",
+   "en": "Somewhere else, then. Not the ford.",
+   "parts": [
+    {
+     "v": "So, la rethast lanit. Ne la storthalk.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "La storthalk. Sa me thoddulm vad tho, ta nu drok. To sa ta hovvam. Novhad drok so, hovvam. Sa vad.",
+   "en": "The ford. When he's late, don't leave. You wait for him. If the dusk goes, wait. He does come.",
+   "parts": [
+    {
+     "v": "La storthalk.",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "Sa me thoddulm vad tho, ta nu drok. To sa ta hovvam. Novhad drok so, hovvam.",
+     "pace": 0.85,
+     "gap": 500
+    },
+    {
+     "v": "Sa vad.",
+     "pace": 0.82,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Younger sister",
+   "voice": "airy",
+   "v": "To ve nu...",
+   "en": "You didn't...",
+   "parts": [
+    {
+     "v": "To ve nu...",
+     "pace": 0.82,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Elder sister",
+   "voice": "glassy",
+   "v": "Da ve' lunavvorm ta gath. Sa la tekis dur. La storthalk te gu glersh. Se, lothummon thu dur! Ta toddan!",
+   "en": "Take my shawl. It's on the peg. It's cold at the ford. And there's more washing! Fold!",
+   "parts": [
+    {
+     "v": "Da ve' lunavvorm ta gath. Sa la tekis dur. La storthalk te gu glersh.",
+     "pace": 1.0,
+     "gap": 250
+    },
+    {
+     "v": "Se, lothummon thu dur! Ta toddan!",
+     "pace": 1.1,
+     "gap": 500
+    }
+   ]
+  }
+ ]
+}

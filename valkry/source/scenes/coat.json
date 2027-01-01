@@ -1,0 +1,435 @@
+{
+ "id": "coat",
+ "title": "A coat, seven coins",
+ "setting": "A cold morning. A woman is selling coats, and a man back from the wall stops in front of the small ones.",
+ "place": "market",
+ "partner": {
+  "name": "Seller",
+  "label": "the seller",
+  "voice": "glassy",
+  "brief": "A coat seller in her sixties who has stood at the same pitch in all weathers. She lies cheerfully about who did the sewing and never about the size. She haggles for the pleasure of it, calls everybody friend, and notices what people do with their hands when they describe someone. She has just sold a man a coat for a daughter he has not seen in three years. She will not say she was moved; she will tell you the price of buttons. A stranger has stopped at her stall, and she has already decided what they need."
+ },
+ "lines": [
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Hamuvvarm, hamuvvarm! Te summorm lo hamuvvarm! Te matisk lo hamuvvarm! Tovh, ta vad. Ta huddon, ta huddon.",
+   "en": "Coats, coats! Warm coats, cheap coats! Come here, friend. Feel that. Go on, feel it.",
+   "parts": [
+    {
+     "v": "Hamuvvarm, hamuvvarm! Te summorm lo hamuvvarm! Te matisk lo hamuvvarm!",
+     "pace": 1.1,
+     "gap": 0
+    },
+    {
+     "v": "Tovh, ta vad. Ta huddon, ta huddon.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ha hanth te ke gu sikat ka? Ne kho hanth. Te mimit lo hamuvvarm.",
+   "en": "How much is this one? Not that. The little coat.",
+   "parts": [
+    {
+     "v": "Ha hanth te ke gu sikat ka?",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "Ne kho hanth. Te mimit lo hamuvvarm.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Norr sikat! La thunnon lumovvalm dur se, da ve' ommal sa ve tisilak. Me da sa du lekh!",
+   "en": "Seven coins! There's fur on the inside, and my mother did the sewing. With her own hands!",
+   "parts": [
+    {
+     "v": "Norr sikat! La thunnon lumovvalm dur se, da ve' ommal sa ve tisilak. Me da sa du lekh!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Norr ka? Te mimit lo hamuvvarm ka? Lavvam la ha nu gu dur! Ve' vor sho thend.",
+   "en": "Seven? For the little one? There's hardly any cloth in it! I'll give you four.",
+   "parts": [
+    {
+     "v": "Norr ka? Te mimit lo hamuvvarm ka? Lavvam la ha nu gu dur!",
+     "pace": 1.0,
+     "gap": 300
+    },
+    {
+     "v": "Ve' vor sho thend.",
+     "pace": 0.95,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Vor ka? Ge vor, du tidist, tovh. Hamuvvarm thu te norr.",
+   "en": "Four? Four's for the buttons, friend. The coat's still seven.",
+   "parts": [
+    {
+     "v": "Vor ka? Ge vor, du tidist, tovh. Hamuvvarm thu te norr.",
+     "pace": 1.1,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Kesh. Se, du tomavvorm te gu stunsh. Ta velit.",
+   "en": "Five. And the sleeves are short. Look at them.",
+   "parts": [
+    {
+     "v": "Kesh. Se, du tomavvorm te gu stunsh. Ta velit.",
+     "pace": 0.95,
+     "gap": 350
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Du tomavvorm nu te stunsh! Da to du khaln te gu solannan. Ke kar sa sho hannulm ka? To ka?",
+   "en": "The sleeves aren't short! Your arms are long. Who's going to wear it? You?",
+   "parts": [
+    {
+     "v": "Du tomavvorm nu te stunsh! Da to du khaln te gu solannan.",
+     "pace": 1.05,
+     "gap": 200
+    },
+    {
+     "v": "Ke kar sa sho hannulm ka? To ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ne, ne. Da ve' sannul.",
+   "en": "No, no. My daughter.",
+   "parts": [
+    {
+     "v": "Ne, ne. Da ve' sannul.",
+     "pace": 0.92,
+     "gap": 450
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Eth, da to sannul! Da sa lethrond te ke gu ka?",
+   "en": "Ah, your daughter! How tall is she?",
+   "parts": [
+    {
+     "v": "Eth, da to sannul! Da sa lethrond te ke gu ka?",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "La ha, ko. La da ve' lomman, ko.",
+   "en": "Up to here, I suppose. Up to my hip, I suppose.",
+   "parts": [
+    {
+     "v": "La ha, ko.",
+     "pace": 0.85,
+     "gap": 1000
+    },
+    {
+     "v": "La da ve' lomman, ko.",
+     "pace": 0.85,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Ko ka? To da to sannul nu velit ka?",
+   "en": "You suppose? Don't you see your own daughter?",
+   "parts": [
+    {
+     "v": "Ko ka?",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "To da to sannul nu velit ka?",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ve' la skalth tesh thern ve dur. Kesh sikat, ve' ve telik.",
+   "en": "I've been on the wall for three years. Five coins, I said.",
+   "parts": [
+    {
+     "v": "Ve' la skalth tesh thern ve dur.",
+     "pace": 0.9,
+     "gap": 800
+    },
+    {
+     "v": "Kesh sikat, ve' ve telik.",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Tesh thern. Tovh, tullam nu hovvam. Sa todrend. Da to lekh ta klonth.",
+   "en": "Three years. Friend, children don't wait. They grow. Lift your hand.",
+   "parts": [
+    {
+     "v": "Tesh thern.",
+     "pace": 0.85,
+     "gap": 900
+    },
+    {
+     "v": "Tovh, tullam nu hovvam. Sa todrend.",
+     "pace": 0.92,
+     "gap": 500
+    },
+    {
+     "v": "Da to lekh ta klonth.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Ka?",
+   "en": "What?",
+   "parts": [
+    {
+     "v": "Ka?",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Da to lekh. Su da to lomman ta klonth, vha kalsh. Ta klonth, ta klonth.",
+   "en": "Your hand. Up from your hip, higher. Lift it, lift it.",
+   "parts": [
+    {
+     "v": "Da to lekh. Su da to lomman ta klonth, vha kalsh. Ta klonth, ta klonth.",
+     "pace": 0.98,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "La ha ka?",
+   "en": "Here?",
+   "parts": [
+    {
+     "v": "La ha ka?",
+     "pace": 0.85,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Thu.",
+   "en": "More.",
+   "parts": [
+    {
+     "v": "Thu.",
+     "pace": 0.95,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "La ha ka? La da ve' mathrond ka? Ne. Ne, sa te mimit. Ve' ve satrend tho, sa la da ve' dovaddal ve nold.",
+   "en": "Here? Up to my chest? No. No, she's little. When I left, she was sitting on my shoulders.",
+   "parts": [
+    {
+     "v": "La ha ka? La da ve' mathrond ka?",
+     "pace": 0.82,
+     "gap": 1000
+    },
+    {
+     "v": "Ne. Ne, sa te mimit. Ve' ve satrend tho, sa la da ve' dovaddal ve nold.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Ve' krev. So, ne ha hamuvvarm. Kho hanth ta velit, te velanit lo hanth.",
+   "en": "I know. So, not this coat. Look at that one, the green one.",
+   "parts": [
+    {
+     "v": "Ve' krev.",
+     "pace": 0.85,
+     "gap": 700
+    },
+    {
+     "v": "So, ne ha hamuvvarm. Kho hanth ta velit, te velanit lo hanth.",
+     "pace": 0.98,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Kho hanth te gu gu dund! Dav tullam la sa ga nold!",
+   "en": "That one's far too big! You could sit two children in it!",
+   "parts": [
+    {
+     "v": "Kho hanth te gu gu dund! Dav tullam la sa ga nold!",
+     "pace": 1.05,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Sa sho todrend. Sa te dekh sikat khe, rasit ge to, kesh. To ve telik: kesh.",
+   "en": "She'll grow into it. It's ten coins, but only for you, five. You said five.",
+   "parts": [
+    {
+     "v": "Sa sho todrend. Sa te dekh sikat khe, rasit ge to, kesh. To ve telik: kesh.",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Norr.",
+   "en": "Seven.",
+   "parts": [
+    {
+     "v": "Norr.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Kesh!",
+   "en": "Five!",
+   "parts": [
+    {
+     "v": "Kesh!",
+     "pace": 1.08,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Doth! Da to ommal sa ve tisilak! Me da sa du lekh!",
+   "en": "Eight! Your mother did the sewing! With her own hands!",
+   "parts": [
+    {
+     "v": "Doth! Da to ommal sa ve tisilak! Me da sa du lekh!",
+     "pace": 1.0,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Da ve' ommal... hu, hu, hu. Da ve' ommal rinisk nusketh ve velit. Sav. Sav, ta gath se, ta drok, dommol na vad!",
+   "en": "My mother... ha, ha! My mother never saw a needle in her life. Six. Six, take it and go, there's rain coming!",
+   "parts": [
+    {
+     "v": "Da ve' ommal... hu, hu, hu. Da ve' ommal rinisk nusketh ve velit.",
+     "pace": 1.0,
+     "gap": 500
+    },
+    {
+     "v": "Sav. Sav, ta gath se, ta drok, dommol na vad!",
+     "pace": 1.02,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Sav. Sa ve' sho velithis ko ne.",
+   "en": "Six. She'll know me, I suppose. Won't she.",
+   "parts": [
+    {
+     "v": "Sav.",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "Sa ve' sho velithis ko ne.",
+     "pace": 0.82,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Seller",
+   "voice": "glassy",
+   "v": "Mev, hamuvvarm ta thend. Sa te glersh so, sa sa sho gath. La sul ta telik. Ne mev!",
+   "en": "First, give her the coat. If she's cold, she'll take it. Talk after that. Not before!",
+   "parts": [
+    {
+     "v": "Mev, hamuvvarm ta thend. Sa te glersh so, sa sa sho gath.",
+     "pace": 0.92,
+     "gap": 800
+    },
+    {
+     "v": "La sul ta telik. Ne mev!",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  }
+ ]
+}

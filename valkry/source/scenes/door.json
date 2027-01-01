@@ -1,0 +1,444 @@
+{
+ "id": "door",
+ "title": "Three hinges",
+ "setting": "An empty street and one shut house. A soldier has come to bring out the last person on it, an old woman who will not come.",
+ "place": "street",
+ "partner": {
+  "name": "Old woman",
+  "label": "the old woman",
+  "voice": "glassy",
+  "brief": "A woman past eighty who would not leave her house until a soldier agreed to take the door. When she was a girl a man told her one bag, ten nights, and you will be back; that was seventy years ago. The edge of the door is cut with the heights of her five children. She is now following a soldier to a ship, telling him how to hold his end. She respects a plain answer and nobody's orders. She counts better than he does and mentions it."
+ },
+ "lines": [
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Lurth, krend ta krelk mo! Ma skalnalk na ve drok. Rasit to la ha thu dur!",
+   "en": "Elder, please open the door! The whole street's gone. You're the only one still here!",
+   "parts": [
+    {
+     "v": "Lurth, krend ta krelk mo! Ma skalnalk na ve drok. Rasit to la ha thu dur!",
+     "pace": 1.05,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Krend nu glonsh. Ta glenth. To te gu dund, ne?",
+   "en": "It isn't locked. Push. You're big enough, aren't you?",
+   "parts": [
+    {
+     "v": "Krend nu glonsh. Ta glenth. To te gu dund, ne?",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ma kar vha skern na drok. En tollon ta gath, en hamuvvarm ta gath se, khu ve' ta vad.",
+   "en": "Everybody's going to the ships. Take one bag, take one coat, and come with me.",
+   "parts": [
+    {
+     "v": "Ma kar vha skern na drok. En tollon ta gath, en hamuvvarm ta gath se, khu ve' ta vad.",
+     "pace": 1.05,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Ne. Ta nold.",
+   "en": "No. Sit down.",
+   "parts": [
+    {
+     "v": "Ne. Ta nold.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Nhar la da dulannun hoskalsh dur! Ve' sa ve velit ho!",
+   "en": "The enemy's behind that hill! I've seen them!",
+   "parts": [
+    {
+     "v": "Nhar la da dulannun hoskalsh dur! Ve' sa ve velit ho!",
+     "pace": 1.08,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Se, ve' da skern katirit ve velit ho. Gu katirit. Ne.",
+   "en": "And I've seen the stairs on those ships. Lots of stairs. No.",
+   "parts": [
+    {
+     "v": "Se, ve' da skern katirit ve velit ho. Gu katirit. Ne.",
+     "pace": 0.92,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ve' to ga dorn.",
+   "en": "I can carry you.",
+   "parts": [
+    {
+     "v": "Ve' to ga dorn.",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Ve' nu te tollon.",
+   "en": "I'm not a sack.",
+   "parts": [
+    {
+     "v": "Ve' nu te tollon.",
+     "pace": 0.95,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Lurth, ha hanth te darithast!",
+   "en": "Elder, that's an order!",
+   "parts": [
+    {
+     "v": "Lurth, ha hanth te darithast!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Ge to, tha. Ve' ge da ve' moln nusketh ve havinist. Sa su to ve te gu lethrond.",
+   "en": "For you, yes. I never did as I was told for my husband, and he was taller than you.",
+   "parts": [
+    {
+     "v": "Ge to, tha. Ve' ge da ve' moln nusketh ve havinist. Sa su to ve te gu lethrond.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ke thar ka? Te hunnal. Rasit te hunnal! Dastond, kogrelk, tesh nologgan...",
+   "en": "Why? It's a house. It's only a house! A table, a stove, three chairs...",
+   "parts": [
+    {
+     "v": "Ke thar ka? Te hunnal. Rasit te hunnal! Dastond, kogrelk, tesh nologgan...",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Vor. Vor nologgan. Ta rinat krevgath. Ve' en hunnal na ve hesh. Ve' ve te selarit. En kar ve vad se, sa khu to ve telik. En tollon. Dekh noth. La sul to la ha sho thu dur. Ha hanth norr-dekh thern mev ve dur.",
+   "en": "Four. Four chairs. Learn to count. I've already left one house. I was a girl. Somebody came, and he talked like you. One bag, ten nights, and you'll be back here. That was seventy years ago.",
+   "parts": [
+    {
+     "v": "Vor.",
+     "pace": 0.95,
+     "gap": 200
+    },
+    {
+     "v": "Vor nologgan. Ta rinat krevgath.",
+     "pace": 0.92,
+     "gap": 700
+    },
+    {
+     "v": "Ve' en hunnal na ve hesh. Ve' ve te selarit. En kar ve vad se, sa khu to ve telik. En tollon. Dekh noth. La sul to la ha sho thu dur.",
+     "pace": 0.85,
+     "gap": 1100
+    },
+    {
+     "v": "Ha hanth norr-dekh thern mev ve dur.",
+     "pace": 0.85,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ve' ha hanth sho nu telik.",
+   "en": "I won't say that.",
+   "parts": [
+    {
+     "v": "Ve' ha hanth sho nu telik.",
+     "pace": 0.85,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Ke hanth ka?",
+   "en": "What?",
+   "parts": [
+    {
+     "v": "Ke hanth ka?",
+     "pace": 0.9,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Dekh noth. To la ha sho nu thu dur, lurth. Nusketh. Hunnal sho tothrensh.",
+   "en": "Ten nights. You won't be back here, elder. Not ever. The house will burn.",
+   "parts": [
+    {
+     "v": "Dekh noth.",
+     "pace": 0.85,
+     "gap": 500
+    },
+    {
+     "v": "To la ha sho nu thu dur, lurth. Nusketh. Hunnal sho tothrensh.",
+     "pace": 0.85,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Eth. Na khem en kar me hannorm telik.",
+   "en": "Well. Now somebody's being honest.",
+   "parts": [
+    {
+     "v": "Eth.",
+     "pace": 0.85,
+     "gap": 1300
+    },
+    {
+     "v": "Na khem en kar me hannorm telik.",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "So, to sho vad ka?",
+   "en": "So you'll come?",
+   "parts": [
+    {
+     "v": "So, to sho vad ka?",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Ne.",
+   "en": "No.",
+   "parts": [
+    {
+     "v": "Ne.",
+     "pace": 0.98,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "So, ke hanth nestalth ka? Lirisk ka? Somtark ka? Kogrelk ka? Ta telik. Ve' sa sho dorn. Ma hanth sho dorn!",
+   "en": "What do you need, then? The lamp? The bed? The stove? Say it. I'll carry it. I'll carry anything!",
+   "parts": [
+    {
+     "v": "So, ke hanth nestalth ka? Lirisk ka? Somtark ka? Kogrelk ka? Ta telik. Ve' sa sho dorn. Ma hanth sho dorn!",
+     "pace": 0.98,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Krend.",
+   "en": "The door.",
+   "parts": [
+    {
+     "v": "Krend.",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ke krend ka?",
+   "en": "What door?",
+   "parts": [
+    {
+     "v": "Ke krend ka?",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Ve khem to ha krend ve glenth. Da sa herk ta velit. Ne, la doskund. Ta gogrensh.",
+   "en": "The one you pushed just now. Look at the edge of it. No, lower. Get down.",
+   "parts": [
+    {
+     "v": "Ve khem to ha krend ve glenth. Da sa herk ta velit. Ne, la doskund. Ta gogrensh.",
+     "pace": 0.9,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "La ha selk dur. Gu selk.",
+   "en": "There are marks here. Lots of marks.",
+   "parts": [
+    {
+     "v": "La ha selk dur. Gu selk.",
+     "pace": 0.82,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Kesh tullam. Ma thern en selk ve skelsh. La ha ta velit. Sulmun. Sa mev vha da ve' nokrark ve tustanth se, la sul vha da ve' stulth ve tustanth.",
+   "en": "Five children. Every year, one mark cut. Look here. The youngest. First he came up to my knee, and then he came up to my head.",
+   "parts": [
+    {
+     "v": "Kesh tullam. Ma thern en selk ve skelsh.",
+     "pace": 0.88,
+     "gap": 500
+    },
+    {
+     "v": "La ha ta velit. Sulmun. Sa mev vha da ve' nokrark ve tustanth se, la sul vha da ve' stulth ve tustanth.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Na khem sa te ke gu lethrond ka?",
+   "en": "And how tall is he now?",
+   "parts": [
+    {
+     "v": "Na khem sa te ke gu lethrond ka?",
+     "pace": 0.85,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Sa la krend stulth densh. Ma arinak.",
+   "en": "He hits his head on the door. Every time.",
+   "parts": [
+    {
+     "v": "Sa la krend stulth densh. Ma arinak.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Tesh nogrelsh.",
+   "en": "Three hinges.",
+   "parts": [
+    {
+     "v": "Tesh nogrelsh.",
+     "pace": 0.92,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Vor.",
+   "en": "Four.",
+   "parts": [
+    {
+     "v": "Vor.",
+     "pace": 0.95,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Vor. La to tinitiskrel dur ka? Se, la skern ve' ke hanth sho telik ka? Ve' sho telik: ha hanth te da ve' ommal.",
+   "en": "Four. Have you got a screwdriver? And what do I tell them at the ship? I'll say: this is my mother.",
+   "parts": [
+    {
+     "v": "Vor. La to tinitiskrel dur ka?",
+     "pace": 1.0,
+     "gap": 500
+    },
+    {
+     "v": "Se, la skern ve' ke hanth sho telik ka? Ve' sho telik: ha hanth te da ve' ommal.",
+     "pace": 0.95,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Hu, hu. Da sa doskund ta sevh. Me dav lekh! Da to ommal ta nu sagrulsh!",
+   "en": "Ha. Hold the bottom end. With both hands! Don't drag your mother along the ground!",
+   "parts": [
+    {
+     "v": "Hu, hu. Da sa doskund ta sevh.",
+     "pace": 1.0,
+     "gap": 400
+    },
+    {
+     "v": "Me dav lekh! Da to ommal ta nu sagrulsh!",
+     "pace": 1.05,
+     "gap": 400
+    }
+   ]
+  }
+ ]
+}

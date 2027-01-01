@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valkry Spoken Aloud</title>
+<meta name="claude:search" content="A pronunciation reference for Valkry, an invented language, holding 119 words and phrases that can be heard spoken aloud. Each entry gives the spelling, an IPA transcription, the meaning, the roots the word is built from, and the respelling fed to the browser's speech synthesiser, with a speak button, a speed control and a drill that lifts the final syllable so the stress can be heard. Entries can be searched and filtered by category or register. A conlang lexicon and phrasebook, in the manner of a field guide to a fictional tongue.">
+<style>
+:root{
+  --bg:#f4f1ec;
+  --panel:#fffdfa;
+  --panel-2:#efeae1;
+  --ink:#1d1a16;
+  --ink-soft:#56504a;
+  --ink-faint:#8a827a;
+  --rule:#ddd6cb;
+  --accent:#8c2f22;
+  --accent-soft:#f0ded9;
+  --sacred:#6a4a9c;
+  --sacred-soft:#eee6f7;
+  --warn:#8a5a00;
+  --warn-soft:#f7ecd4;
+  --btn:#1d1a16;
+  --btn-ink:#fffdfa;
+  --focus:#8c2f22;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#15130f;
+    --panel:#1e1b17;
+    --panel-2:#262220;
+    --ink:#ece6dd;
+    --ink-soft:#b3aaa0;
+    --ink-faint:#8b817a;
+    --rule:#36302a;
+    --accent:#e0705c;
+    --accent-soft:#3a211c;
+    --sacred:#b89ce8;
+    --sacred-soft:#2a2238;
+    --warn:#e2b25c;
+    --warn-soft:#352b17;
+    --btn:#ece6dd;
+    --btn-ink:#15130f;
+    --focus:#e0705c;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.55 ui-serif,Georgia,"Times New Roman",serif;
+  padding:0 0 4rem;
+}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1rem}
+header{padding:2.2rem 0 1rem}
+h1{font-size:1.9rem;line-height:1.15;margin:0 0 .35rem;letter-spacing:.01em}
+.sub{color:var(--ink-soft);margin:0 0 1.2rem;font-size:1rem}
+.note{
+  background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--accent);
+  padding:.85rem 1rem;border-radius:4px;margin:0 0 1rem;color:var(--ink-soft);font-size:.92rem
+}
+.note strong{color:var(--ink)}
+.controls{
+  position:sticky;top:0;z-index:10;background:var(--bg);
+  padding:.75rem 0 .6rem;border-bottom:1px solid var(--rule);margin-bottom:1.2rem
+}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.row+.row{margin-top:.5rem}
+input[type=search],select{
+  font:inherit;font-size:.95rem;color:var(--ink);background:var(--panel);
+  border:1px solid var(--rule);border-radius:4px;padding:.5rem .6rem;min-width:0
+}
+input[type=search]{flex:1 1 12rem}
+select{flex:0 1 auto;max-width:100%}
+label.rate{display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--ink-soft);flex:1 1 14rem}
+input[type=range]{flex:1;accent-color:var(--accent);min-width:7rem}
+.toggle{display:flex;align-items:center;gap:.4rem;font-size:.85rem;color:var(--ink-soft)}
+.count{font-size:.82rem;color:var(--ink-faint);margin-top:.5rem}
+h2{
+  font-size:1.12rem;margin:2rem 0 .2rem;padding-bottom:.3rem;border-bottom:1px solid var(--rule);
+  letter-spacing:.02em
+}
+h2 .n{font-size:.78rem;color:var(--ink-faint);font-weight:400;letter-spacing:0}
+.capnote{font-size:.85rem;color:var(--ink-faint);margin:.35rem 0 .7rem}
+ul.list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+li.e{
+  background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:.7rem .8rem
+}
+li.e.sacred{border-left:3px solid var(--sacred)}
+.top{display:flex;gap:.6rem;align-items:flex-start;justify-content:space-between}
+.word{font-size:1.18rem;font-weight:600;letter-spacing:.01em;margin:0 0 .12rem}
+.word.phrase{font-size:1.05rem}
+.ipa{font-family:var(--mono);font-size:.9rem;color:var(--accent);word-break:break-word}
+.mean{margin:.35rem 0 0;color:var(--ink);font-size:.95rem}
+.meta{margin:.4rem 0 0;font-size:.82rem;color:var(--ink-soft);display:grid;gap:.15rem}
+.meta b{font-weight:600;color:var(--ink-faint);font-variant:all-small-caps;letter-spacing:.06em}
+.fed{font-family:var(--mono);background:var(--panel-2);padding:.05rem .3rem;border-radius:3px}
+.tags{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.45rem}
+.tag{
+  font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;padding:.16rem .4rem;border-radius:3px;
+  background:var(--panel-2);color:var(--ink-soft);border:1px solid var(--rule)
+}
+.tag.r-sacred{background:var(--sacred-soft);color:var(--sacred);border-color:transparent}
+.tag.r-high{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.flag{
+  margin-top:.45rem;font-size:.82rem;background:var(--warn-soft);color:var(--warn);
+  border-radius:4px;padding:.4rem .55rem
+}
+.flag b{font-variant:all-small-caps;letter-spacing:.06em}
+button.say{
+  flex:0 0 auto;font:inherit;font-size:.85rem;background:var(--btn);color:var(--btn-ink);
+  border:0;border-radius:999px;padding:.45rem .85rem;cursor:pointer;min-width:4.6rem;
+  min-height:2.4rem;-webkit-tap-highlight-color:transparent
+}
+button.say:active{transform:translateY(1px)}
+button.say.on{background:var(--accent);color:#fff}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.empty{color:var(--ink-faint);padding:2rem 0;text-align:center}
+footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1.2rem;color:var(--ink-soft);font-size:.9rem}
+footer h3{font-size:1rem;margin:1.4rem 0 .4rem;color:var(--ink)}
+footer ul{padding-left:1.1rem;margin:.3rem 0}
+footer li{margin:.3rem 0}
+footer code{font-family:var(--mono);font-size:.85em;background:var(--panel-2);padding:.05rem .3rem;border-radius:3px}
+@media (max-width:480px){
+  h1{font-size:1.55rem}
+  .top{flex-direction:column}
+  button.say{align-self:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Valkry Spoken Aloud</h1>
+  <p class="sub">Every Valkry word in the bible, with a pronunciation you can hear.</p>
+
+  <p class="note"><strong>This is a browser text-to-speech approximation, not a recording of Valkry.</strong>
+  No synthetic voice speaks the language. Each entry is fed to an English voice through a respelling
+  chosen to land as near the real sound as that voice can get. <strong>Where the respelling and the IPA
+  disagree, the IPA is the authority.</strong> Three things no English voice will do: the <em>kh</em> rasp
+  (it will say a plain k), the glottal stop in <em>ve&rsquo;</em> and <em>du&rsquo;</em>, and the final-syllable
+  stress that is the signature of the language. Slow it down and use the stress drill to hear where the
+  beat belongs.</p>
+
+  <p class="note">Register is shown only where the bible states it. The bible names a high Valkar-descended
+  layer, an absorbed common substrate, and a thin sacred register, but it sorts almost no individual word
+  into them. Those words are marked <em>not assigned</em> rather than guessed at.</p>
+</header>
+
+<div class="controls">
+  <div class="row">
+    <input type="search" id="q" placeholder="Search word, meaning, root&hellip;" aria-label="Search">
+    <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
+    <select id="reg" aria-label="Filter by register">
+      <option value="">All registers</option>
+      <option value="sacred">Sacred</option>
+      <option value="high">High (Valkar-descended)</option>
+      <option value="plain">Plain / everyday</option>
+      <option value="none">Not assigned</option>
+    </select>
+  </div>
+  <div class="row">
+    <label class="rate">Speed <input type="range" id="rate" min="0.3" max="1.1" step="0.05" value="0.75"><span id="rateval" class="fed">0.75&times;</span></label>
+    <label class="toggle"><input type="checkbox" id="drill"> Stress drill (final syllable lifted)</label>
+  </div>
+  <div class="count" id="count"></div>
+</div>
+
+<main id="out"></main>
+
+<footer>
+  <h3>Where the pronunciation had to be read rather than looked up</h3>
+  <p>The Sound thread gives the consonants <em>k, kh, t, th, v, r, l, s, sh, d, g, n, m</em>, a glottal stop
+  written with an apostrophe, five short flat vowels <em>a e i o u</em>, closed syllables, and final stress.
+  Everything below is a letter or a sequence the written language uses but that inventory does not cover.
+  These are readings, marked on the entries themselves.</p>
+  <ul>
+    <li><code>th</code> is listed as a consonant but never described. Read here as the <em>th</em> of <em>thin</em>, not an aspirated t.</li>
+    <li><code>r</code> is not described. Read as a trill. An English voice will give an approximant instead.</li>
+    <li><code>g</code> is not described. Read hard, as in <em>gan</em>.</li>
+    <li>The vowel qualities are given only as short and flat. Read as /a &#603; &#618; &#596; &#650;/.</li>
+    <li><code>ae</code> in <em>vael, Vaelthuun, Vaelkar, Vaeltharn, Vaeleth</em> is a digraph for one short vowel, since diphthongs are forbidden. Read as /&aelig;/ &mdash; the vowel of <em>pal</em>, not of <em>pale</em>.</li>
+    <li><code>uu</code> in <em>-thuun, Korvuun, Marthuun</em> must be short, because no long vowel exists outside the holy name. Read as the same short /&#650;/ as single u. The holy name is the one place the doubled letter sings.</li>
+    <li><code>h</code> in <em>huln, Halven, Halvethun</em> is not in the inventory. Read as plain /h/, on the grounds that the rasp is always written <em>kh</em>.</li>
+    <li><code>nh</code> in <em>nhar</em> is not in the inventory. Read as a voiceless n, /n&#805;ar/.</li>
+    <li><code>vh</code> in <em>vhen, Drevhar, Sevhar</em> is not in the inventory. Read as /v/ word-initially, and as /v/ + /h/ across the seam in <em>Sevhar</em>.</li>
+    <li><code>rr</code> in <em>norr, Therrad</em> is not in the inventory. Read as a longer trill, with no change in the vowel.</li>
+    <li><code>ai</code> in <em>Ossarai-Vhen</em> is a glide, which Valkry forbids. Only <em>vhen</em> is Valkry; the first element is a borrowed name and is read as it looks.</li>
+    <li>Compounds written with a hyphen (<em>Marthar-thuun, Kharvurn-en, Soren-en, Lan-kar</em>) take one stress, on the final syllable of the whole word, with a lesser beat on the end of each earlier element.</li>
+  </ul>
+
+  <h3>Places the written lexicon argues with its own sound laws</h3>
+  <ul>
+    <li><em>dro</em> (to go) is a content word that ends on a vowel, which rule 1 forbids. <em>sho</em> and <em>na</em> are particles and are allowed to; <em>dro</em> is a verb.</li>
+    <li><em>Valkry</em> and <em>Lan-kary</em> both end on a vowel, and both are names of the language&rsquo;s own things.</li>
+    <li>The question particle <em>ka</em> sits after the verb and ends on a vowel, so a question cannot land on the hard stressed beat the Sound thread calls the signature of the language.</li>
+    <li>The Fall inscriptions read <em>DU VAEL, DU VESH</em> and <em>DU DREN, DU SEVH</em> and gloss <em>du</em> as &ldquo;we are&rdquo;. Everywhere else <em>du</em> is the plural particle and <em>du&rsquo;</em>, with the glottal stop, is &ldquo;we&rdquo;.</li>
+    <li><em>sevh</em> (&ldquo;the kept&rdquo;) appears only in that inscription and is in no lexicon thread.</li>
+    <li><em>sev-</em> carries the sense of watch all through the rank ladder, but the verb for watch is <em>vesh</em> and <em>sev</em> is in no lexicon thread either.</li>
+    <li><em>Sevhar</em> names both the ruling council of four and the Marthar&rsquo;s discipline-resync pulse. One spelling, two unrelated things.</li>
+    <li><em>Halvethun</em> carries the lordship ending with one u where every other rank spells it <em>-thuun</em>.</li>
+    <li><em>-thuun</em> is the lordship ending, and the holy name <em>Vaelthuun</em> ends in it &mdash; so the one sound in the language permitted to sing is also a piece of ordinary rank vocabulary.</li>
+  </ul>
+</footer>
+
+</div>
+
+<script>
+var DATA = [
+{id:"roots", name:"Lexicon \u2014 Core Nouns & Roots", note:"From the Valkry entry, Lexicon \u2014 Core Nouns / Roots.", items:[
+ {v:"kar", ipa:"/\u02c8kar/", re:"kahr", m:"soldier; one.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"khar", ipa:"/\u02c8xar/", re:"khahr", m:"kin, host, a people (collective).", src:"Valkry \u2014 Lexicon: Core Nouns / Roots", u:"The kh is the rasp of loch. The voice will give you a plain k; the IPA holds."},
+ {v:"vael", ipa:"/\u02c8v\u00e6l/", re:"val", m:"the Quiet; sacred silence; the state the Choir cannot enter.", r:"high", roots:"Takes the old genitive -eth, which attaches only to ancient high words.", src:"Valkry \u2014 Lexicon; Grammar", u:"ae read as one short vowel, /\u00e6/, since the language forbids diphthongs."},
+ {v:"nhar", ipa:"/\u02c8n\u0325ar/", re:"nhahr", m:"the enemy; the Choir \u2014 so absolute it became their proper name.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots", u:"nh is not in the consonant inventory. Read as a voiceless n."},
+ {v:"dren", ipa:"/\u02c8dr\u025bn/", re:"drehn", m:"the dead; a corpse.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"ordren", ipa:"/\u0254r\u02c8dr\u025bn/", re:"awr-drehn", m:"the risen tainted dead \u2014 the dead the Quiet did not take.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"vol", ipa:"/\u02c8v\u0254l/", re:"vawl", m:"voice; song \u2014 the enemy's weapon.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"marth", ipa:"/\u02c8mar\u03b8/", re:"mahrth", m:"the line; the battle-line; rank.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"thar", ipa:"/\u02c8\u03b8ar/", re:"thahr", m:"held ground; fortress.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"Marthar", ipa:"/mar\u02c8\u03b8ar/", re:"mahr-thahr", m:"the line-fortress \u2014 proper name for a great wall, as at Nomai. Also the name of the military order.", roots:"marth (the line) + thar (held ground), the bible's own example of how compounds are built.", src:"Valkry \u2014 Lexicon; Rules for Coining New Words"},
+ {v:"huln", ipa:"/\u02c8h\u028aln/", re:"hooln", m:"the empty; the Hollow \u2014 the augmented elite, hollowed so the Nhar find nothing to take.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots", u:"h is not in the stated consonant inventory. Read as plain /h/, since the rasp is always written kh."},
+ {v:"gan", ipa:"/\u02c8\u0261an/", re:"gahn", m:"blood; and the verb to swear.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"eth", ipa:"/\u02c8\u025b\u03b8/", re:"ehth", m:"breath; the held breath.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"tor", ipa:"/\u02c8t\u0254r/", re:"tawr", m:"a dug pit; a grave.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"noth", ipa:"/\u02c8n\u0254\u03b8/", re:"nawth", m:"night.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"vurn", ipa:"/\u02c8v\u028arn/", re:"voorn", m:"dark; darkness.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots"},
+ {v:"Nothkhar", ipa:"/n\u0254\u03b8\u02c8xar/", re:"nawth-khahr", m:"the night-kin \u2014 what the Kharvurn call their sailors on long deep-sector tours. Informal, affectionate, grave.", roots:"noth (night) + khar (kin, host).", src:"Valkry \u2014 Lexicon; Kharvurn \u2014 Visual Identity, Culture & Life Aboard"},
+ {v:"Dukhar", ipa:"/d\u028a\u02c8xar/", re:"doo-khahr", m:"the peoples \u2014 the Velakhar's elected senate at Soren-en.", r:"plain", roots:"du (plural particle) + khar (kin, host, a people).", src:"Valkry \u2014 Lexicon; the Dukhar \u2014 Overview", note:"The bible marks this one plain and everyday in register, the way 'the Commons' is plain."},
+ {v:"vhen", ipa:"/\u02c8v\u025bn/", re:"vehn", m:"a world; an inhabited, settled world.", src:"Valkry \u2014 Lexicon: Core Nouns / Roots", u:"vh is not in the consonant inventory. Read as plain /v/."}
+]},
+
+{id:"verbs", name:"Lexicon \u2014 Verbs", note:"Verbs come last in the sentence, so these are the words a Valkry line lands on.", items:[
+ {v:"korth", ipa:"/\u02c8k\u0254r\u03b8/", re:"kawrth", m:"to burn; the pyre-rite (the korth).", src:"Valkry \u2014 Lexicon: Verbs"},
+ {v:"sekh", ipa:"/\u02c8s\u025bx/", re:"sekh", m:"to silence \u2014 to put down the risen dead.", src:"Valkry \u2014 Lexicon: Verbs", u:"Ends on the kh rasp, which an English voice renders as k."},
+ {v:"drath", ipa:"/\u02c8dra\u03b8/", re:"drahth", m:"to break \u2014 to lose the Quiet; to panic.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {v:"vesh", ipa:"/\u02c8v\u025b\u0283/", re:"vesh", m:"to keep watch; to guard; to stand.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {v:"gan", ipa:"/\u02c8\u0261an/", re:"gahn", m:"to swear a blood-oath. The same word as the noun blood.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {v:"vad", ipa:"/\u02c8vad/", re:"vahd", m:"to come.", src:"Valkry \u2014 Lexicon: Verbs"},
+ {v:"dro", ipa:"/\u02c8dr\u0254/", re:"draw", m:"to go.", src:"Valkry \u2014 Lexicon: Verbs", w:"A content word ending on a vowel, which the coining rules forbid. Only particles and pronoun-clitics may do that."},
+ {v:"skar", ipa:"/\u02c8skar/", re:"skahr", m:"to stop.", src:"Valkry \u2014 Lexicon: Verbs"}
+]},
+
+{id:"part", name:"Particles", note:"The grammar is carried by small particles placed before the word they affect \u2014 except the question marker, which comes last. They are unstressed and lean on the word beside them, and they are allowed to end on a vowel.", items:[
+ {v:"du", ipa:"/d\u028a/", re:"doo", m:"plural. kar (a soldier) \u2192 du kar (soldiers).", src:"Valkry \u2014 Grammar; Particles"},
+ {v:"ve", ipa:"/v\u025b/", re:"veh", m:"past tense, before the verb. ve korth = burned.", src:"Valkry \u2014 Grammar; Particles"},
+ {v:"na", ipa:"/na/", re:"nah", m:"now, ongoing. na korth = burning.", src:"Valkry \u2014 Grammar; Particles"},
+ {v:"sho", ipa:"/\u0283\u0254/", re:"shaw", m:"future, not-yet. sho korth = will burn.", src:"Valkry \u2014 Grammar; Particles"},
+ {v:"nu", ipa:"/n\u028a/", re:"noo", m:"negation, before the verb. nu korth = does not, will not burn.", src:"Valkry \u2014 Grammar; Particles"},
+ {v:"ka", ipa:"/ka/", re:"kah", m:"question, at the very end, after the verb.", src:"Valkry \u2014 Grammar; Particles", w:"The one particle that comes last, so a question ends on an unstressed vowel rather than the hard final beat."},
+ {v:"-eth", ipa:"/\u025b\u03b8/", re:"ehth", m:"of, belonging to \u2014 the old genitive carried down from House Valkar. Attaches only to ancient high words. Vael \u2192 Vaeleth.", r:"high", src:"Valkry \u2014 Grammar: High-Register Ending"}
+]},
+
+{id:"num", name:"Numbers", note:"The starter set, one to ten.", items:[
+ {v:"en", ipa:"/\u02c8\u025bn/", re:"ehn", m:"one.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {v:"dav", ipa:"/\u02c8dav/", re:"dahv", m:"two.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {v:"tesh", ipa:"/\u02c8t\u025b\u0283/", re:"tesh", m:"three.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {v:"vor", ipa:"/\u02c8v\u0254r/", re:"vawr", m:"four.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {v:"kesh", ipa:"/\u02c8k\u025b\u0283/", re:"kesh", m:"five.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {v:"sav", ipa:"/\u02c8sav/", re:"sahv", m:"six.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {v:"norr", ipa:"/\u02c8n\u0254r\u02d0/", re:"nawr", m:"seven.", src:"Valkry \u2014 Particles, Numbers, Set Phrases", u:"rr is not in the consonant inventory. Read as a longer trill on the same short vowel."},
+ {v:"doth", ipa:"/\u02c8d\u0254\u03b8/", re:"dawth", m:"eight.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {v:"lan", ipa:"/\u02c8lan/", re:"lahn", m:"nine.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"},
+ {v:"dekh", ipa:"/\u02c8d\u025bx/", re:"dekh", m:"ten.", src:"Valkry \u2014 Particles, Numbers, Set Phrases"}
+]},
+
+{id:"pron", name:"Pronouns", note:"Clitics. They may end on a vowel, and two of them carry the glottal stop \u2014 the voice catching and stopping \u2014 which no synthetic voice will give you.", items:[
+ {v:"ve\u2019", ipa:"/v\u025b\u0294/", re:"veh", m:"I, me.", src:"Valkry \u2014 Pronouns", u:"The apostrophe is a glottal stop. It is what separates ve\u2019 (I) from ve (past). The synthesiser drops it."},
+ {v:"du\u2019", ipa:"/d\u028a\u0294/", re:"doo", m:"we, us.", src:"Valkry \u2014 Pronouns", u:"The glottal stop separates du\u2019 (we) from du (plural particle). The synthesiser drops it."},
+ {v:"to", ipa:"/t\u0254/", re:"taw", m:"you.", src:"Valkry \u2014 Pronouns"},
+ {v:"sa", ipa:"/sa/", re:"sah", m:"he, she, it, they. Valkry does not gender the third person.", src:"Valkry \u2014 Pronouns"}
+]},
+
+{id:"sacred", name:"The Sacred Word", note:"The whole sound-system exists to stop the language singing. One word is exempt.", items:[
+ {v:"Vaelthuun", ipa:"/v\u00e6l\u02c8\u03b8u\u02d0n/", re:"val-thoon", m:"the Quiet Lord. The faith's holiest name, and the single word that carries a sustained sung vowel. Only the priesthood may speak it whole, and only in prayer.", r:"sacred", src:"Valkry \u2014 The Sacred Word", u:"This is the one entry the synthesiser cannot represent at all. It will give you a flat short vowel where the word's whole significance is that the vowel is held and sung. The IPA length mark is the word.", w:"To speak it whole without sanction is the heresy \u2014 a layman making melody of the holy name."},
+ {v:"Vael", ipa:"/\u02c8v\u00e6l/", re:"val", m:"the clipped form. Laymen and soldiers stop the holy name here, out of reverence and the instinct never to sing.", r:"sacred", src:"Valkry \u2014 The Sacred Word"},
+ {v:"Vaeleth", ipa:"/v\u00e6\u02c8l\u025b\u03b8/", re:"va-lehth", m:"of the Quiet. The high genitive on the oldest word in the language.", r:"high", roots:"vael (the Quiet) + -eth (of).", src:"Valkry \u2014 Grammar: High-Register Ending"}
+]},
+
+{id:"rank-m", name:"Ranks \u2014 the Marthar", note:"Nine tiers. The bible is explicit that the parts carry sense \u2014 sev- is the watch kept over soldiers, marth- is the line itself, kar is the one who stands in it, -thuun is lordship \u2014 but that the ladder does not sort by them. The words were kept for how they sound in the mouth, not for how they parse.", items:[
+ {v:"Veln", ipa:"/\u02c8v\u025bln/", re:"vehln", m:"recruit, the unblooded. In training, not yet assigned to a squad.", src:"Valkry \u2014 Ranks; Marthar \u2014 Ranks"},
+ {v:"Kar", ipa:"/\u02c8kar/", re:"kahr", m:"line soldier. Squad member, the bulk of the Marthar.", roots:"kar \u2014 the one who stands in the line.", src:"Valkry \u2014 Ranks; Marthar \u2014 Ranks"},
+ {v:"Drennar", ipa:"/dr\u025b\u02c8nar/", re:"dreh-nahr", m:"veteran squad member, five years or more at the front. Not a command rank \u2014 a survivorship recognition.", src:"Marthar \u2014 Ranks"},
+ {v:"Sevkar", ipa:"/s\u025bv\u02c8kar/", re:"sev-kahr", m:"squad sergeant. Addressed as Sev.", roots:"sev- (the watch) + kar (the one), given in the bible as literally watch-one.", src:"Valkry \u2014 Ranks; Marthar \u2014 Ranks"},
+ {v:"Sev", ipa:"/\u02c8s\u025bv/", re:"sev", m:"the address form for a Sevkar. Held, Sev is the cant form of Held, Sergeant.", src:"Valkry \u2014 Ranks"},
+ {v:"Marthuun", ipa:"/mar\u02c8\u03b8\u028an/", re:"mahr-thoon", m:"lieutenant, line-officer. Commands a platoon. The bottom of the officer tier.", roots:"marth- (the line) + -thuun (lordship), given in the bible as literally line-lord.", src:"Valkry \u2014 Ranks; Marthar \u2014 Ranks", u:"uu read short, since the sustained vowel belongs to Vaelthuun alone."},
+ {v:"Sevthuun", ipa:"/s\u025bv\u02c8\u03b8\u028an/", re:"sev-thoon", m:"captain. Commands a company. Addressed by the full title, never shortened to Sev.", roots:"sev- (the watch) + -thuun (lordship).", src:"Marthar \u2014 Ranks"},
+ {v:"Marthar-en", ipa:"/mar\u03b8ar\u02c8\u025bn/", re:"mahr-thahr-ehn", m:"battalion or regimental commander. Senior officer tier.", roots:"Marthar + en (one).", src:"Marthar \u2014 Ranks"},
+ {v:"Marthar-kar", ipa:"/mar\u03b8ar\u02c8kar/", re:"mahr-thahr-kahr", m:"field-general. Commands a sector force, one per major sector.", roots:"Marthar + kar.", src:"Marthar \u2014 Ranks"},
+ {v:"Marthar-thuun", ipa:"/mar\u03b8ar\u02c8\u03b8\u028an/", re:"mahr-thahr-thoon", m:"Lord of the Line. Head of the whole Marthar arm, the navy included. Single seat, and one of the four voices on the Sevhar.", roots:"Marthar + -thuun (lordship).", src:"Marthar \u2014 Ranks; the Sevhar \u2014 The Four Voices"}
+]},
+
+{id:"rank-k", name:"Ranks \u2014 the Kharvurn", note:"The fleet's nine tiers run parallel to the Marthar's, suffixed in -vurn. The address Sev is shared between Sevvurn and Sevkar, and Drennvurn preserves the order-wide meaning of veteran survivor.", items:[
+ {v:"Velnvurn", ipa:"/v\u025bln\u02c8v\u028arn/", re:"vehln-voorn", m:"seaman.", roots:"Veln + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {v:"Karvurn", ipa:"/kar\u02c8v\u028arn/", re:"kahr-voorn", m:"petty officer.", roots:"kar + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {v:"Drennvurn", ipa:"/dr\u025bn\u02c8v\u028arn/", re:"drehn-voorn", m:"chief petty officer. Formal address.", roots:"Drennar line + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {v:"Sevvurn", ipa:"/s\u025bv\u02c8v\u028arn/", re:"sev-voorn", m:"ensign. Addressed as Sev.", roots:"sev- + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {v:"Marthvurn", ipa:"/mar\u03b8\u02c8v\u028arn/", re:"mahrth-voorn", m:"lieutenant. By full title.", roots:"marth + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {v:"Sevthuunvurn", ipa:"/s\u025bv\u03b8\u028an\u02c8v\u028arn/", re:"sev-thoon-voorn", m:"captain. By full title, often with the ship's name attached.", roots:"Sevthuun + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {v:"Kharvurn-en", ipa:"/xarv\u028arn\u02c8\u025bn/", re:"khahr-voorn-ehn", m:"commodore. Commands a squadron of three to eight ships.", roots:"Kharvurn + en (one).", src:"Kharvurn \u2014 Structure & Ranks"},
+ {v:"Marthar-vurn", ipa:"/mar\u03b8ar\u02c8v\u028arn/", re:"mahr-thahr-voorn", m:"admiral. Commands a fleet; each major sector has one.", roots:"Marthar + -vurn.", src:"Kharvurn \u2014 Structure & Ranks"},
+ {v:"Kharvurn-thuun", ipa:"/xarv\u028arn\u02c8\u03b8\u028an/", re:"khahr-voorn-thoon", m:"fleet admiral. Single seat, over the whole Kharvurn.", roots:"Kharvurn + -thuun (lordship).", src:"Kharvurn \u2014 Structure & Ranks"}
+]},
+
+{id:"rank-v", name:"Ranks \u2014 the Vaeltharn", note:"Five tiers, the same wherever the priest serves. The lowest two, Novice and Acolyte, are Standard words and are not in Valkry.", items:[
+ {v:"Vaelkar", ipa:"/v\u00e6l\u02c8kar/", re:"val-kahr", m:"senior priest; the keeper of the Quiet. A posting's commander-priest, the Warden figure. Heads a ministry or leads a field detachment.", roots:"vael (the Quiet) + kar.", src:"Valkry \u2014 Ranks; Vaeltharn \u2014 Ranks"},
+ {v:"Drevath", ipa:"/dr\u025b\u02c8va\u03b8/", re:"dreh-vahth", m:"Council Elder. Twelve seats at present. Speaks for the Temple in its highest councils.", src:"Vaeltharn \u2014 Ranks"},
+ {v:"Drevathar", ipa:"/dr\u025bva\u02c8\u03b8ar/", re:"dreh-vah-thahr", m:"the Drevath collectively \u2014 the Council of Elders. No Standard equivalent.", src:"Vaeltharn \u2014 Ranks; Authority & Selection"},
+ {v:"Halvethun", ipa:"/halv\u025b\u02c8\u03b8\u028an/", re:"hahl-veh-thoon", m:"the High Priest. Single seat, held for life, selected only at Halven. One of the four voices on the Sevhar.", src:"Vaeltharn \u2014 Ranks; the Sevhar \u2014 The Four Voices", w:"Spelled with one u where every other lordship word spells the ending -thuun."}
+]},
+
+{id:"rank-ko", name:"Tiers \u2014 the Korven", note:"The makers do not rank by insignia; they rank by the work and the apprenticeship lineage. Only two of their five tiers are Valkry words.", items:[
+ {v:"Korvuun", ipa:"/k\u0254r\u02c8v\u028an/", re:"kawr-voon", m:"Master. Runs their own workshop, trains apprentices, carries institutional weight.", src:"Korven \u2014 Tiers", u:"uu read short."},
+ {v:"Korvuun-en", ipa:"/k\u0254rv\u028an\u02c8\u025bn/", re:"kawr-voon-ehn", m:"First Maker. Single seat at the top of the order, and one of the four voices on the Sevhar.", roots:"Korvuun + en (one).", src:"Korven \u2014 Tiers; the Sevhar \u2014 The Four Voices"}
+]},
+
+{id:"rank-l", name:"Ranks \u2014 the Leadership", note:"The civic pillar is flat beneath one tier, and that tier has the only Valkry rank-word in it.", items:[
+ {v:"Tharen", ipa:"/\u03b8a\u02c8r\u025bn/", re:"thah-rehn", m:"sector-governor. Responsible for one sector's civil administration, resources, infrastructure and diplomacy.", src:"Leadership \u2014 Structure; Ranks"}
+]},
+
+{id:"names", name:"Peoples, Orders & Bodies", note:"Proper nouns in use across the bible.", items:[
+ {v:"Velakhar", ipa:"/v\u025bla\u02c8xar/", re:"veh-lah-khahr", m:"the frontier civilization itself \u2014 their own internal name for themselves.", src:"the Velakhar \u2014 Overview", note:"The bible gives no etymology. They name themselves Vaeleth khar, kin of the Quiet, and do not know their tongue or their name descends from House Valkar."},
+ {v:"Valkry", ipa:"/val\u02c8kr\u026a/", re:"vahl-krih", m:"the language. A worn descendant of the old tongue of House Valkar, braided with the languages of the peoples the Velakhar absorbed.", src:"Valkry \u2014 What It Is", w:"The name of the language ends on a vowel, which its own first coining rule forbids content words to do.", u:"Stress placed final by the rule. Initial stress would be equally readable from the spelling alone."},
+ {v:"Vaeltharn", ipa:"/v\u00e6l\u02c8\u03b8arn/", re:"val-thahrn", m:"the Temple \u2014 the priesthood of the Quiet Lord.", src:"the Vaeltharn \u2014 Overview", note:"Built on vael, but the bible does not spell the compound out."},
+ {v:"Marthar", ipa:"/mar\u02c8\u03b8ar/", re:"mahr-thahr", m:"the army \u2014 the Velakhar's military order. The same word as the line-fortress.", roots:"marth (the line) + thar (held ground).", src:"the Marthar \u2014 Overview; Valkry \u2014 Lexicon"},
+ {v:"Kharvurn", ipa:"/xar\u02c8v\u028arn/", re:"khahr-voorn", m:"the fleet \u2014 the dark-host, the host gathered in the void.", roots:"khar (host) + vurn (dark), from the bible's own gloss.", src:"the Kharvurn \u2014 Overview"},
+ {v:"Korven", ipa:"/k\u0254r\u02c8v\u025bn/", re:"kawr-vehn", m:"the makers \u2014 the forge pillar, the Velakhar's engineers and intelligentsia.", src:"the Korven \u2014 Overview"},
+ {v:"Sevhar", ipa:"/s\u025bv\u02c8har/", re:"sev-hahr", m:"the ruling council and executive \u2014 the four pillar-heads who decide, enforce and implement.", src:"the Sevhar \u2014 Overview", u:"The seam vh is not in the consonant inventory; read as v then h. It could as easily be read /s\u025b\u02c8var/.", w:"The same spelling also names the Marthar's discipline-resync pulse, which has nothing to do with the council."},
+ {v:"Dukhar", ipa:"/d\u028a\u02c8xar/", re:"doo-khahr", m:"the senate of the peoples. Every law must clear it at sixty per cent.", r:"plain", roots:"du (plural) + khar (a people).", src:"the Dukhar \u2014 Overview"},
+ {v:"Lan-kar", ipa:"/lan\u02c8kar/", re:"lahn-kahr", m:"one of the Nine \u2014 the demigod-tier commanders at the head of the nine Orders.", roots:"lan (nine) + kar (one, soldier), by the shape of the word.", src:"the Lan-kary \u2014 The Two Tiers", u:"The bible does not state this derivation; the parts are both in the lexicon."},
+ {v:"Lan-kary", ipa:"/lanka\u02c8r\u026a/", re:"lahn-kah-rih", m:"the augmented elite as a body \u2014 the umbrella order, with the nine Orders as its branches.", src:"the Lan-kary \u2014 Overview", w:"Ends on a vowel, against the coining rule."},
+ {v:"Huln", ipa:"/\u02c8h\u028aln/", re:"hooln", m:"the Hollow \u2014 the augmented elite, hollowed so the Nhar find nothing to take. Outside the rank ladder: not ranked but consecrated.", src:"Valkry \u2014 Lexicon; Ranks", u:"h read as plain /h/; it is not in the stated inventory."},
+ {v:"Drennvar", ipa:"/dr\u025bn\u02c8var/", re:"drehn-vahr", m:"the Korven's vault division on Therrad, where the order's most secret work is done. Masters are selected for life.", src:"the Korven \u2014 The Two Classified Divisions"},
+ {v:"Tharven", ipa:"/\u03b8ar\u02c8v\u025bn/", re:"thahr-vehn", m:"the Outer Forges \u2014 the isolated-world division, where captured alien tech and the dangerous work is handled.", src:"the Korven \u2014 The Two Classified Divisions"}
+]},
+
+{id:"places", name:"Places", note:"Place-names in Velakhar space. The bible gives roots for only one of them.", items:[
+ {v:"Soren-en", ipa:"/s\u0254r\u025bn\u02c8\u025bn/", re:"saw-rehn-ehn", m:"the capital megastructure between two dying red giants, and the system around it. The Sevhar, the Leadership offices and the Dukhar sit in its waist.", src:"Soren-en System \u2014 Overview", u:"Read as a hyphen compound with the stress on the last element. No etymology is given, though the second element is spelled like en, one."},
+ {v:"Therrad", ipa:"/\u03b8\u025b\u02c8rad/", re:"theh-rahd", m:"the habitable planet of the Soren-en system. Marthar HQ, Korven head command, the Drennvar vault, and the Fall.", src:"Soren-en System \u2014 Therrad", u:"rr is not in the consonant inventory. Read as a longer trill."},
+ {v:"Halven", ipa:"/hal\u02c8v\u025bn/", re:"hahl-vehn", m:"the holy planet. Ground of the founding miracle, seat of the Drevathar, residence of the Halvethun.", src:"the Vaeltharn \u2014 Structure", u:"h read as plain /h/; it is not in the stated inventory."},
+ {v:"Ossarai-Vhen", ipa:"/\u0254sa\u02c8raj\u02cc\u02c8v\u025bn/", re:"aw-sah-rye-vehn", m:"the world of Ossarai, in the uncharted alien sector. The bible's own worked example of vhen.", roots:"Ossarai + vhen (a settled world).", src:"Valkry \u2014 Lexicon; Ossarai-Vhen \u2014 Overview", u:"Only the second element is Valkry. The first carries a glide the language forbids, so it is read as a borrowed name."}
+]},
+
+{id:"ships", name:"Ship Classes & Machines", note:"Valkry words that have become Korven and Kharvurn hardware designations.", items:[
+ {v:"Nothkar", ipa:"/n\u0254\u03b8\u02c8kar/", re:"nawth-kahr", m:"patrol corvette class, 100 to 200 metres. The smallest FTL-capable warship.", roots:"noth (night) + kar.", src:"Kharvurn \u2014 Ship Classes", u:"The compound parts are lexicon words; the bible does not gloss the name."},
+ {v:"Torvurn", ipa:"/t\u0254r\u02c8v\u028arn/", re:"tawr-voorn", m:"frigate class, 300 to 500 metres.", roots:"tor (a grave) + vurn (dark), by the shape of the word.", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {v:"Ethvurn", ipa:"/\u025b\u03b8\u02c8v\u028arn/", re:"ehth-voorn", m:"cruiser class, 600 to 1000 metres. The fleet's workhorses.", roots:"eth (the held breath) + vurn.", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {v:"Veshvurn", ipa:"/v\u025b\u0283\u02c8v\u028arn/", re:"vesh-voorn", m:"capital ship class, 1200 to 2000 metres. The Kharvurn's signature class; each one permanently named.", roots:"vesh (to keep watch) + vurn.", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {v:"Tharvurn", ipa:"/\u03b8ar\u02c8v\u028arn/", re:"thahr-voorn", m:"dreadnought class, 2500 to 4000 metres. Six to twelve across all sectors, each a strategic asset.", roots:"thar (held ground) + vurn.", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {v:"Kharthar", ipa:"/xar\u02c8\u03b8ar/", re:"khahr-thahr", m:"carrier class, 1500 to 2500 metres. Built to transport, launch and recover auxiliary craft.", roots:"khar (host) + thar (held ground).", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {v:"Nothvurn", ipa:"/n\u0254\u03b8\u02c8v\u028arn/", re:"nawth-voorn", m:"small-mission craft \u2014 rare small FTL ships for couriers, scouts and diplomatic work.", roots:"noth (night) + vurn (dark).", src:"Kharvurn \u2014 Ship Classes", u:"Derivation not stated in the bible."},
+ {v:"Drevhar", ipa:"/dr\u025b\u02c8var/", re:"dreh-vahr", m:"small reconnaissance drone, carried by squad scouts. Dumb by doctrine \u2014 does what it is told and returns.", src:"Marthar \u2014 Tech; Kharvurn \u2014 Ship Classes", u:"vh is not in the consonant inventory. Read as plain /v/; /dr\u025bv\u02c8har/ is equally available."},
+ {v:"Vesh-walker", ipa:"/\u02c8v\u025b\u0283\u02ccw\u0254\u02d0k\u0259r/", re:"vesh-wawker", m:"dog-sized quadruped Korv-walker that accompanies a line squad \u2014 sensors, support fire, ammunition, casualty rigs.", roots:"vesh (to keep watch) + the Standard word walker.", src:"Marthar \u2014 Tech", u:"A hybrid. Only the first element is Valkry; the second is Imperial Standard and keeps its English sound."},
+ {v:"Korv-walker", ipa:"/\u02c8k\u0254rv\u02ccw\u0254\u02d0k\u0259r/", re:"kawrv-wawker", m:"bipedal and quadrupedal combat frames, from squad support units up to house-sized battlefield machines.", roots:"Korv- (Korven) + the Standard word walker.", src:"Marthar \u2014 Tech", u:"A hybrid, as above."}
+]},
+
+{id:"phrases", name:"Set Phrases & Sentences", note:"Connected speech. Word order is verb-final \u2014 subject, object, verb \u2014 so meaning lands on the last hard word, and the sentence ends on a stressed beat. Turn the speed down and listen for where each line stops.", items:[
+ {p:1, v:"Vesh.", ipa:"/\u02c8v\u025b\u0283/", re:"vesh", m:"I stand. I watch. Used as: understood, I'm on it. The native acknowledgement; the Standard equivalent is Held.", src:"Valkry \u2014 Set Phrases"},
+ {p:1, v:"Vael to vesh.", ipa:"/v\u00e6l t\u0254 \u02c8v\u025b\u0283/", re:"val taw vesh", m:"May the Quiet keep watch over you. The parting blessing.", src:"Valkry \u2014 Set Phrases"},
+ {p:1, v:"Du\u2019 vesh.", ipa:"/d\u028a\u0294 \u02c8v\u025b\u0283/", re:"doo vesh", m:"We stand. The reply to the blessing: and I'll keep my own watch.", src:"Valkry \u2014 Set Phrases"},
+ {p:1, v:"Du\u2019 gan, du\u2019 vesh, du\u2019 korth.", ipa:"/d\u028a\u0294 \u02c8\u0261an \u00b7 d\u028a\u0294 \u02c8v\u025b\u0283 \u00b7 d\u028a\u0294 \u02c8k\u0254r\u03b8/", re:"doo gahn, doo vesh, doo kawrth", m:"We swear, we watch, we burn. The creed-triad.", src:"Valkry \u2014 Set Phrases"},
+ {p:1, v:"Du\u2019 marth vesh.", ipa:"/d\u028a\u0294 mar\u03b8 \u02c8v\u025b\u0283/", re:"doo mahrth vesh", m:"We the line guard. The bible's worked example of verb-final order.", src:"Valkry \u2014 Grammar"},
+ {p:1, v:"To na drath ka?", ipa:"/t\u0254 na \u02c8dra\u03b8 ka/", re:"taw nah drahth kah", m:"Are you breaking? The question particle sits last, after the verb.", src:"Valkry \u2014 Grammar", w:"The one sentence shape that cannot end on the hard stressed beat, because ka follows the verb and ends on a vowel."},
+ {p:1, v:"Du vael, du vesh.", ipa:"/d\u028a v\u00e6l \u00b7 d\u028a \u02c8v\u025b\u0283/", re:"doo val, doo vesh", m:"We are the Quiet, we are the watch. Cut into the cliff at the base of the left statue at the Fall, on Therrad.", src:"Marthar \u2014 The Fall", w:"Glossed as we are, but written without the glottal stop that elsewhere marks the pronoun du\u2019."},
+ {p:1, v:"Du dren, du sevh.", ipa:"/d\u028a dr\u025bn \u00b7 d\u028a \u02c8s\u025bv/", re:"doo drehn, doo sev", m:"We are the dead, we are the kept. The right statue at the Fall. The two inscriptions are halves of one creed.", src:"Marthar \u2014 The Fall", w:"sevh appears nowhere else in the bible and is in no lexicon thread, so its final consonant is unsettled."},
+ {p:1, v:"Vaeleth khar", ipa:"/v\u00e6\u02c8l\u025b\u03b8 \u02c8xar/", re:"va-lehth khahr", m:"Kin of the Quiet. How the Velakhar name themselves.", r:"high", src:"Valkry \u2014 Grammar: High-Register Ending"},
+ {p:1, v:"du kar", ipa:"/d\u028a \u02c8kar/", re:"doo kahr", m:"soldiers. The plural particle before the noun; the noun itself does not change shape.", src:"Valkry \u2014 Grammar: Plural"},
+ {p:1, v:"ve korth", ipa:"/v\u025b \u02c8k\u0254r\u03b8/", re:"veh kawrth", m:"burned. Past particle before the verb.", src:"Valkry \u2014 Grammar: Tense"},
+ {p:1, v:"na korth", ipa:"/na \u02c8k\u0254r\u03b8/", re:"nah kawrth", m:"burning. Now, ongoing.", src:"Valkry \u2014 Grammar: Tense"},
+ {p:1, v:"sho korth", ipa:"/\u0283\u0254 \u02c8k\u0254r\u03b8/", re:"shaw kawrth", m:"will burn. Future, not-yet.", src:"Valkry \u2014 Grammar: Tense"},
+ {p:1, v:"nu korth", ipa:"/n\u028a \u02c8k\u0254r\u03b8/", re:"noo kawrth", m:"does not burn, will not burn. Negation before the verb.", src:"Valkry \u2014 Grammar: Negation"},
+ {p:1, v:"Held, Sev.", ipa:"/h\u025bld \u02c8s\u025bv/", re:"held sev", m:"The cant form of Held, Sergeant \u2014 Imperial Standard with the Valkry address carried into it. How a squad answers its Sevkar.", src:"Valkry \u2014 Ranks", u:"A code-switch, not a Valkry sentence. Only Sev is Valkry."}
+]}
+];
+
+var REGLABEL = {sacred:"Sacred", high:"High \u2014 Valkar-descended", plain:"Plain / everyday", none:"Register not assigned in the bible"};
+
+var out = document.getElementById("out");
+var qEl = document.getElementById("q");
+var catEl = document.getElementById("cat");
+var regEl = document.getElementById("reg");
+var rateEl = document.getElementById("rate");
+var rateVal = document.getElementById("rateval");
+var drillEl = document.getElementById("drill");
+var countEl = document.getElementById("count");
+
+DATA.forEach(function(g){
+  var o = document.createElement("option");
+  o.value = g.id; o.textContent = g.name.replace(/\u2014/g,"\u2013");
+  catEl.appendChild(o);
+});
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+function entryNode(it){
+  var li = document.createElement("li");
+  li.className = "e" + (it.r === "sacred" ? " sacred" : "");
+
+  var top = document.createElement("div");
+  top.className = "top";
+
+  var head = document.createElement("div");
+  var w = document.createElement("div");
+  w.className = "word" + (it.p ? " phrase" : "");
+  w.textContent = it.v;
+  var ipa = document.createElement("div");
+  ipa.className = "ipa";
+  ipa.textContent = it.ipa;
+  head.appendChild(w); head.appendChild(ipa);
+
+  var btn = document.createElement("button");
+  btn.className = "say";
+  btn.type = "button";
+  btn.textContent = "Speak";
+  btn.setAttribute("aria-label", "Speak " + it.v);
+  btn.addEventListener("click", function(){ speak(it.re, btn); });
+
+  top.appendChild(head); top.appendChild(btn);
+  li.appendChild(top);
+
+  var m = document.createElement("p");
+  m.className = "mean"; m.textContent = it.m;
+  li.appendChild(m);
+
+  var meta = document.createElement("div");
+  meta.className = "meta";
+  var rows = [];
+  rows.push("<b>spoken as</b> <span class=\"fed\">" + esc(it.re.replace(/-/g,"")) + "</span> &nbsp; <span style=\"opacity:.7\">(syllables " + esc(it.re) + ")</span>");
+  if (it.roots) rows.push("<b>roots</b> " + esc(it.roots));
+  if (it.note) rows.push("<b>note</b> " + esc(it.note));
+  rows.push("<b>bible</b> " + esc(it.src));
+  meta.innerHTML = rows.map(function(r){ return "<div>" + r + "</div>"; }).join("");
+  li.appendChild(meta);
+
+  var tags = document.createElement("div");
+  tags.className = "tags";
+  var r = it.r || "none";
+  tags.innerHTML = "<span class=\"tag r-" + r + "\">" + esc(REGLABEL[r]) + "</span>";
+  li.appendChild(tags);
+
+  if (it.u){
+    var f = document.createElement("div");
+    f.className = "flag";
+    f.innerHTML = "<b>uncertain</b> \u2014 " + esc(it.u);
+    li.appendChild(f);
+  }
+  if (it.w){
+    var f2 = document.createElement("div");
+    f2.className = "flag";
+    f2.innerHTML = "<b>inconsistent</b> \u2014 " + esc(it.w);
+    li.appendChild(f2);
+  }
+  return li;
+}
+
+function render(){
+  var q = qEl.value.trim().toLowerCase();
+  var cat = catEl.value;
+  var reg = regEl.value;
+  out.innerHTML = "";
+  var shown = 0, groups = 0;
+
+  DATA.forEach(function(g){
+    if (cat && g.id !== cat) return;
+    var items = g.items.filter(function(it){
+      var r = it.r || "none";
+      if (reg && r !== reg) return false;
+      if (!q) return true;
+      var hay = (it.v + " " + it.ipa + " " + it.re + " " + it.m + " " + (it.roots||"") + " " + (it.note||"") + " " + (it.u||"") + " " + (it.w||"") + " " + it.src).toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+    if (!items.length) return;
+    groups++;
+    var h = document.createElement("h2");
+    h.innerHTML = esc(g.name) + " <span class=\"n\">" + items.length + "</span>";
+    out.appendChild(h);
+    if (g.note){
+      var cn = document.createElement("p");
+      cn.className = "capnote"; cn.textContent = g.note;
+      out.appendChild(cn);
+    }
+    var ul = document.createElement("ul");
+    ul.className = "list";
+    items.forEach(function(it){ ul.appendChild(entryNode(it)); shown++; });
+    out.appendChild(ul);
+  });
+
+  if (!shown){
+    var e = document.createElement("p");
+    e.className = "empty"; e.textContent = "Nothing matches.";
+    out.appendChild(e);
+  }
+  var total = DATA.reduce(function(a,g){ return a + g.items.length; }, 0);
+  countEl.textContent = shown + " of " + total + " entries shown, across " + groups + " section" + (groups === 1 ? "" : "s") + ".";
+}
+
+var synth = window.speechSynthesis;
+var voice = null;
+function pickVoice(){
+  if (!synth) return;
+  var vs = synth.getVoices() || [];
+  if (!vs.length) return;
+  var pref = ["Daniel","Google UK English Male","Google UK English Female","Serena","Karen","Google US English","Samantha","Alex"];
+  for (var i = 0; i < pref.length; i++){
+    for (var j = 0; j < vs.length; j++){
+      if (vs[j].name === pref[i]) { voice = vs[j]; return; }
+    }
+  }
+  for (var k = 0; k < vs.length; k++){
+    if (/^en/i.test(vs[k].lang)) { voice = vs[k]; return; }
+  }
+  voice = vs[0];
+}
+if (synth){
+  pickVoice();
+  if (typeof synth.onvoiceschanged !== "undefined") synth.addEventListener("voiceschanged", pickVoice);
+}
+
+var activeBtn = null;
+function clearActive(){
+  if (activeBtn){ activeBtn.classList.remove("on"); activeBtn.textContent = "Speak"; activeBtn = null; }
+}
+
+function utter(text, pitch){
+  var u = new SpeechSynthesisUtterance(text);
+  u.rate = parseFloat(rateEl.value);
+  u.pitch = pitch;
+  u.lang = "en-GB";
+  if (voice) u.voice = voice;
+  return u;
+}
+
+function speak(re, btn){
+  if (!synth){ alert("This browser has no speech synthesis."); return; }
+  synth.cancel();
+  clearActive();
+  activeBtn = btn;
+  btn.classList.add("on");
+  btn.textContent = "\u2022 \u2022 \u2022";
+
+  var parts;
+  if (drillEl.checked){
+    parts = re.split(/[-\s,]+/).filter(function(s){ return s.length; });
+  } else {
+    parts = re.split(/[\s,]+/).map(function(s){ return s.replace(/-/g, ""); }).filter(function(s){ return s.length; });
+  }
+  if (!parts.length) { clearActive(); return; }
+
+  var last = parts.length - 1;
+  parts.forEach(function(p, i){
+    var u = utter(p, (drillEl.checked && i === last && parts.length > 1) ? 1.35 : 1);
+    if (i === last) u.onend = clearActive;
+    synth.speak(u);
+  });
+  setTimeout(function(){ if (activeBtn === btn && !synth.speaking && !synth.pending) clearActive(); }, 9000);
+}
+
+rateEl.addEventListener("input", function(){ rateVal.textContent = parseFloat(rateEl.value).toFixed(2) + "\u00d7"; });
+qEl.addEventListener("input", render);
+catEl.addEventListener("change", render);
+regEl.addEventListener("change", render);
+window.addEventListener("beforeunload", function(){ if (synth) synth.cancel(); });
+
+rateVal.textContent = parseFloat(rateEl.value).toFixed(2) + "\u00d7";
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,439 @@
+{
+ "id": "last-one",
+ "title": "The last one in the line",
+ "setting": "A hard field at the end of the day. A child, a father and a grandmother are digging up roots.",
+ "place": "field",
+ "partner": {
+  "name": "Grandmother",
+  "label": "the grandmother",
+  "voice": "glassy",
+  "brief": "A grandmother in her eighties, still digging. She carries eleven names and thinks of them as company. Her grandchild has just asked who carries the last person, when there is nobody left after him; she asked her own mother the same thing once and was told to dig. She does not pretend to know. She is unsentimental, a little deaf when it suits her, and likes a question better than an answer. She will ask a visitor how many names they carry, and then hand them a spade."
+ },
+ "lines": [
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Nammun, to ke gu sarn dorn ka?",
+   "en": "Granny, how many names do you carry?",
+   "parts": [
+    {
+     "v": "Nammun, to ke gu sarn dorn ka?",
+     "pace": 1.0,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Grandmother",
+   "voice": "glassy",
+   "v": "Dekken. Ta grunth, mimit. Tomuddol su tark nu dral.",
+   "en": "Eleven. Dig, little one. Roots don't climb out of the ground.",
+   "parts": [
+    {
+     "v": "Dekken. Ta grunth, mimit. Tomuddol su tark nu dral.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Se, to ka, thaddun?",
+   "en": "And you, Father?",
+   "parts": [
+    {
+     "v": "Se, to ka, thaddun?",
+     "pace": 1.0,
+     "gap": 350
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Vor. Ha tark te klurd. Me gu thrund ta glenth.",
+   "en": "Four. This ground's like stone. Push hard.",
+   "parts": [
+    {
+     "v": "Vor. Ha tark te klurd. Me gu thrund ta glenth.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Ve' mu sarn dorn.",
+   "en": "I don't carry any.",
+   "parts": [
+    {
+     "v": "Ve' mu sarn dorn.",
+     "pace": 0.98,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Te huvvan. Ta grunth.",
+   "en": "Good. Dig.",
+   "parts": [
+    {
+     "v": "Te huvvan. Ta grunth.",
+     "pace": 0.98,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Nammun sho dren tho, ve' da sa sarn sho dorn, ne?",
+   "en": "When Granny dies I'll carry her name, won't I?",
+   "parts": [
+    {
+     "v": "Nammun sho dren tho, ve' da sa sarn sho dorn, ne?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Tullam!",
+   "en": "Child!",
+   "parts": [
+    {
+     "v": "Tullam!",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Grandmother",
+   "voice": "glassy",
+   "v": "Ke thar na hakisk ka? Ve' te lurth, ve' nu te nutolsh. Tha, mimit. To da ve' sarn sho dorn.",
+   "en": "What are you shouting for? I'm old, I'm not deaf. Yes, little one. You'll carry my name.",
+   "parts": [
+    {
+     "v": "Ke thar na hakisk ka? Ve' te lurth, ve' nu te nutolsh.",
+     "pace": 0.95,
+     "gap": 250
+    },
+    {
+     "v": "Tha, mimit. To da ve' sarn sho dorn.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Se, ke kar da ve' sarn sho dorn ka?",
+   "en": "And who'll carry mine?",
+   "parts": [
+    {
+     "v": "Se, ke kar da ve' sarn sho dorn ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Grandmother",
+   "voice": "glassy",
+   "v": "Da to du tullam.",
+   "en": "Your children.",
+   "parts": [
+    {
+     "v": "Da to du tullam.",
+     "pace": 0.9,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Se, da sa du sarn ka?",
+   "en": "And theirs?",
+   "parts": [
+    {
+     "v": "Se, da sa du sarn ka?",
+     "pace": 0.98,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Da sa du tullam. Silanak en kar dur. Sketh. Ta grunth.",
+   "en": "Their children. There's always somebody. Always. Dig.",
+   "parts": [
+    {
+     "v": "Da sa du tullam. Silanak en kar dur. Sketh.",
+     "pace": 0.98,
+     "gap": 300
+    },
+    {
+     "v": "Ta grunth.",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "So, vos ka? Vos. En grelth rasit en kar thu dur. Sa ma sarn dorn. Da to sarn, da ve' sarn, ma sarn. Sa dren tho, ke kar sa dorn ka?",
+   "en": "And the last one? The last one. One day there's only one person left. He's carrying all the names. Yours, mine, all of them. When he dies, who carries him?",
+   "parts": [
+    {
+     "v": "So, vos ka?",
+     "pace": 0.88,
+     "gap": 1100
+    },
+    {
+     "v": "Vos. En grelth rasit en kar thu dur. Sa ma sarn dorn. Da to sarn, da ve' sarn, ma sarn.",
+     "pace": 0.9,
+     "gap": 900
+    },
+    {
+     "v": "Sa dren tho, ke kar sa dorn ka?",
+     "pace": 0.85,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Grandmother",
+   "voice": "glassy",
+   "v": "Eth.",
+   "en": "Oh.",
+   "parts": [
+    {
+     "v": "Eth.",
+     "pace": 0.8,
+     "gap": 1500
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Kho grelth sho nu vad.",
+   "en": "That day won't come.",
+   "parts": [
+    {
+     "v": "Kho grelth sho nu vad.",
+     "pace": 0.98,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "To sa ve velit ka?",
+   "en": "Have you seen it?",
+   "parts": [
+    {
+     "v": "To sa ve velit ka?",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Ne. Ko.",
+   "en": "No. I suppose it won't.",
+   "parts": [
+    {
+     "v": "Ne.",
+     "pace": 0.88,
+     "gap": 800
+    },
+    {
+     "v": "Ko.",
+     "pace": 0.85,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Grandmother",
+   "voice": "glassy",
+   "v": "Ve' ha hanth ve hesit. Da ve' ommal ve' ve hesit. Ve' khu to ve te mimit.",
+   "en": "I asked that. I asked my mother. I was as little as you are.",
+   "parts": [
+    {
+     "v": "Ve' ha hanth ve hesit. Da ve' ommal ve' ve hesit. Ve' khu to ve te mimit.",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Se, sa ke hanth ve telik ka?",
+   "en": "And what did she say?",
+   "parts": [
+    {
+     "v": "Se, sa ke hanth ve telik ka?",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Grandmother",
+   "voice": "glassy",
+   "v": "Sa ve telik: ta grunth.",
+   "en": "She said: dig.",
+   "parts": [
+    {
+     "v": "Sa ve telik: ta grunth.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Hu, hu.",
+   "en": "Ha.",
+   "parts": [
+    {
+     "v": "Hu, hu.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Nu te hikavit! Sa te gu somunnarm ko. Mu kar khu sa telik. Se, ma sarn te gu duskonth, ne?",
+   "en": "It isn't funny! He must be so lonely. Nobody talks to him. And all the names are heavy, aren't they?",
+   "parts": [
+    {
+     "v": "Nu te hikavit!",
+     "pace": 1.08,
+     "gap": 150
+    },
+    {
+     "v": "Sa te gu somunnarm ko. Mu kar khu sa telik. Se, ma sarn te gu duskonth, ne?",
+     "pace": 0.88,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Grandmother",
+   "voice": "glassy",
+   "v": "Te gu duskonth. Tha.",
+   "en": "They're very heavy. Yes.",
+   "parts": [
+    {
+     "v": "Te gu duskonth. Tha.",
+     "pace": 0.85,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Sa ma sarn ga sevh ka?",
+   "en": "Can he hold them all?",
+   "parts": [
+    {
+     "v": "Sa ma sarn ga sevh ka?",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Grandmother",
+   "voice": "glassy",
+   "v": "Ve' nu krev, mimit. Ma thern ve' ha hanth nerth se, ve' nu krev.",
+   "en": "I don't know, little one. I've thought about it all my life, and I don't know.",
+   "parts": [
+    {
+     "v": "Ve' nu krev, mimit. Ma thern ve' ha hanth nerth se, ve' nu krev.",
+     "pace": 0.82,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Vos kha ga te ve'.",
+   "en": "The last one might be me.",
+   "parts": [
+    {
+     "v": "Vos kha ga te ve'.",
+     "pace": 0.9,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Father",
+   "voice": "buttery",
+   "v": "Tullam... Vha ke na drok ka? Ta nold mo.",
+   "en": "Child... Where are you going? Sit down, please.",
+   "parts": [
+    {
+     "v": "Tullam... Vha ke na drok ka? Ta nold mo.",
+     "pace": 0.85,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Ha tomuddol te gu gu mimit. Ve' te dund lo tomuddol lonnom. Kho hanth! Ve' sho te gu thrund!",
+   "en": "This root's too small. I want the big one. That one! I'm going to be very strong!",
+   "parts": [
+    {
+     "v": "Ha tomuddol te gu gu mimit. Ve' te dund lo tomuddol lonnom. Kho hanth! Ve' sho te gu thrund!",
+     "pace": 1.02,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Grandmother",
+   "voice": "glassy",
+   "v": "Te dund lo hanth. Tha. Ta vad. Ve' khu to grunth. Me gu thrund!",
+   "en": "The big one. Yes. Come on. I'll dig with you. Push hard!",
+   "parts": [
+    {
+     "v": "Te dund lo hanth.",
+     "pace": 0.95,
+     "gap": 900
+    },
+    {
+     "v": "Tha. Ta vad. Ve' khu to grunth. Me gu thrund!",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Valkry</title>
+<meta name="claude:search" content="A quiet, cinematic page for hearing an invented language spoken. It plays short acted scenes in Valkry with English beneath each line, over an illustrated night setting, and lets you type in English to a character in the scene, who answers aloud in Valkry. Also called: conlang player, fictional language scenes, language chatbot.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ground:#231719;--deep:#170f11;--text:#fbeee0;--soft:#d9bfae;--mark:#ff8a5c;--line:#5a3d3a}
+body[data-place=wall]{--ground:#152528;--deep:#0d181a;--text:#eef3ea;--soft:#b3c8c4;--mark:#ffb45e;--line:#36504f}
+body[data-place=dawn]{--ground:#26252e;--deep:#191820;--text:#f6f0ea;--soft:#c9c0c4;--mark:#f5b27c;--line:#4d4a58}
+body[data-place=market]{--ground:#3a211b;--deep:#291612;--text:#fff1dc;--soft:#e6c6a6;--mark:#ffb25a;--line:#6e463a}
+body[data-place=street]{--ground:#1e262c;--deep:#141a1f;--text:#eef1ee;--soft:#b9c6c9;--mark:#f2b45c;--line:#435058}
+body[data-place=field]{--ground:#2e1a22;--deep:#201118;--text:#fdeede;--soft:#deb9b0;--mark:#ffa35c;--line:#633f49}
+body[data-place=road]{--ground:#1d302e;--deep:#132120;--text:#f2f2e2;--soft:#bcd0c2;--mark:#ecd07e;--line:#43605a}
+body[data-place=ship]{--ground:#0f161f;--deep:#090e15;--text:#eef2f5;--soft:#a9bccb;--mark:#ff8260;--line:#33475a}
+body[data-place=workshop]{--ground:#251b16;--deep:#18110e;--text:#fbeedd;--soft:#d8bfa5;--mark:#f4b35a;--line:#5b4436}
+body[data-place=hall]{--ground:#241522;--deep:#190e18;--text:#fbeee6;--soft:#d6b8c0;--mark:#f3c983;--line:#5c3b4e}
+body[data-place=sickroom]{--ground:#14212a;--deep:#0c161d;--text:#f2f0e6;--soft:#b2c5c8;--mark:#f6c682;--line:#3a5260}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color-scheme:dark;background:var(--ground);color:var(--text);font:400 17px/1.5 "Alegreya Sans",Optima,Candara,"Segoe UI",sans-serif;overflow:hidden;transition:background .6s}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--mark);outline-offset:3px;border-radius:4px}
+#stage{position:relative;height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#art{position:absolute;inset:0 0 auto 0;height:56%;overflow:hidden}
+#art svg{width:100%;height:100%;display:block}
+#art::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent 52%,var(--ground) 92%),linear-gradient(to bottom,var(--deep) -6%,transparent 26%)}
+header{position:relative;display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;padding:max(14px,env(safe-area-inset-top)) max(5vw,18px) 0}
+h1{margin:0;font:600 30px/1.1 Grenze,Georgia,serif;flex:1 1 auto;text-shadow:0 1px 10px var(--deep)}
+#which{min-height:44px;padding:0 16px;border-radius:22px;background:var(--deep);font-size:17px;max-width:70vw;text-align:left}
+#which::after{content:"";display:inline-block;width:8px;height:8px;margin-left:12px;border:solid var(--mark);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}
+#list{position:fixed;inset:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:max(18px,env(safe-area-inset-top)) max(5vw,18px) 40px;background:var(--ground);color:var(--text);overflow-y:auto}
+#list::backdrop{background:var(--deep)}
+#list>div{max-width:760px;margin:0 auto}
+#list header{padding:0 0 12px;justify-content:space-between}
+#list h2{margin:0;font:600 26px/1.2 Grenze,Georgia,serif}
+#shut{min-height:44px;color:var(--mark);font-weight:700;padding:0 4px}
+.sc{display:block;width:100%;text-align:left;padding:12px 0;border-bottom:1px solid var(--line)}
+.sc b{display:block;font:500 21px/1.3 Grenze,Georgia,serif}.sc:hover b,.sc[aria-current] b{color:var(--mark)}.sc span{color:var(--soft)}
+#next{min-height:48px;padding:0 20px;margin:14px 0 8px;border:1px solid var(--line);border-radius:24px;color:var(--mark);font-weight:700}
+#script{position:relative;overflow-y:auto;overscroll-behavior:contain;margin-top:calc(44vh - 62px);padding:34px max(5vw,18px) 24px;scrollbar-color:var(--line) transparent;
+  -webkit-mask:linear-gradient(to bottom,transparent 0,#000 44px);mask:linear-gradient(to bottom,transparent 0,#000 44px)}
+#script>*{max-width:760px;margin-inline:auto}
+#set{color:var(--soft);margin-block:0 18px;max-width:760px;text-wrap:pretty}
+.ln{display:block;width:100%;text-align:left;padding:9px 0;opacity:.62;transition:opacity .25s}
+.ln:hover,.ln.now,.ln.told,.idle .ln{opacity:1}
+.who{display:block;color:var(--soft);font-size:15px;line-height:1.3}
+.vk{display:block;font:500 25px/1.28 Grenze,Georgia,serif;text-wrap:pretty}
+.ln.now .vk{color:var(--mark)}
+.en{display:block;color:var(--soft);font-size:17px}
+.you{text-align:right;padding:12px 0 4px;color:var(--text)}
+.you span{display:inline-block;max-width:85%;text-align:left;border-bottom:1px solid var(--line);padding-bottom:4px}
+.note{color:var(--soft);padding:8px 0}
+form{position:relative;display:flex;gap:10px;align-items:center;padding:10px max(5vw,18px) max(14px,env(safe-area-inset-bottom));max-width:calc(760px + 10vw);width:100%;margin-inline:auto}
+#play{flex:none;width:52px;height:52px;border-radius:50%;background:var(--mark);color:var(--deep);display:grid;place-items:center}
+#play svg{width:22px;height:22px;fill:currentColor}
+#say{flex:1;height:52px;padding:0 18px;border-radius:26px;border:1px solid var(--line);background:var(--deep)}
+#say::placeholder{color:var(--soft);opacity:1}
+#send{flex:none;height:52px;padding:0 8px;color:var(--mark);font-weight:700}
+#send[disabled]{opacity:.45;cursor:default}
+.glow{animation:breathe 4.5s ease-in-out infinite alternate}
+@keyframes breathe{from{opacity:.72}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:520px){.vk{font-size:22px}#script{margin-top:calc(38vh - 62px)}h1{font-size:26px}#which{font-size:16px}}
+</style>
+</head>
+<body data-place="kitchen">
+<div id="stage">
+  <div id="art" aria-hidden="true"></div>
+  <header><h1>Valkry</h1><button type="button" id="which" aria-haspopup="dialog"></button></header>
+  <main id="script" class="idle" tabindex="-1"></main>
+  <form id="ask" autocomplete="off">
+    <button type="button" id="play" aria-label="Play the scene"></button>
+    <input id="say" name="say" maxlength="400" aria-label="Say something in English">
+    <button id="send" type="submit">Say it</button>
+  </form>
+</div>
+<dialog id="list" aria-labelledby="lt"><div><header><h2 id="lt">Scenes</h2><button type="button" id="shut">Close</button></header><div id="all"></div></div></dialog>
+<script>
+{
+const SCENES=/*SCENES*/[];
+const WORDS=/*WORDS*/[];      // [form, short meaning]
+const NAMES=/*NAMES*/[];
+const RULES=/*RULES*/"";
+const ART=/*ART*/{};
+const $=id=>document.getElementById(id), script=$("script"), playB=$("play"), say=$("say"), send=$("send");
+const ICON={play:'<svg viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z"/></svg>',stop:'<svg viewBox="0 0 24 24"><path d="M6 6h12v12H6z"/></svg>'};
+const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+let scene,turns=[],rows={},serial=0,run=0,playing=false,hooked=false,tts=null,ttsKnown=false,asking=false;
+
+/* ---- voice: the Claude voice or nothing ---- */
+const cap=n=>{try{return window.claude&&window.claude.use?Promise.resolve(window.claude.use(n)).catch(()=>null):Promise.resolve(null)}catch(e){return Promise.resolve(null)}};
+const ttsReady=cap("tts").then(v=>{tts=v&&typeof v.speak==="function"?v:null;ttsKnown=true;return tts});
+const sampleReady=cap("sample").then(v=>typeof v==="function"?v:null);
+/* Small words an English voice would read as English, and sounds it cannot make. */
+const SMALL={"ve'":"veh",ve:"veh","du'":"doo",du:"doo",ta:"tah",te:"teh",to:"toh",na:"nah",ne:"neh",nu:"noo",sa:"sah",se:"seh",me:"meh",mo:"moh",la:"lah",le:"leh",
+  lo:"loh",lu:"loo",da:"dah",de:"deh",do:"doh",ka:"kah",ke:"keh",ko:"koh",ga:"gah",ge:"geh",gu:"goo",go:"goh",ha:"hah",he:"heh",ho:"hoh",hu:"hoo",kha:"hah",khe:"heh",kho:"hoh",khu:"hoo",
+  so:"soh",su:"soo",tha:"thah",tho:"thoh",thu:"thoo",va:"vah",vha:"fah",vhu:"foo",vo:"voh",ma:"mah",mu:"moo",dur:"door"};
+const spoken=v=>v.replace(/vaelthuun/gi,"Vael").replace(/[A-Za-z]+'?/g,w=>{const k=w.toLowerCase();let r=SMALL[k]||SMALL[k.replace(/'$/,"")];
+  if(!r)r=k.replace(/'/g,"").replace(/khar/g,"hahr").replace(/^vh/,"f").replace(/vh$/,"f").replace(/^kh/,"h").replace(/kh/g,"k");
+  return w[0]!==w[0].toLowerCase()?r[0].toUpperCase()+r.slice(1):r});
+const light=id=>{for(const k in rows)rows[k].classList.toggle("now",k===id);const r=rows[id];if(r)r.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
+const rest=()=>{playing=false;playB.innerHTML=ICON.play;playB.setAttribute("aria-label","Play the scene");for(const k in rows)rows[k].classList.remove("now");script.classList.add("idle")};
+/* A line may be split into parts, each with its own pace and the silence before it. That is
+   all the direction the voice accepts, so it is where the acting lives. */
+const parts=l=>(l.parts||[l]).map((p,i)=>{const o={text:spoken(p.v),voice:l.voice,rate:p.pace||l.pace||.95,language:"en",id:l.id};const g=p.gap!=null?p.gap:(i?0:l.gap);if(g)o.gapBeforeMs=g;return o});
+async function speak(lines,whole){
+  const mine=++run;stopVoice();
+  if(!ttsKnown&&whole)note("Finding the voice\u2026");
+  await ttsReady;if(mine!==run)return;clearNote();
+  if(!tts){rest();note("This view has no Claude voice. Open the page in Chrome or Edge on a computer, or in the Claude desktop app. You can still read along.");return}
+  if(!hooked&&tts.onLine){hooked=true;tts.onLine(e=>{if(e&&e.id&&rows[e.id])light(e.id)})}
+  playing=true;playB.innerHTML=ICON.stop;playB.setAttribute("aria-label","Stop");script.classList.remove("idle");light(lines[0].id);
+  try{await tts.speak(lines.flatMap(parts),{language:"en"});if(mine===run)rest()}
+  catch(e){if(mine!==run)return;rest();const c=e&&e.code;
+    if(c==="rate_limited")note("That is a lot of speech in a short time. Try again in a few minutes.");
+    else if(c==="busy")note("The microphone is in use. Try again when it is off.");
+    else if(c==="no_gesture")note("Press play once more.");
+    else if(c==="not_granted")note("Reading aloud is turned off for this page. You can turn it on in the page\u2019s Permissions menu.");
+    else if(c!=="stopped")note("The voice failed part-way. Try again.")}
+}
+const stopVoice=()=>{if(tts&&tts.stop)try{Promise.resolve(tts.stop()).catch(()=>{})}catch(e){}};
+let noteEl=null;const clearNote=()=>{if(noteEl)noteEl.remove();noteEl=null};
+const note=t=>{clearNote();noteEl=el("p","note",t);noteEl.setAttribute("role","status");script.append(noteEl);noteEl.scrollIntoView({block:"end"})};
+
+/* ---- scenes ---- */
+function row(l,told){l.id=l.id||"l"+(++serial);const b=el("button","ln"+(told?" told":""));b.type="button";b.title="Hear this line";
+  b.append(el("span","who",l.who));const v=el("span","vk",l.v);v.lang="x-valkry";b.append(v,el("span","en",l.en));
+  b.onclick=()=>speak([{...l,gap:0}],false);rows[l.id]=b;script.append(b);return b}
+function open(i){run++;stopVoice();scene=SCENES[i];turns=[];rows={};script.textContent="";noteEl=null;document.body.dataset.place=scene.place;
+  $("art").innerHTML=ART[scene.place]||"";$("which").textContent=scene.title;[...$("all").children].forEach((b,k)=>k===i?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current"));
+  script.append(el("p",null,scene.setting));script.lastChild.id="set";scene.lines.forEach(l=>row({...l}));
+  if(SCENES.length>1){const n=(i+1)%SCENES.length,b=el("button",null,"Next: "+SCENES[n].title);b.id="next";b.type="button";b.onclick=()=>{open(n);speak(scene.lines.map((l,k)=>({...l,id:Object.keys(rows)[k]})),true)};script.append(b)}
+  say.placeholder="Say something to "+scene.partner.label;rest();script.scrollTop=0}
+playB.onclick=()=>{if(playing){run++;stopVoice();rest()}else speak(scene.lines.map((l,k)=>({...l,id:Object.keys(rows)[k]})),true)};
+SCENES.forEach((s,i)=>{const b=el("button","sc");b.type="button";b.append(el("b",null,s.title),el("span",null,s.setting));b.onclick=()=>{$("list").close();open(i)};$("all").append(b)});
+$("which").onclick=()=>{run++;stopVoice();rest();$("list").showModal();const c=document.querySelector(".sc[aria-current]");if(c)c.scrollIntoView({block:"center"})};$("shut").onclick=()=>$("list").close();
+
+/* ---- talking ---- */
+const KNOWN=new Set(WORDS.map(w=>w[0].toLowerCase()).concat(NAMES.map(n=>n.toLowerCase())));
+const strangers=t=>(t.replace(/[\u2018\u2019\u02bc]/g,"'").match(/[A-Za-z'-]+/g)||[]).filter(w=>{const k=w.toLowerCase();return !(KNOWN.has(k)||KNOWN.has(k.replace(/'$/,""))||(k.includes("-")&&k.split("-").every(p=>KNOWN.has(p))))});
+const prompt=()=>RULES.replace("{{WHO}}",scene.partner.brief).replace("{{SCENE}}",scene.setting+"\n"+scene.lines.map(l=>l.who+": "+l.v+" ("+l.en+")").join("\n")).replace("{{WORDS}}",WORDS.map(w=>w[0]+" = "+w[1]).join("\n"));
+const clean=a=>(Array.isArray(a)?a:a&&a.lines||[]).filter(x=>x&&typeof x.v==="string"&&typeof x.en==="string").slice(0,4).map(x=>({v:x.v.trim().slice(0,400),en:x.en.trim().slice(0,500),pace:Math.min(1.2,Math.max(.75,+x.pace||.92)),gap:Math.min(1500,Math.max(0,+x.pause||0))}));
+$("ask").onsubmit=async ev=>{ev.preventDefault();const q=say.value.trim();if(!q||asking)return;
+  run++;stopVoice();rest();asking=true;send.disabled=true;say.value="";clearNote();
+  const nx=$("next");if(nx)nx.remove();const y=el("p","you");y.append(el("span",null,q));script.append(y);note(scene.partner.name+" is thinking\u2026");
+  const sample=await sampleReady;const back=m=>{note(m);say.value=say.value||q};
+  try{
+    if(!sample){back("Talking needs Claude, and this view does not offer it. Open the page on a computer.");return}
+    const base=[{role:"user",content:prompt()},...turns.slice(-16),{role:"user",content:q}];
+    let got=clean(await sample.json(base,{cache:false}));
+    let odd=[...new Set(got.flatMap(l=>strangers(l.v)))];
+    if(!got.length||odd.length){ // one more try, told exactly what was wrong
+      got=clean(await sample.json([...base,{role:"assistant",content:JSON.stringify(got)},{role:"user",content:odd.length?"These are not Valkry words: "+odd.join(", ")+". Answer again, in the same format, using only words from the list.":"Answer again, in exactly the format asked for."}],{cache:false}));
+      odd=[...new Set(got.flatMap(l=>strangers(l.v)))];}
+    if(!got.length||odd.length){back("That answer came back with words that are not Valkry, so it is not shown. Try saying it another way.");return}
+    clearNote();turns.push({role:"user",content:q},{role:"assistant",content:JSON.stringify(got)});
+    const ls=got.map(g=>({...g,who:scene.partner.name,voice:scene.partner.voice}));ls.forEach(l=>row(l,true));
+    script.lastChild.scrollIntoView({block:"end"});speak(ls,false);
+  }catch(e){const c=e&&e.code;back(c==="not_granted"?"This page is not allowed to ask Claude. You can allow it in the page\u2019s Permissions menu.":c==="rate_limited"?"Claude is over its limit for the moment. Try again in a little while.":c==="session_expired"?"Sign in to Claude again, then retry.":c==="sampling_disabled"?"Claude is not available on this account.":c==="refused"?"That could not be answered. Try saying something else.":"The answer did not arrive. Try again.")}
+  finally{asking=false;send.disabled=false;say.focus({preventScroll:true})}
+};
+open(0);
+}
+</script>
+</body>
+</html>
