@@ -45,6 +45,6 @@ Nothing here is canon yet. This is what three reports agree on, once the other t
 
 1. **Decided by the author: the Zenith shaped his people for this world.** He is a meta-human and not a regular human. The author chose three things they shaped: a chest far deeper than any human's, hands that flood with warm blood and turn dark red in the cold, and short heavy legs whose calves help pump the blood back up. Nobody in the story knows it was done, because the bible says the Empire has no idea its peoples were made.
 2. **Decided by the author:** he comes from the edge of the ice.
-3. **Look:** the face and mood of the third one. The author rejected the long sleeve: both sleeves are normal. Newest picture: `concept-images/dead-stop-wielder-5.png`, waiting for his approval.
+3. **Look:** the face and mood of the third one. The author rejected the long sleeve: both sleeves are normal. Locked in `prompt-templates/locked-designs.md`, with `concept-images/dead-stop-wielder-REFERENCE.png`.
 4. How old was he when he took the Relic? Wielders age more slowly.
-5. Which hand does he touch with?
+5. He touches with his left hand in the locked picture.

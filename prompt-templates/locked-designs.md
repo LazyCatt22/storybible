@@ -207,6 +207,33 @@ Human anchor sref (see midjourney-template.md), painterly-realistic, matched to 
 
 ---
 
+---
+
+## THE DEAD STOP WIELDER (name not decided)
+
+**Role:** a Relic wielder. His power is Dead Stop (see `shortlisted-powers.md`). He is from **House Idnir Wolb Ambradak**. His people were shaped by the Zenith for a heavy, frozen world with thin air, and he comes from the edge of its ice. The research is in `research/dead-stop-wielder/`. His name and history are the author's to decide.
+
+**Reference image:** `concept-images/dead-stop-wielder-REFERENCE.png`. Every new image of him starts from this one.
+
+### Locked Visual Canon
+- **Age and build:** a man of about fifty. Tall, lean and hard, with narrow hips and a thick neck.
+- **Chest:** massive, and far deeper from front to back than any human's. It is bone and lungs, not muscle. Side views should show this.
+- **Calves:** very large, high and hard, clear even through his boots.
+- **Face:** long, lean, weathered brown. Two long folds down the cheeks, heavy lids, laughter lines, dark brown eyes. Short iron-grey hair, a short grey moustache and grey stubble.
+- **Ears:** a slight elfin point.
+- **Expression:** warm and dry, as if he has just told a joke with a straight face. Nobody would push him.
+- **Bare hand:** his left. A warm, natural dark red that fades to brown at the wrist. It looks like blood under the skin, never paint.
+
+### Outfit (Locked)
+- A heavy, open, knee-length coat with a tall stiff collar. Almost white on the shoulders, fading to burnt orange at the hem. No belt, no buttons.
+- **Both sleeves match:** normal length, a plain round opening, and the same fade to burnt orange.
+- A charcoal ribbed suit, a wide flat dark band at the waist, loose charcoal trousers, and dark knee-high boots with thick flat soles.
+- Thick charcoal mittens. He takes off the left one to use his power, and **the one he took off is always somewhere in the picture.**
+- A pale grey snow shield with one thin slit, on a band below his throat. It never glows.
+
+### How his power looks
+- A stopped thing hangs perfectly still. No glow, no flying chips, nothing floating over an open palm.
+
 ## Update Protocol
 
 1. When a design changes, edit the entry here — old canon becomes RETIRED (kept in the doc as a record of what NOT to do), new canon becomes the working locked state.
