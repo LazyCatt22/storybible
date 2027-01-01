@@ -86,3 +86,21 @@ his yes.
 - The dictionary, grammar, corpus and checker agree with each other.
 
 The app redesign follows this, built on the finished language.
+
+## Checkpoint notes
+
+The two foundations are `valkry/draft/01-sound.md` and `02-grammar.md`. The scene is
+`valkry/draft/scene.json`, checked by `valkry/draft/checker/scene.py`, and plays at the top of the app.
+
+Settled between the two drafts:
+- A hundred is `deddekh`, the worn form. The full `dekh-dekh` stays for ledgers, oaths and stone.
+- The grammar's examples move to the reshaped vocabulary when the drafts are merged.
+
+To settle at the merge:
+- The tool ending. `-darn` rested on a word that is now `trelsh`.
+- `haggulm` (weariness) and `trand` (day) contain strings that are crude in Hindi. Re-coin both.
+- Two lines in the bible's Register Ladder, and its line that the `i` test "has no exceptions", came
+  in with the trim and must change with the new grammar and sound.
+
+The author's to answer, none of it blocking stage two: whether priests argue; whether the dead are
+counted by name; whether the three peoples are the ones behind the recorded name-groups.

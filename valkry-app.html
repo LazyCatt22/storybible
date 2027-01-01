@@ -439,6 +439,20 @@ details.lesson .body{padding:0 var(--s-4) var(--s-4)}
   .voicebar.good{background:#17301f;color:#cfe9da}
   .voicebar.wait{background:#24242a;color:#c8c8d0}
   .voicebar b{font-weight:600}
+  .scene{margin:var(--s-4) 0 var(--s-7);padding:var(--s-5) var(--s-4);background:var(--bone-1);border:1px solid var(--rule);border-radius:var(--r-2)}
+  .scene h3{margin:0;font-size:var(--t-display);font-weight:600;color:var(--ink-0);text-wrap:balance}
+  .scene h4{margin:var(--s-7) 0 var(--s-2);font-size:var(--t-head);color:var(--ink-0)}
+  .scene .set{margin:var(--s-2) 0 var(--s-4);color:var(--ink-1);line-height:1.5;max-width:60ch}
+  .scene ol{list-style:none;margin:var(--s-5) 0 0;padding:0}
+  .scene li button{display:block;width:100%;text-align:left;background:none;border:0;border-left:3px solid transparent;
+    padding:var(--s-2) var(--s-3);color:inherit;font:inherit;cursor:pointer;border-radius:0}
+  .scene li button:hover{background:var(--inset)}
+  .scene li button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .scene li button.now{border-left-color:var(--accent);background:var(--inset)}
+  .scene .who{display:block;font-size:var(--t-sub);color:var(--ink-2)}
+  .scene .vk{display:block;font-family:var(--font-valkry);font-size:var(--t-valkry-lead);line-height:1.35;color:var(--ink-0)}
+  .scene .en{display:block;font-size:var(--t-body);line-height:1.5;color:var(--ink-1)}
+  .scene .say{min-height:1.5em;margin:var(--s-3) 0 0;color:var(--ink-1)}
 </style>
 </head>
 <body>
@@ -458,6 +472,7 @@ details.lesson .body{padding:0 var(--s-4) var(--s-4)}
 <main id="content">
 
   <section class="mode on" id="m-words" aria-labelledby="modename">
+    <section class="scene" id="scene" aria-labelledby="sceneT"></section>
     <button class="standing" id="standing" type="button" hidden></button>
     <div class="bar">
       <input type="search" id="q" placeholder="Search" aria-label="Search the lexicon">
@@ -977,6 +992,8 @@ function speakClaude(respell, btn, valkry){
     VOICE_LOG.lastError = "speak() rejected: " + (code || (err && err.message) || "no code");
     try { paintVoiceBar(); } catch(e){}
     if (code === "not_granted"){ CAP.tts = null; probeSpeak(); noVoice(btn); return; }
+    if (code === "stopped"){ if (activeCtl === btn) clearActive(); return; }
+    if (code === "no_gesture"){ noteUnder(btn, "Press once more."); if (activeCtl === btn) clearActive(); return; }
     if (code === "rate_limited" || code === "busy"){
       noteUnder(btn, code === "busy" ? "Listening to you. Press again when you have finished."
                                      : "Too many at once. A moment, then press again.");
@@ -4441,6 +4458,73 @@ function rerenderAll(){
   paintVoiceBar();
 })();
 
+
+/* ---- the draft scene: the new sound and grammar, to be judged by ear --------
+   Checked by valkry/draft/checker/scene.py. It uses words that are not yet in
+   the dictionary, so it stays apart from the lexicon and the drills. */
+var DRAFT_SCENE = {"title": "A kitchen, late", "setting": "A cold night. A mother at the stove. Her daughter comes in from the market. The grandmother is asleep.", "note": "A sample to test the sound of the language. Nobody in it is a character in the story.", "lines": [{"who": "Mother", "v": "Sannul, sannul! Krend ta glonsh! Gu hesisk!", "en": "Daughter! Shut the door! That wind!", "voice": "buttery", "gap": 0, "rate": 0.95}, {"who": "Daughter", "v": "Va, va! Da ve' du lekh te gu glersh.", "en": "Ow, ow! My hands are freezing.", "voice": "airy", "gap": 500, "rate": 0.95}, {"who": "Mother", "v": "Me hullom. Namommal na sommul.", "en": "Quietly. Your grandmother's asleep.", "voice": "buttery", "gap": 700, "rate": 0.95}, {"who": "Mother", "v": "La mavvul ta nold. To ke hanth ve gath ka?", "en": "Sit by the stove. What did you get?", "voice": "buttery", "gap": 500, "rate": 0.95}, {"who": "Daughter", "v": "Ve' hollurm khu sarisk ve gath. Me dav sikat.", "en": "I got bread and salt. For two coins.", "voice": "airy", "gap": 500, "rate": 0.95}, {"who": "Mother", "v": "Dav sikat ka? Gu gu! Salkar ve hakilik ka?", "en": "Two coins? Too much! Did the seller laugh?", "voice": "buttery", "gap": 350, "rate": 0.95}, {"who": "Daughter", "v": "Hu, hu. Sa ve gu hakilik.", "en": "Ha. He laughed a lot.", "voice": "airy", "gap": 350, "rate": 0.95}, {"who": "Mother", "v": "Tha, tha. Ta dovval mo.", "en": "Yes, yes. Do eat something.", "voice": "buttery", "gap": 500, "rate": 0.95}, {"who": "Daughter", "v": "Ommal. Vor dovval la ha dur khe, du' te tesh.", "en": "Mother. There are four meals here, but we are three.", "voice": "airy", "gap": 1200, "rate": 0.85}, {"who": "Mother", "v": "Ve' krev.", "en": "I know.", "voice": "buttery", "gap": 1100, "rate": 0.85}, {"who": "Daughter", "v": "Da ve' sovvon la skalth na vesh. Sa na noth sho nu vad.", "en": "My brother is standing watch on the wall. He won't come tonight.", "voice": "airy", "gap": 700, "rate": 0.85}, {"who": "Mother", "v": "Sa vad so, sa sho te naggul.", "en": "If he comes, he'll be hungry.", "voice": "buttery", "gap": 900, "rate": 0.85}, {"who": "Daughter", "v": "To dreld ka?", "en": "Are you afraid?", "voice": "airy", "gap": 900, "rate": 0.85}, {"who": "Mother", "v": "Ne. Ve' hovvam.", "en": "No. I'm waiting.", "voice": "buttery", "gap": 1100, "rate": 0.85}, {"who": "Daughter", "v": "So, ve' khu to sho hovvam.", "en": "Then I'll wait with you.", "voice": "airy", "gap": 800, "rate": 0.85}, {"who": "Mother", "v": "Ka? To ve nallom ka?", "en": "What was that? Did you hear it?", "voice": "buttery", "gap": 1400, "rate": 0.95}, {"who": "Daughter", "v": "Sa te hesisk ko.", "en": "It's the wind, I suppose.", "voice": "airy", "gap": 450, "rate": 0.95}, {"who": "Mother", "v": "Ne. Krend na krelk.", "en": "No. The door's opening.", "voice": "buttery", "gap": 600, "rate": 0.95}, {"who": "Son", "v": "Ommal, ommal! Gu glersh! Dovval dur ka?", "en": "Mother! It's so cold! Is there any food?", "voice": "rounded", "gap": 700, "rate": 0.95}, {"who": "Mother", "v": "Dur. Vor.", "en": "There is. Four.", "voice": "buttery", "gap": 1100, "rate": 0.85}], "peoples": [{"who": "First People", "v": "Klurd, kland, skalth. Glersh storsh. Klorsh, thunsh, dreld.", "en": "Stone, metal, wall. Cold river. Wound, fall, fear."}, {"who": "Second People", "v": "Ommal, tullam, mavvul. Hollurm, luggorm, halunnom.", "en": "Mother, child, fire. Bread, stew, blanket."}, {"who": "Third People", "v": "Sikat, keravis, kelist. Hakilik, tarikit, vikask.", "en": "Coin, price, trade. Laughter, dice, flee."}]};
+/* Little words that an English voice would read as English: to, me, he, do, ve. */
+var SAY_SMALL = {"ve'":"veh","ve":"veh","du'":"doo","du":"doo","ta":"tah","te":"teh","to":"toh","na":"nah","ne":"neh","nu":"noo",
+  "sa":"sah","me":"meh","mo":"moh","la":"lah","da":"dah","ka":"kah","ke":"keh","ko":"koh","gu":"goo","ha":"hah","hu":"hoo",
+  "khu":"koo","khe":"keh","so":"soh","tha":"thah","va":"vah","dur":"door","tesh":"tesh"};
+function sceneSay(v){
+  return v.replace(/[A-Za-z]+'?/g, function(w){
+    var r = SAY_SMALL[w.toLowerCase()]; if (!r) return w;
+    return w.charAt(0) !== w.charAt(0).toLowerCase() ? r.charAt(0).toUpperCase() + r.slice(1) : r;
+  });
+}
+(function(){
+  var host = document.getElementById("scene"); if (!host) return;
+  var btns = {}, hooked = false, playing = false, run = 0;
+  var t = el("h3", null, "Hear the new Valkry"); t.id = "sceneT"; host.appendChild(t);
+  host.appendChild(el("p","set", DRAFT_SCENE.setting + " Press play for the whole scene, or any line on its own."));
+  var go = el("button","act lit","Play the scene"); go.type = "button"; host.appendChild(go);
+  var say = el("p","say"); say.setAttribute("role","status"); host.appendChild(say);
+  function light(id){ for (var k in btns) btns[k].classList.toggle("now", k === id); }
+  function rest(msg){ playing = false; go.textContent = "Play the scene"; light(null); say.textContent = msg || ""; }
+  function speakLines(lines, whole){
+    var mine = ++run;
+    stopAll();
+    if (!TTS_ANSWERED && !CAPS_SETTLED) say.textContent = "Finding the voice\u2026";
+    (TTS_ANSWERED ? Promise.resolve() : capsReady()).then(function(){
+      if (mine !== run) return;
+      var v = CAP.tts;
+      if (!v || typeof v.speak !== "function"){ rest("No Claude voice in this view. Open this page in Chrome or Edge on a computer, or in the Claude desktop app."); return; }
+      if (!hooked && v.onLine){ hooked = true; v.onLine(function(e){ light(e && e.id && btns[e.id] ? e.id : null); }); }
+      say.textContent = ""; playing = whole; go.textContent = whole ? "Stop" : "Play the scene";
+      light(lines[0].id);
+      Promise.resolve(v.speak(lines, {language:"en"})).then(function(){ if (mine === run) rest(); }, function(err){
+        if (mine !== run) return;
+        var c = (err && err.code) || "";
+        rest(c === "stopped" ? "" : c === "rate_limited" ? "Too much speech for the moment. Try again in a few minutes."
+          : c === "busy" ? "The microphone is in use. Try again when it is off." : c === "no_gesture" ? "Press once more."
+          : c === "not_granted" ? "Reading aloud is turned off for this page. You can turn it on in the page\u2019s Permissions menu."
+          : "The voice failed part-way. Try again.");
+      });
+    });
+  }
+  function line(l, id, withGap){ var o = {text: sceneSay(l.v), voice: l.voice || "buttery", rate: l.rate || 0.9, language:"en", id:id}; if (withGap && l.gap) o.gapBeforeMs = l.gap; return o; }
+  function list(items, prefix){
+    var ol = el("ol");
+    items.forEach(function(l, i){
+      var li = el("li"), b = el("button"), id = prefix + i; b.type = "button";
+      b.appendChild(el("span","who", l.who));
+      var k = el("span","vk", l.v); k.setAttribute("lang","x-valkry"); b.appendChild(k);
+      b.appendChild(el("span","en", l.en));
+      b.addEventListener("click", function(){ speakLines([line(l, id)], false); });
+      btns[id] = b; li.appendChild(b); ol.appendChild(li);
+    });
+    host.appendChild(ol);
+  }
+  go.addEventListener("click", function(){
+    if (playing){ run++; stopAll(); rest(); return; }
+    speakLines(DRAFT_SCENE.lines.map(function(l, i){ return line(l, "sc" + i, true); }), true);
+  });
+  list(DRAFT_SCENE.lines, "sc");
+  host.appendChild(el("h4", null, "The three peoples"));
+  host.appendChild(el("p","set","Loose words, one people to a line, in one voice. Each should sound like it came from somewhere else. The names are placeholders."));
+  list(DRAFT_SCENE.peoples, "pp");
+})();
 </script>
 </body>
 </html>
