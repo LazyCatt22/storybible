@@ -52,7 +52,7 @@ SUB: Relic Wielder, House Idnir Wolb Ambradak
 - He does not push, throw or lift. He stops a thing, and the rest of the world keeps going.
 - He chooses what it stops against. Stopped against the ground, it stays exactly where it is, in the air if that is where it was. It does not fall, and it cannot be pushed aside. Stopped against the star, it no longer travels with the planet, and to anyone standing there it seems to shoot away at enormous speed.
 - A thing held against the ground will carry weight, and will block whatever runs into it. He can hold himself the same way, and then nothing weaker than a Relic can move him.
-- He can stop a living person. Blood, bone and organs all stop together. When he lets go they all start again together, and the person is alive and unharmed. For them no time has passed.
+- He can stop a living person. Their heart and organs go on working and they stay awake, and nothing else can move, not even their eyes. When he lets go they are unharmed.
 - He knows how fast everything near him is moving, and which way, without seeing it.
 - Letting go gives the movement back. The thing goes on with whatever it was doing before.
 - A held thing is perfectly steady, with nothing holding it up and no light around it. When he is using much of his power he stands among many hanging objects.
@@ -302,7 +302,7 @@ Most important first. Duplicates are merged. Where I say "my question", no agent
 
 None of this is canon. Best first.
 
-1. **He can only ever be perfectly still by using his power on himself.** Heavy gravity makes a man who stands still faint, so he is always shifting a little. Then one day the shifting stops, and so does his breath. If readers know his ordinary stillness, they will feel the difference. `3-look.md` section 2
+1. **He can only ever be perfectly still by using his power on himself.** Heavy gravity makes a man who stands still faint, so he is always shifting a little. Then one day the shifting stops. If readers know his ordinary stillness, they will feel the difference. `3-look.md` section 2
 2. **People who watch him in the morning see a man walking round a room, laying a hand on things.** His touch lasts until he next sleeps, so he does it early, in calm, while the hand is warm. `3-look.md` section 3
 3. **With a bare hand on the ground he could end a world.** The power page lets him stop a planet, and he must only touch it. Everyone who knows this would watch his gloves. **[editor]**, from `shortlisted-powers.md`
 4. **He leans on a stone the size of a car, hanging in the air, as easily as on a kitchen table.** He comes from a people who lean on everything. It shows a demigod, and it is funny. `reviews/look-2.md`, and already in the locked picture
