@@ -30,6 +30,7 @@ says how the power works. It does not say who has it, how a fight goes, or what 
   - With two people it is a tug of war, and the stronger one moves.
   - With thousands, everyone pulls a different way. The pulls cancel out and nobody can move.
   - The people tied do not need to know each other. One stranger whose path crossed the target's is enough.
+  - They do not need to have been there at the same time. It is enough that they both used the same spot while their ropes still lay there, which is about forty days.
   - The wielder can walk away. The knot holds without them.
 - **Haul.** They pull a rope, and the person is dragged backwards along the path they came, turn by turn, in reverse. It can be done to one person, or to everyone in a knot.
 - **Splice.** They join a person's rope to a path someone else has walked. That person's body then has to walk that path, step for step, wherever it goes.
@@ -43,12 +44,12 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 - **Haul has a speed.** Nobody is dragged back faster than they came.
 - **Crowds make it harder.** In a busy place the ropes lie on top of each other, and finding one person's takes longer. The same crowd gives the wielder more people to tie.
 - **A knot can be beaten from inside,** but only if everyone in it steps the same way at the same moment.
+- **A knot does not last.** The wielder can untie it whenever they choose. Otherwise it comes undone by itself after twenty-four hours, and sooner the more people are tied in it.
 - **The rope can be broken** by faster-than-light travel, or by one of Devansh's jumps.
 - **A Splice needs a real path.** Somebody must have walked it.
 
 **Still open**
-- Whether two people must have been at the crossing at the same time, or only used the same spot.
-- How a knot is undone, other than by the people in it.
+- How quickly a knot of thousands comes undone.
 - Whether the wielder leaves a rope too.
 
 ---
@@ -63,12 +64,12 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 - **They choose what it stops against,** and there are two choices.
   - **Against the ground.** The thing stays exactly where it is, as if fixed in the air. It does not fall, and it cannot be pushed aside.
   - **Against the star.** The thing stops moving with the planet. The planet rushes on without it, so to anyone standing there it seems to shoot away at enormous speed.
+- **It works on anything, living or not.** The wielder can stop a human being.
 - **Letting go gives the movement back.** When the wielder releases a thing, it goes on with whatever it was doing before.
 
 **The abilities**
-- **Hold.** They stop a thing against the ground. It hangs where it is and will carry weight, or block whatever runs into it.
+- **Hold.** They stop a thing against the ground. It hangs where it is and will carry weight, or block whatever runs into it. They can do the same to themselves, and then nothing weaker than a Relic can move them.
 - **Leave behind.** They stop a thing against the star. The planet's own speed does the damage. The wielder adds no force.
-- **Root.** They hold what they are wearing against the ground, and nothing weaker than a Relic can move them.
 - **Feel.** They know how fast everything near them is moving, and which way, without seeing it.
 - **Release.** They choose when a held thing starts moving again. Until then it waits.
 
@@ -80,9 +81,8 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 **Limits**
 - **They must touch it first,** with a bare hand. After that they can stop it from a distance, until they next sleep.
 - **The time of day sets the direction.** They cannot aim a thing that is left behind. The planet moves one way through space, and where the wielder is standing on it decides which way that is for them. At midday and at midnight things fly off sideways, in opposite directions. At dusk they go up. At dawn they go into the ground.
-- **Living bodies cannot be stopped.** Clothes, armour and dead bodies can.
 - **Only the thing they touched stops.** Anything loose inside it or on it keeps moving.
-- **Heavier things are harder.** As it stands: about forty tonnes for a whole day, a warship for a few seconds, and thirty things at once.
+- **Thirty things at once.** There is no limit on size. They can stop a planet. A planet stopped against its star has nothing keeping it in orbit, and it falls into the star.
 
 **Still open**
-- Whether the weight limit stays, or whether the wielder can stop something as large as a planet. A planet stopped against its star has nothing keeping it in orbit, and it falls into the star.
+- Whether a person held against the ground can still breathe, think and speak.
