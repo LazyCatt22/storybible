@@ -104,3 +104,17 @@ To settle at the merge:
 
 The author's to answer, none of it blocking stage two: whether priests argue; whether the dead are
 counted by name; whether the three peoples are the ones behind the recorded name-groups.
+
+## The author's notes on the first scene
+
+- Right direction, but the lines are short and sound robotic. Speech must run to natural length.
+- He wants feeling in how lines are said. The voice takes no acting directions, only pace and pause,
+  so feeling goes into the words, the pace and the silences.
+- By his ear: Buttery is a man's voice; Airy and Rounded sound like the same person. Never cast those
+  two in one scene.
+- Soldiers talk like people. Keep the tone, drop the clipped grammar. This replaces the on-duty part
+  of decision 2.
+- The three peoples are not yet confirmed by ear. His "no" was about the characters' voices.
+- The app becomes one page: scenes, and a character who answers his English in Valkry. No words,
+  lines, drill, rules or speak tabs. The old app and its information are in `valkry/archive/`.
+- He said go to the five word-building agents.

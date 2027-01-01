@@ -1,0 +1,21 @@
+{
+ "id": "wall",
+ "title": "On the wall",
+ "setting": "Two soldiers, the last watch of the night.",
+ "partner": {
+  "name": "Soldier",
+  "label": "the soldier",
+  "voice": "buttery",
+  "brief": "A soldier."
+ },
+ "lines": [
+  {
+   "who": "Soldier",
+   "v": "Gu glersh.",
+   "en": "It's so cold.",
+   "voice": "buttery",
+   "pace": 0.95,
+   "gap": 0
+  }
+ ]
+}

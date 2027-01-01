@@ -1,0 +1,3654 @@
+[
+{
+"v": "-en",
+"pos": "suf.",
+"m": "the single seat; the one of.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-eth",
+"pos": "suf.",
+"m": "of; belonging to. The old genitive, and it takes the stress.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-har",
+"pos": "suf.",
+"m": "a body of people. The worn shape of `-khar`.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-kar",
+"pos": "suf.",
+"m": "the one who; and, of a machine, the thing that does it.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-khar",
+"pos": "suf.",
+"m": "a body of people.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-n",
+"pos": "suf.",
+"m": "a state. Dead; do not build with it.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-thar",
+"pos": "suf.",
+"m": "a seat; a holding.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-thuun",
+"pos": "suf.",
+"m": "an office; lordship.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-uun",
+"pos": "suf.",
+"m": "an office. The older form of `-thuun`.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-var",
+"pos": "stem",
+"m": "no source.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-vurn",
+"pos": "suf.",
+"m": "of the fleet.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "-y",
+"pos": "suf.",
+"m": "the whole body of them, taken as one thing.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "da",
+"pos": "part.",
+"m": "of — marks the possessor, which comes first.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "dakh",
+"pos": "v.",
+"m": "to kill in combat; to put an enemy down.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "dakrulk",
+"pos": "n.",
+"m": "a hammer",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "First"
+},
+{
+"v": "dalk",
+"pos": "v.",
+"m": "to make; to build; to fashion.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "dannom",
+"pos": "n.",
+"m": "the heart.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "kern"
+},
+{
+"v": "dansevh",
+"pos": "v.",
+"m": "to love.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "kernsevh"
+},
+{
+"v": "dav",
+"pos": "num.",
+"m": "two.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "davvekh",
+"pos": "num.",
+"m": "twenty",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": ""
+},
+{
+"v": "de",
+"pos": "part.",
+"m": "in order to, so that; closes the aim, which comes first",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
+"layer": ""
+},
+{
+"v": "deddav",
+"pos": "num.",
+"m": "twelve",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": ""
+},
+{
+"v": "deddekh",
+"pos": "num.",
+"m": "a hundred",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": ""
+},
+{
+"v": "dekh",
+"pos": "num.",
+"m": "ten.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "dekhnoth",
+"pos": "n.",
+"m": "a ten-night; the soldier's reckoning period.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "dekkar",
+"pos": "n.",
+"m": "a squad.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "dekhkar"
+},
+{
+"v": "dekken",
+"pos": "num.",
+"m": "eleven",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": ""
+},
+{
+"v": "dettesh",
+"pos": "num.",
+"m": "thirteen",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": ""
+},
+{
+"v": "do",
+"pos": "part.",
+"m": "undergone. Puts the thing acted on into the subject slot and takes the actor out.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "dorn",
+"pos": "v.",
+"m": "to carry; to bear — a body, a pack, a name.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "dornkar",
+"pos": "n.",
+"m": "a bearer: stretcher-crew, body-detail, the man under the load.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "dorsh",
+"pos": "n.",
+"m": "the body; a living body.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "vhelk"
+},
+{
+"v": "doth",
+"pos": "num.",
+"m": "eight.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "dovval",
+"pos": "n., v.",
+"m": "to eat. As a noun, a meal, a ration.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "thulk"
+},
+{
+"v": "dral",
+"pos": "v.",
+"m": "to rise; to stand up.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "kanth"
+},
+{
+"v": "drath",
+"pos": "v.",
+"m": "to break; to lose the Quiet; to panic. Of a man, not of a thing.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Drathskar",
+"pos": "n.",
+"m": "the breaking-stop; the Sevkar's pulse that resyncs a squad losing its discipline.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "dreld",
+"pos": "n., v.",
+"m": "to fear. As a noun, fear.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "gurkh"
+},
+{
+"v": "dremmol",
+"pos": "n.",
+"m": "a widow or widower.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "drenmald"
+},
+{
+"v": "dren",
+"pos": "n., v.",
+"m": "the dead; a corpse. As a verb, to die.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drendorn",
+"pos": "n.",
+"m": "the carrying of the dead; a soldier's borne names.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drenharn",
+"pos": "n.",
+"m": "the bones of the dead; what is carried when a body cannot be.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drenkhar",
+"pos": "n.",
+"m": "one's own dead; the family dead a soldier carries and recites.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drenlurth",
+"pos": "n.",
+"m": "the oldest dead of a line; the ancestors no one living met.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "drentolk"
+},
+{
+"v": "drenn-",
+"pos": "stem",
+"m": "the dead.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "Drennar",
+"pos": "n.",
+"m": "Marthar rank 3; a veteran squad member — the one who has stood among the dead.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Drennvar",
+"pos": "n.",
+"m": "the Korven's vault division on Therrad.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Drennvurn",
+"pos": "n.",
+"m": "Kharvurn rank 3; chief petty officer.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drensevh",
+"pos": "v.",
+"m": "to mourn; to keep one's dead inwardly. Takes no object.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drenthar",
+"pos": "n.",
+"m": "ground the order holds because its dead are in it.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drenvad",
+"pos": "n.",
+"m": "the coming-dead; the next names on the cloth. What a Drennar calls a Veln when he is not being kind.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drenvhen",
+"pos": "n.",
+"m": "a dead world; one the order lost, or that died before they came.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drev-",
+"pos": "stem",
+"m": "no source.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "Drevath",
+"pos": "n.",
+"m": "Vaeltharn rank 4; a Council Elder.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Drevathar",
+"pos": "n.",
+"m": "the Drevathar; the Council of Elders.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Drevhar",
+"pos": "n.",
+"m": "a small reconnaissance drone carried by squad scouts.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drok",
+"pos": "v.",
+"m": "to go.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "drond",
+"pos": "n.",
+"m": "the deck.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "vand"
+},
+{
+"v": "drostend",
+"pos": "n.",
+"m": "a patrol; a turn of duty spent going.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "drok-helth"
+},
+{
+"v": "drud",
+"pos": "n.",
+"m": "armour; plate.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "kalth"
+},
+{
+"v": "drunsh",
+"pos": "n.",
+"m": "the hull.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "thurd"
+},
+{
+"v": "du",
+"pos": "part.",
+"m": "plural — more than one, count not given.",
+"reg": "grammatical",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "du'",
+"pos": "pron.",
+"m": "we; us.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "du-",
+"pos": "pref.",
+"m": "the whole body of.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "Dukhar",
+"pos": "n.",
+"m": "the peoples; the Velakhar Senate.",
+"reg": "common",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "dulk",
+"pos": "n.",
+"m": "a captive; one held.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "dur",
+"pos": "v.",
+"m": "there is; to stand in the world. Negated with `nu`: `Gond nu dalth.` — there is nothing.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "dalth"
+},
+{
+"v": "en",
+"pos": "num.",
+"m": "one.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "eth",
+"pos": "n.",
+"m": "breath; the held breath.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Ethvurn",
+"pos": "n.",
+"m": "Ethvurn-class cruiser; the fleet's workhorse.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "ga",
+"pos": "part.",
+"m": "can; do ga: be allowed; he ga: let; kha ga: might",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
+"layer": ""
+},
+{
+"v": "galth",
+"pos": "n.",
+"m": "a field; tilled ground.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "gan",
+"pos": "n., v.",
+"m": "blood. As a verb, to swear a blood-oath.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "gandrath",
+"pos": "n.",
+"m": "oath-break, and the one who breaks an oath.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "ganhar",
+"pos": "n.",
+"m": "a household; a family as a body under one roof.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "gankar",
+"pos": "n.",
+"m": "a blood relation; kin by birth rather than by oath or banner.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "gankherth",
+"pos": "n.",
+"m": "an oath; the sworn word as a thing.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "gansarn",
+"pos": "n.",
+"m": "the family name; the line a person descends in.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "gath",
+"pos": "v.",
+"m": "to take; to take in.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "gathkhar",
+"pos": "n.",
+"m": "the absorbed; peoples taken in under the banner.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "gathvhen",
+"pos": "n.",
+"m": "an absorbed world.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "gavvom",
+"pos": "n.",
+"m": "son.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "galk"
+},
+{
+"v": "ge",
+"pos": "part.",
+"m": "for; on behalf of.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "glenth",
+"pos": "v.",
+"m": "to push.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "vorkh"
+},
+{
+"v": "glersh",
+"pos": "n.",
+"m": "cold, as a state.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "thand"
+},
+{
+"v": "glonsh",
+"pos": "v.",
+"m": "to shut; to close.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "thokh"
+},
+{
+"v": "go",
+"pos": "part.",
+"m": "because.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "gothrunsh",
+"pos": "n.",
+"m": "thunder",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "First"
+},
+{
+"v": "grald",
+"pos": "n.",
+"m": "the face.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "vend"
+},
+{
+"v": "grelth",
+"pos": "n.",
+"m": "a day; the working light.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "dorth"
+},
+{
+"v": "grunth",
+"pos": "v.",
+"m": "to dig.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "geld"
+},
+{
+"v": "gu",
+"pos": "part.",
+"m": "many; a great number.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "gulsh",
+"pos": "n.",
+"m": "the throat.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "vulth"
+},
+{
+"v": "gummal",
+"pos": "n.",
+"m": "the mouth.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "murth"
+},
+{
+"v": "ha",
+"pos": "part.",
+"m": "this; here; held; within the line.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "hakilik",
+"pos": "n., v.",
+"m": "to laugh. As a noun, laughter.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "gald"
+},
+{
+"v": "halk",
+"pos": "n.",
+"m": "the left; the left side.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "halunnom",
+"pos": "n.",
+"m": "a blanket",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Second"
+},
+{
+"v": "Halvethun",
+"pos": "n.",
+"m": "the High Priest; head of the Vaeltharn.",
+"reg": "sacred",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "hanth",
+"pos": "n.",
+"m": "a thing; a matter; the case.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "gond"
+},
+{
+"v": "harn",
+"pos": "n.",
+"m": "bone.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "havisat",
+"pos": "n.",
+"m": "a guest",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "he",
+"pos": "part.",
+"m": "causative — had it done.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "hekh",
+"pos": "v.",
+"m": "to lose — a man, a world, an argument.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "hesh",
+"pos": "v.",
+"m": "to abandon; to leave people where they stand; to walk away from a line.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "heshkar",
+"pos": "n.",
+"m": "one who walks away; the man who left a line standing.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "hesisk",
+"pos": "n.",
+"m": "wind.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "sulth"
+},
+{
+"v": "ho",
+"pos": "part.",
+"m": "seen. It came in through the body.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "hollurm",
+"pos": "n.",
+"m": "bread",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Second"
+},
+{
+"v": "hov",
+"pos": "n.",
+"m": "the sky.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "sord"
+},
+{
+"v": "hov-hov",
+"pos": "n.",
+"m": "said on lifting a small child",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "High"
+},
+{
+"v": "hovvam",
+"pos": "v.",
+"m": "to wait.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "hend"
+},
+{
+"v": "hu",
+"pos": "part.",
+"m": "laughter, said twice or more",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
+"layer": ""
+},
+{
+"v": "hullom",
+"pos": "n.",
+"m": "quiet; ordinary stillness.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "keln"
+},
+{
+"v": "huln",
+"pos": "n.",
+"m": "the empty; hollowness — the state in which the Nhar find nothing to take.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "hulsh",
+"pos": "n.",
+"m": "smoke.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "rulk"
+},
+{
+"v": "hunnal",
+"pos": "n.",
+"m": "a house; a dwelling.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "helk"
+},
+{
+"v": "ka",
+"pos": "part.",
+"m": "question — closes every question.",
+"reg": "grammatical",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "kadrunth",
+"pos": "n.",
+"m": "a shield.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "gelth"
+},
+{
+"v": "kalisk",
+"pos": "n., v.",
+"m": "to read. As a noun, a reading; a written thing.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "nerk"
+},
+{
+"v": "kar",
+"pos": "n.",
+"m": "a soldier; one. The base of the Marthar's ladder, and what a Velakhar means by a soldier with no further word.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Karvurn",
+"pos": "n.",
+"m": "Kharvurn rank 2; petty officer.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "ke",
+"pos": "part.",
+"m": "which.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "kelist",
+"pos": "v.",
+"m": "to trade; to barter.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "nolk"
+},
+{
+"v": "keravis",
+"pos": "n.",
+"m": "a price",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "kerimat",
+"pos": "n.",
+"m": "red.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "sorth"
+},
+{
+"v": "kesh",
+"pos": "num.",
+"m": "five.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "kha",
+"pos": "part.",
+"m": "would; the irrealis.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "khar",
+"pos": "n.",
+"m": "kin; a host; a people, taken as one body. Takes in absorbed worlds and war-orphans.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Kharthar",
+"pos": "n.",
+"m": "Kharthar-class carrier.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Kharvurn",
+"pos": "n.",
+"m": "the Kharvurn; the Velakhar Fleet — the dark-host, the host gathered in the void.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Kharvurn-en",
+"pos": "n.",
+"m": "Kharvurn rank 7; commodore.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Kharvurn-thuun",
+"pos": "n.",
+"m": "Kharvurn rank 9; Fleet Admiral.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "khe",
+"pos": "part.",
+"m": "although, but; closes the clause being granted",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
+"layer": ""
+},
+{
+"v": "khem",
+"pos": "n.",
+"m": "a moment",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "High"
+},
+{
+"v": "kherth",
+"pos": "n., v.",
+"m": "to pronounce; to give the word. As a noun, an order given, a ruling.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "kho",
+"pos": "part.",
+"m": "that; out there; beyond the line; not ours.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "khu",
+"pos": "part.",
+"m": "alongside; in company with. Of a person, never of a thing.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "kland",
+"pos": "n.",
+"m": "metal; iron.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "nurd"
+},
+{
+"v": "klonth",
+"pos": "v.",
+"m": "to lift.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "ralk"
+},
+{
+"v": "klorsh",
+"pos": "n.",
+"m": "a wound; an open wound.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "rakh"
+},
+{
+"v": "klurd",
+"pos": "n.",
+"m": "stone.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "kurd"
+},
+{
+"v": "ko",
+"pos": "part.",
+"m": "inferred. Nobody saw it; this is what the ground says.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "kodrelth",
+"pos": "n.",
+"m": "an anvil",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "First"
+},
+{
+"v": "korth",
+"pos": "n., v.",
+"m": "the pyre-rite. As a verb, to burn.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "korthnoth",
+"pos": "n.",
+"m": "the burn-night; the night the pyres are lit after an action.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "korv-",
+"pos": "stem",
+"m": "no source.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "Korven",
+"pos": "n.",
+"m": "the Korven; the Velakhar engineering pillar.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Korvuun",
+"pos": "n.",
+"m": "a Korven master running his own workshop.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Korvuun-en",
+"pos": "n.",
+"m": "First Maker; head of the Korven.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "kransh",
+"pos": "n.",
+"m": "a tooth.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "gakh"
+},
+{
+"v": "krelk",
+"pos": "v.",
+"m": "to open.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "velth"
+},
+{
+"v": "krend",
+"pos": "n.",
+"m": "a door; a gate; a gate-mouth.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "kend"
+},
+{
+"v": "kretark",
+"pos": "n.",
+"m": "a threshold",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "First"
+},
+{
+"v": "krev",
+"pos": "v.",
+"m": "to know.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "gelk"
+},
+{
+"v": "krevend",
+"pos": "v.",
+"m": "to teach.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "gelkthend"
+},
+{
+"v": "krevgath",
+"pos": "v.",
+"m": "to learn.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "gelkgath"
+},
+{
+"v": "krosh",
+"pos": "v.",
+"m": "to break a thing; to smash, to wreck.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "dralk"
+},
+{
+"v": "kullum",
+"pos": "n.",
+"m": "a kitchen",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Second"
+},
+{
+"v": "kuln",
+"pos": "n.",
+"m": "a hearth",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "High"
+},
+{
+"v": "la",
+"pos": "part.",
+"m": "at; in; on; and in time, during.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "lamullan",
+"pos": "n.",
+"m": "a cradle",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Second"
+},
+{
+"v": "lan",
+"pos": "num.",
+"m": "nine.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "Lan-kar",
+"pos": "n.",
+"m": "one of the Nine; the augmented commander of an Order.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Lan-kary",
+"pos": "n.",
+"m": "the Lan-kary; the augmented elite as one body.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "lannum",
+"pos": "v.",
+"m": "to heal; to tend.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "soth"
+},
+{
+"v": "lannumkar",
+"pos": "n.",
+"m": "a medic; the line's healer.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "sothkar"
+},
+{
+"v": "larsh",
+"pos": "n.",
+"m": "the skin.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "lurd"
+},
+{
+"v": "lavvam",
+"pos": "n.",
+"m": "cloth.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "thelk"
+},
+{
+"v": "le",
+"pos": "part.",
+"m": "the other one: he, she, it, when sa is somebody else",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
+"layer": ""
+},
+{
+"v": "lekelsh",
+"pos": "n.",
+"m": "a thing written by hand; a personal hand — a name on a Lock's stock, a Vaelkar's red line on his own robe.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "lekhskath"
+},
+{
+"v": "lekh",
+"pos": "n.",
+"m": "the hand.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "lo",
+"pos": "part.",
+"m": "that — joins a clause to a verb or a noun.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "lonhar",
+"pos": "n.",
+"m": "an orphanage; a foundling house.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "dalnkhar"
+},
+{
+"v": "lonnom",
+"pos": "v.",
+"m": "to want.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "vokh"
+},
+{
+"v": "lonnul",
+"pos": "n.",
+"m": "an orphan; a child with no living line.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "daln"
+},
+{
+"v": "loskalth",
+"pos": "n.",
+"m": "a dam",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "First"
+},
+{
+"v": "lu",
+"pos": "part.",
+"m": "soothing, said twice or more",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
+"layer": ""
+},
+{
+"v": "luggorm",
+"pos": "n.",
+"m": "a stew",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Second"
+},
+{
+"v": "lunth",
+"pos": "v.",
+"m": "to hide; to conceal.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "kheld"
+},
+{
+"v": "lurth",
+"pos": "n.",
+"m": "an elder; a senior of the line; the one the names are recited to. Also how the language says old of a person.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "tolk"
+},
+{
+"v": "ma",
+"pos": "part.",
+"m": "all; every one of them.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "magrund",
+"pos": "n.",
+"m": "a mountain",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "First"
+},
+{
+"v": "marth",
+"pos": "n.",
+"m": "the line; the battle-line; rank.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "marth-",
+"pos": "stem",
+"m": "the line.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "Marthar",
+"pos": "n.",
+"m": "the Marthar; the Velakhar military pillar. Also a line-fortress, a great wall.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Marthar-en",
+"pos": "n.",
+"m": "Marthar rank 7; battalion or regimental commander.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Marthar-kar",
+"pos": "n.",
+"m": "Marthar rank 8; field-general, commanding a sector force.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Marthar-thuun",
+"pos": "n.",
+"m": "Marthar rank 9; Lord of the Line.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Marthar-vurn",
+"pos": "n.",
+"m": "Kharvurn rank 8; admiral.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Marthuun",
+"pos": "n.",
+"m": "Marthar rank 5; lieutenant, line-officer.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Marthuunvurn",
+"pos": "n.",
+"m": "Kharvurn rank 5; lieutenant.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "mavvul",
+"pos": "n.",
+"m": "fire.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "lorn"
+},
+{
+"v": "me",
+"pos": "part.",
+"m": "by means of. Of a thing used, never of a person.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "mev",
+"pos": "n.",
+"m": "before; the time earlier.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "venth"
+},
+{
+"v": "mo",
+"pos": "part.",
+"m": "the order you are asking for. Between equals, and from anyone to the Quiet.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "mollan",
+"pos": "n., v.",
+"m": "to drink. As a noun, a drink.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "sulk"
+},
+{
+"v": "mollum",
+"pos": "n., v.",
+"m": "to weep. As a noun, grief.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "molth"
+},
+{
+"v": "moln",
+"pos": "n.",
+"m": "a spouse; the sworn partner, husband or wife.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "mald"
+},
+{
+"v": "motrelsh",
+"pos": "n.",
+"m": "an engine",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "First"
+},
+{
+"v": "mu",
+"pos": "part.",
+"m": "none; not one.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "mun",
+"pos": "n., v.",
+"m": "a birth. As a verb, to be born.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "vhend"
+},
+{
+"v": "na",
+"pos": "part.",
+"m": "now; ongoing.",
+"reg": "grammatical",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "naggul",
+"pos": "n.",
+"m": "hunger.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "nulth"
+},
+{
+"v": "nal",
+"pos": "v.",
+"m": "to live.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "vhakh"
+},
+{
+"v": "nalk",
+"pos": "n.",
+"m": "a road; a path.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "nallom",
+"pos": "v.",
+"m": "to hear; to listen.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "mulk"
+},
+{
+"v": "nalth",
+"pos": "n.",
+"m": "white.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "namommal",
+"pos": "n.",
+"m": "a grandmother",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Second"
+},
+{
+"v": "naskorsh",
+"pos": "n.",
+"m": "hide, leather",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "First"
+},
+{
+"v": "ne",
+"pos": "part.",
+"m": "no.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "nelsh",
+"pos": "n.",
+"m": "the eye.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "nelk"
+},
+{
+"v": "neris",
+"pos": "n.",
+"m": "a name in the ordinary sense; what a man is called.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "nakh"
+},
+{
+"v": "nerth",
+"pos": "v.",
+"m": "to think; to turn a thing over.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nhar",
+"pos": "n.",
+"m": "the enemy; the Choir. So absolute it became their proper name.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nhargan",
+"pos": "n.",
+"m": "enemy-blood; the accusation of taint.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nharvhen",
+"pos": "n.",
+"m": "a world the enemy holds.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nharvol",
+"pos": "n.",
+"m": "enemy-voice; said of a man who sings.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nimmol",
+"pos": "n.",
+"m": "a trinket",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "nold",
+"pos": "v.",
+"m": "to sit.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "norr",
+"pos": "num.",
+"m": "seven.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "norrvor",
+"pos": "n.",
+"m": "nonsense, loose talk",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "High"
+},
+{
+"v": "noth",
+"pos": "n.",
+"m": "night.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "noth-",
+"pos": "stem",
+"m": "night.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "Nothkar",
+"pos": "n.",
+"m": "Nothkar-class patrol corvette.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Nothkhar",
+"pos": "n.",
+"m": "the night-kin; the Kharvurn's sailors on long deep-sector tours.",
+"reg": "common",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nothskar",
+"pos": "n.",
+"m": "dawn; and the end of a watch.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Nothvurn",
+"pos": "n.",
+"m": "Nothvurn-class small-mission craft.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "novhad",
+"pos": "n.",
+"m": "dusk.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "nothvad"
+},
+{
+"v": "nu",
+"pos": "part.",
+"m": "not.",
+"reg": "grammatical",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "nu-",
+"pos": "pref.",
+"m": "un-; the lack of.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "nugan",
+"pos": "n.",
+"m": "a green recruit; the un-bled, the un-sworn.",
+"reg": "common",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nukhar",
+"pos": "n.",
+"m": "not-kin: an alien, an Imperial, a refugee, any outsider at all.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nukharvhen",
+"pos": "n.",
+"m": "a world held by outsiders generally, where `nharvhen` is specifically one the Choir hold.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nukrend",
+"pos": "n.",
+"m": "one under seal; a locked door in his own life.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "nukend"
+},
+{
+"v": "nukrev",
+"pos": "n.",
+"m": "not-knowing; a fool.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "nugelk"
+},
+{
+"v": "nulekh",
+"pos": "n.",
+"m": "handless; useless with his gear, and literal of a man who has lost one.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nusarn",
+"pos": "n.",
+"m": "the nameless; one struck out of the recitation.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nusketh",
+"pos": "n.",
+"m": "never.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nutivast",
+"pos": "n.",
+"m": "one who refused the banner. Said of a world more often than of a man.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "nukelk"
+},
+{
+"v": "nutond",
+"pos": "n.",
+"m": "a lie.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "nuvelit",
+"pos": "n.",
+"m": "unseen; the condition of not being found.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "nusath"
+},
+{
+"v": "nuvesh",
+"pos": "n.",
+"m": "no watch; he did not stand.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "nuvvom",
+"pos": "n.",
+"m": "mist; the spray-fog standing in the Fall's basin.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "vorn"
+},
+{
+"v": "olknoth",
+"pos": "n.",
+"m": "the dead middle of the night",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "High"
+},
+{
+"v": "ommal",
+"pos": "n.",
+"m": "mother.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "mern"
+},
+{
+"v": "or-",
+"pos": "pref.",
+"m": "undone; reversed.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "ordren",
+"pos": "n.",
+"m": "the risen tainted dead — the dead the Quiet did not take. Thrown at a person, the worst naming in the language.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "resinak",
+"pos": "n.",
+"m": "a rumour",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "rethak",
+"pos": "v.",
+"m": "to send.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "rolk"
+},
+{
+"v": "rilithat",
+"pos": "n.",
+"m": "an insult that wants an answer",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "rinat",
+"pos": "v.",
+"m": "to count.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "rond"
+},
+{
+"v": "rinisk",
+"pos": "n.",
+"m": "a needle",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "rivask",
+"pos": "n.",
+"m": "light.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "relth"
+},
+{
+"v": "rulth",
+"pos": "n.",
+"m": "anger.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third"
+},
+{
+"v": "sa",
+"pos": "pron.",
+"m": "he; she; it; they. Valkry does not gender the third person.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "sald",
+"pos": "v.",
+"m": "to sell; to hand over; to give up a thing that was not yours to give.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "salidak",
+"pos": "n.",
+"m": "a bargain",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "salkar",
+"pos": "n.",
+"m": "a seller; one who would hand his own across.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "saldkar"
+},
+{
+"v": "sannul",
+"pos": "n.",
+"m": "daughter.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "melk"
+},
+{
+"v": "sarisk",
+"pos": "n.",
+"m": "salt.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "mesh"
+},
+{
+"v": "sarn",
+"pos": "n., v.",
+"m": "a name — the thing recited, engraved inside the Marlock, embroidered on the prayer-cloth, burned into the Register and cut into a mask. As a verb, to name.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "sarnkorth",
+"pos": "n., v.",
+"m": "the burning of a name — into a marker, into a pyre-list, into the Register.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "sarnthar",
+"pos": "n.",
+"m": "a name-hold: the inner plate of a Marlock, a carved seat in the Silence Hall, any surface that holds names.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "sarnvesh",
+"pos": "n.",
+"m": "the recitation; the daily keeping of the dead names.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "sav",
+"pos": "num.",
+"m": "six.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "savik",
+"pos": "v.",
+"m": "to follow.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "lond"
+},
+{
+"v": "se",
+"pos": "part.",
+"m": "and; closes a clause when more is coming",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
+"layer": ""
+},
+{
+"v": "sekh",
+"pos": "n., v.",
+"m": "the sekh rite. As a verb, to silence — to put down the risen dead.",
+"reg": "sacred",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "selikast",
+"pos": "n.",
+"m": "a contract",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "selk",
+"pos": "n.",
+"m": "a mark; a sigil; a maker's mark.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "Sev",
+"pos": "n.",
+"m": "the address form of `Sevkar` and `Sevvurn`. Not available to `Sevthuun`.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "sev-",
+"pos": "stem",
+"m": "the kept; the watch kept over soldiers.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "sevh",
+"pos": "n., v.",
+"m": "the kept. As a verb, to keep, to hold. Cut into the right-hand statue at the Fall as SEVH.",
+"reg": "common",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Sevhar",
+"pos": "n.",
+"m": "the Sevhar; the ruling council of the four pillar-heads. Also the Sevhar Pulse.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Sevkar",
+"pos": "n.",
+"m": "Marthar rank 4; squad sergeant. Addressed as `Sev`.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Sevthuun",
+"pos": "n.",
+"m": "Marthar rank 6; captain. Never shortened.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Sevthuunvurn",
+"pos": "n.",
+"m": "Kharvurn rank 6; captain.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Sevvurn",
+"pos": "n.",
+"m": "Kharvurn rank 4; ensign. Addressed as `Sev`.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "sho",
+"pos": "part.",
+"m": "future; not-yet.",
+"reg": "grammatical",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "shurn",
+"pos": "n.",
+"m": "the Empire; the Cindrel Imperium.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "shurneth",
+"pos": "gen.",
+"m": "of the Empire; Imperial.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Shurnhesh",
+"pos": "n.",
+"m": "the Abandonment — what the Empire did when the Navigators were pulled.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "shurnkar",
+"pos": "n.",
+"m": "an Imperial; a man of the Empire. Turned on a Velakhar: he signs, he files, he walks away.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "shurnsald",
+"pos": "n.",
+"m": "the Empire-sale: abandoning people to save cost, and the man who does it.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "shurnvhen",
+"pos": "n.",
+"m": "an Imperial world.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "sikat",
+"pos": "n.",
+"m": "a coin",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "skalhar",
+"pos": "n.",
+"m": "a city.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "gurthkhar"
+},
+{
+"v": "skalkar",
+"pos": "n.",
+"m": "a neighbour",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "High"
+},
+{
+"v": "skalth",
+"pos": "n.",
+"m": "a wall.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "gurth"
+},
+{
+"v": "skar",
+"pos": "v.",
+"m": "to stop.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "skarsh",
+"pos": "n.",
+"m": "a scar.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "sarth"
+},
+{
+"v": "skelsh",
+"pos": "v.",
+"m": "to cut; to inscribe.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "skath"
+},
+{
+"v": "skenth",
+"pos": "v.",
+"m": "to find.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "vond"
+},
+{
+"v": "skern",
+"pos": "n.",
+"m": "a ship.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "vhorn"
+},
+{
+"v": "skernkhar",
+"pos": "n.",
+"m": "a ship's company; the crew as kin.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "vhornkhar"
+},
+{
+"v": "sketh",
+"pos": "n.",
+"m": "always; without end. Emphatic only — the habitual is already the unmarked clause.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "skov",
+"pos": "n.",
+"m": "a blade.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "khald"
+},
+{
+"v": "skurth",
+"pos": "n.",
+"m": "a weapon.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "kald"
+},
+{
+"v": "so",
+"pos": "part.",
+"m": "if.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "soln",
+"pos": "n.",
+"m": "a rite.",
+"reg": "sacred",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "sorkh"
+},
+{
+"v": "sommul",
+"pos": "n., v.",
+"m": "to sleep. As a noun, sleep.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "surk"
+},
+{
+"v": "sovvon",
+"pos": "n.",
+"m": "a sibling, brother or sister.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "thevh"
+},
+{
+"v": "stalsh",
+"pos": "v.",
+"m": "to throw.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "torkh"
+},
+{
+"v": "stend",
+"pos": "n.",
+"m": "a watch; a turn of duty; a shift.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "helth"
+},
+{
+"v": "sterk",
+"pos": "v.",
+"m": "to refuse; to deny. `Nek.` is the flat refusal a man gives an order he will not carry.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "nek"
+},
+{
+"v": "storsh",
+"pos": "n.",
+"m": "a river; moving water.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "larkh"
+},
+{
+"v": "stulth",
+"pos": "n.",
+"m": "the head.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "kolth"
+},
+{
+"v": "su",
+"pos": "part.",
+"m": "from; out of; since.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "sul",
+"pos": "n.",
+"m": "after; the time later.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "vonth"
+},
+{
+"v": "summorm",
+"pos": "n.",
+"m": "warmth, warm",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Second"
+},
+{
+"v": "ta",
+"pos": "part.",
+"m": "the order you are answerable for. Downward through a chain.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "tarikit",
+"pos": "n.",
+"m": "dice",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "tark",
+"pos": "n.",
+"m": "the ground; earth underfoot.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "te",
+"pos": "part.",
+"m": "is — stands as. The spoken copula.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "telik",
+"pos": "v.",
+"m": "to speak; to say.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "tekh"
+},
+{
+"v": "terisk",
+"pos": "n.",
+"m": "a cord.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "relk"
+},
+{
+"v": "tesh",
+"pos": "num.",
+"m": "three.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "tha",
+"pos": "part.",
+"m": "yes.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "thaddun",
+"pos": "n.",
+"m": "father.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "gorn"
+},
+{
+"v": "thalarsh",
+"pos": "n.",
+"m": "a shoe",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "First"
+},
+{
+"v": "thalk",
+"pos": "n.",
+"m": "the foot.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "thar",
+"pos": "n.",
+"m": "held ground; a fortress; a position.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Tharen",
+"pos": "n.",
+"m": "a sector-governor; the Leadership's governing tier.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Tharven",
+"pos": "n.",
+"m": "the Tharven; the Korven's isolated-world division, the Outer Forges.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Tharvurn",
+"pos": "n.",
+"m": "Tharvurn-class dreadnought.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "thend",
+"pos": "v.",
+"m": "to give; to hand across.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "thern",
+"pos": "n.",
+"m": "a year.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "nolth"
+},
+{
+"v": "thersh",
+"pos": "n.",
+"m": "the right.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "merk"
+},
+{
+"v": "theshkar",
+"pos": "n.",
+"m": "a left-handed person",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "High"
+},
+{
+"v": "tho",
+"pos": "part.",
+"m": "when.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "thol",
+"pos": "n.",
+"m": "the void; the deep between stars.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "molk"
+},
+{
+"v": "thrund",
+"pos": "n.",
+"m": "strength.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "garth"
+},
+{
+"v": "thu",
+"pos": "part.",
+"m": "again; still",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
+"layer": ""
+},
+{
+"v": "thunsh",
+"pos": "v.",
+"m": "to fall.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "nurkh"
+},
+{
+"v": "thurk",
+"pos": "v.",
+"m": "to hate.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "thush",
+"pos": "v.",
+"m": "to forget; to let go of a name.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "halth"
+},
+{
+"v": "tilisat",
+"pos": "n.",
+"m": "a star.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "kaln"
+},
+{
+"v": "tirik",
+"pos": "v.",
+"m": "to run.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "drolk"
+},
+{
+"v": "tirivis",
+"pos": "n.",
+"m": "a small bird",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "tivast",
+"pos": "n.",
+"m": "the banner; the standard.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "kelk"
+},
+{
+"v": "tivastvhen",
+"pos": "n.",
+"m": "a world under the banner.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "kelkvhen"
+},
+{
+"v": "to",
+"pos": "pron.",
+"m": "you.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "tolsh",
+"pos": "n.",
+"m": "the ear.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "lavh"
+},
+{
+"v": "tond",
+"pos": "n.",
+"m": "a word; a thing said.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First"
+},
+{
+"v": "tor",
+"pos": "n.",
+"m": "a dug pit; a grave.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Torvurn",
+"pos": "n.",
+"m": "Torvurn-class frigate.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "tovh",
+"pos": "n.",
+"m": "a friend.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "tovvan",
+"pos": "n.",
+"m": "a companion",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Second"
+},
+{
+"v": "tovveth",
+"pos": "n.",
+"m": "a favour between friends",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "High"
+},
+{
+"v": "trelsh",
+"pos": "n.",
+"m": "a tool.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "darn"
+},
+{
+"v": "tronth",
+"pos": "n.",
+"m": "pain.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "nard"
+},
+{
+"v": "trulk",
+"pos": "v.",
+"m": "to pull.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "First",
+"was": "tulk"
+},
+{
+"v": "tu",
+"pos": "part.",
+"m": "few; not enough of them.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "tullam",
+"pos": "n.",
+"m": "a child; any child, one's own or not.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "telk"
+},
+{
+"v": "tunnorm",
+"pos": "n.",
+"m": "a season.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "kelth"
+},
+{
+"v": "ullorm",
+"pos": "n.",
+"m": "weariness; the end of a long tour or a long watch.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "dolth"
+},
+{
+"v": "va",
+"pos": "part.",
+"m": "a cry of pain",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
+"layer": ""
+},
+{
+"v": "vad",
+"pos": "v.",
+"m": "to come.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vael",
+"pos": "n.",
+"m": "the Quiet; sacred silence; the state the Choir cannot enter. Also the lay clipping of `Vaelthuun`.",
+"reg": "sacred",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Vaeleth",
+"pos": "n.",
+"m": "of the Quiet.",
+"reg": "sacred",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Vaelkar",
+"pos": "n.",
+"m": "the keeper of the Quiet; a posting's commander-priest. Vaeltharn rank 3.",
+"reg": "sacred",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vaellekh",
+"pos": "n., v.",
+"m": "to bless. As a noun, a blessing.",
+"reg": "sacred",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Vaeltharn",
+"pos": "n.",
+"m": "the Vaeltharn; the Velakhar religious pillar, the Temple.",
+"reg": "sacred",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Vaelthuun",
+"pos": "n.",
+"m": "the Quiet Lord. Priest-only in prayer, and the one word permitted a held vowel.",
+"reg": "sacred",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vaelvesh",
+"pos": "n., v.",
+"m": "to pray. As a noun, the daily prayer.",
+"reg": "sacred",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vakkar",
+"pos": "n.",
+"m": "a levy; a soldier from an absorbed population.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "High",
+"was": "vadkar"
+},
+{
+"v": "Valkar",
+"pos": "n.",
+"m": "House Valkar, the Great House whose old tongue Valkry descends from.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Valkry",
+"pos": "n.",
+"m": "the Velakhar tongue — the Valkar manner of speaking.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vallon",
+"pos": "n.",
+"m": "water.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Second",
+"was": "larth"
+},
+{
+"v": "ve",
+"pos": "part.",
+"m": "past.",
+"reg": "grammatical",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "ve'",
+"pos": "pron.",
+"m": "I; me.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "Velakhar",
+"pos": "n.",
+"m": "the Velakhar; Kin of the Quiet.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "velit",
+"pos": "v.",
+"m": "to see; to look at.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "sath"
+},
+{
+"v": "velitkar",
+"pos": "n.",
+"m": "a scout; a lookout.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "sathkar"
+},
+{
+"v": "veln",
+"pos": "n.",
+"m": "a recruit; the unblooded. Marthar rank 1.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "Velnvurn",
+"pos": "n.",
+"m": "Kharvurn rank 1; seaman.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vesh",
+"pos": "n., v.",
+"m": "the watch. As a verb, to keep watch, to guard, to stand. `Vesh.` is the acknowledgement: understood, held.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vesh-en-vesh",
+"pos": "n.",
+"m": "turn and turn about",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "High"
+},
+{
+"v": "veshkrend",
+"pos": "n.",
+"m": "a doorkeeper",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "First"
+},
+{
+"v": "Veshvurn",
+"pos": "n.",
+"m": "Veshvurn-class capital ship.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vha",
+"pos": "part.",
+"m": "to; toward; into.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "vhen",
+"pos": "n.",
+"m": "a world; an inhabited, settled world.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vhu",
+"pos": "part.",
+"m": "a cry of disgust",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
+"layer": ""
+},
+{
+"v": "vikask",
+"pos": "v.",
+"m": "to flee.",
+"reg": "common",
+"att": false,
+"src": "dictionary",
+"layer": "Third",
+"was": "vurd"
+},
+{
+"v": "visanat",
+"pos": "n.",
+"m": "good manners",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "Third"
+},
+{
+"v": "vo",
+"pos": "part.",
+"m": "told. It came by voice.",
+"reg": "grammatical",
+"att": false,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "vol",
+"pos": "n.",
+"m": "voice; song — the enemy's weapon. Said of a man, an accusation.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vor",
+"pos": "num.",
+"m": "four.",
+"reg": "",
+"att": true,
+"src": "dictionary",
+"layer": ""
+},
+{
+"v": "vorth",
+"pos": "n., v.",
+"m": "to fight. As a noun, a fight, a battle.",
+"reg": "high",
+"att": false,
+"src": "dictionary",
+"layer": "High"
+},
+{
+"v": "vos",
+"pos": "n.",
+"m": "the last one in a line",
+"reg": "common",
+"att": false,
+"src": "sound draft",
+"layer": "High"
+},
+{
+"v": "vurn",
+"pos": "n.",
+"m": "dark; darkness.",
+"reg": "high",
+"att": true,
+"src": "dictionary",
+"layer": "High"
+}
+]

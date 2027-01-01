@@ -1,0 +1,173 @@
+{
+ "id": "kitchen",
+ "title": "A kitchen, late",
+ "setting": "A cold night. A mother at the stove. Her daughter comes in from the market. The grandmother is asleep.",
+ "partner": {
+  "name": "Mother",
+  "label": "the mother",
+  "voice": "glassy",
+  "brief": "A mother in her fifties."
+ },
+ "lines": [
+  {
+   "who": "Mother",
+   "v": "Sannul, sannul! Krend ta glonsh! Gu hesisk!",
+   "en": "Daughter! Shut the door! That wind!",
+   "voice": "glassy",
+   "pace": 0.95,
+   "gap": 0
+  },
+  {
+   "who": "Daughter",
+   "v": "Va, va! Da ve' du lekh te gu glersh.",
+   "en": "Ow, ow! My hands are freezing.",
+   "voice": "airy",
+   "pace": 0.95,
+   "gap": 500
+  },
+  {
+   "who": "Mother",
+   "v": "Me hullom. Namommal na sommul.",
+   "en": "Quietly. Your grandmother's asleep.",
+   "voice": "glassy",
+   "pace": 0.95,
+   "gap": 700
+  },
+  {
+   "who": "Mother",
+   "v": "La mavvul ta nold. To ke hanth ve gath ka?",
+   "en": "Sit by the stove. What did you get?",
+   "voice": "glassy",
+   "pace": 0.95,
+   "gap": 500
+  },
+  {
+   "who": "Daughter",
+   "v": "Ve' hollurm khu sarisk ve gath. Me dav sikat.",
+   "en": "I got bread and salt. For two coins.",
+   "voice": "airy",
+   "pace": 0.95,
+   "gap": 500
+  },
+  {
+   "who": "Mother",
+   "v": "Dav sikat ka? Gu gu! Salkar ve hakilik ka?",
+   "en": "Two coins? Too much! Did the seller laugh?",
+   "voice": "glassy",
+   "pace": 0.95,
+   "gap": 350
+  },
+  {
+   "who": "Daughter",
+   "v": "Hu, hu. Sa ve gu hakilik.",
+   "en": "Ha. He laughed a lot.",
+   "voice": "airy",
+   "pace": 0.95,
+   "gap": 350
+  },
+  {
+   "who": "Mother",
+   "v": "Tha, tha. Ta dovval mo.",
+   "en": "Yes, yes. Do eat something.",
+   "voice": "glassy",
+   "pace": 0.95,
+   "gap": 500
+  },
+  {
+   "who": "Daughter",
+   "v": "Ommal. Vor dovval la ha dur khe, du' te tesh.",
+   "en": "Mother. There are four meals here, but we are three.",
+   "voice": "airy",
+   "pace": 0.85,
+   "gap": 1200
+  },
+  {
+   "who": "Mother",
+   "v": "Ve' krev.",
+   "en": "I know.",
+   "voice": "glassy",
+   "pace": 0.85,
+   "gap": 1100
+  },
+  {
+   "who": "Daughter",
+   "v": "Da ve' sovvon la skalth na vesh. Sa na noth sho nu vad.",
+   "en": "My brother is standing watch on the wall. He won't come tonight.",
+   "voice": "airy",
+   "pace": 0.85,
+   "gap": 700
+  },
+  {
+   "who": "Mother",
+   "v": "Sa vad so, sa sho te naggul.",
+   "en": "If he comes, he'll be hungry.",
+   "voice": "glassy",
+   "pace": 0.85,
+   "gap": 900
+  },
+  {
+   "who": "Daughter",
+   "v": "To dreld ka?",
+   "en": "Are you afraid?",
+   "voice": "airy",
+   "pace": 0.85,
+   "gap": 900
+  },
+  {
+   "who": "Mother",
+   "v": "Ne. Ve' hovvam.",
+   "en": "No. I'm waiting.",
+   "voice": "glassy",
+   "pace": 0.85,
+   "gap": 1100
+  },
+  {
+   "who": "Daughter",
+   "v": "So, ve' khu to sho hovvam.",
+   "en": "Then I'll wait with you.",
+   "voice": "airy",
+   "pace": 0.85,
+   "gap": 800
+  },
+  {
+   "who": "Mother",
+   "v": "Ka? To ve nallom ka?",
+   "en": "What was that? Did you hear it?",
+   "voice": "glassy",
+   "pace": 0.95,
+   "gap": 1400
+  },
+  {
+   "who": "Daughter",
+   "v": "Sa te hesisk ko.",
+   "en": "It's the wind, I suppose.",
+   "voice": "airy",
+   "pace": 0.95,
+   "gap": 450
+  },
+  {
+   "who": "Mother",
+   "v": "Ne. Krend na krelk.",
+   "en": "No. The door's opening.",
+   "voice": "glassy",
+   "pace": 0.95,
+   "gap": 600
+  },
+  {
+   "who": "Son",
+   "v": "Ommal, ommal! Gu glersh! Dovval dur ka?",
+   "en": "Mother! It's so cold! Is there any food?",
+   "voice": "buttery",
+   "pace": 0.95,
+   "gap": 700
+  },
+  {
+   "who": "Mother",
+   "v": "Dur. Vor.",
+   "en": "There is. Four.",
+   "voice": "glassy",
+   "pace": 0.85,
+   "gap": 1100
+  }
+ ]
+}
