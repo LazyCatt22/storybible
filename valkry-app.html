@@ -464,6 +464,14 @@ details.lesson .body{padding:0 var(--s-4) var(--s-4)}
     </div>
     <div class="bar">
       <label class="rng">Rate <input type="range" id="rate" min="0.3" max="1.1" step="0.05" value="0.75"><span id="rateval" class="micro">0.75</span></label>
+      <select id="saymode" aria-label="How it speaks">
+        <option value="line" selected>In a line</option>
+        <option value="word">Word alone</option>
+      </select>
+      <select id="spell" aria-label="What the voice reads">
+        <option value="written" selected>As written</option>
+        <option value="respell">As respelled</option>
+      </select>
       <select id="voice" aria-label="Voice">
         <option value="">Your own voice</option>
         <option value="buttery">Buttery</option>
@@ -782,8 +790,10 @@ var VOICE_LOG = { useCalled:false, resolved:null, lastError:"", lastSpeaker:"", 
 var activeCtl = null, activeAudio = null, progTimer = null;
 
 (function(){
-  var v = document.getElementById("voice");
-  if (v) v.addEventListener("change", function(){ stopAll(); });
+  ["voice","saymode","spell"].forEach(function(n){
+    var e = document.getElementById(n);
+    if (e) e.addEventListener("change", function(){ stopAll(); });
+  });
 })();
 
 function rateNow(){
@@ -852,6 +862,7 @@ function clearNoteUnder(btn){
 
 /* The single playback entry point. Nothing else calls a voice. */
 function play(id, respell, valkry, btn){
+  if (btn) btn.__id = id;
   var sf = sacredFilter(valkry, respell);
   stopAll();
   if (btn){
@@ -903,6 +914,31 @@ function forVoice(respell, valkry){
   return realHyphen ? r.replace(/-/g, " ") : r.replace(/-/g, "");
 }
 
+/* The written form, cleaned only of the glottal apostrophe, which a voice reads as a
+   break in the middle of a word. Read aloud this way the language sounds like itself;
+   a respelling is an invented string no engine has a pronunciation or a rhythm for. */
+function asWritten(valkry){
+  return String(valkry == null ? "" : valkry).replace(/[\u2018\u2019\u02bc']/g, "");
+}
+
+function sayMode(){ var e = document.getElementById("saymode"); return e ? e.value : "line"; }
+function spellMode(){ var e = document.getElementById("spell"); return e ? e.value : "written"; }
+
+/* A bare syllable has no prosody to give. Set inside a short line of real prose, the
+   voice has rhythm and contour to carry and the Valkry lands at the end of it, which
+   is how it sounds when it is read to someone rather than recited at them. */
+function voiceText(id, respell, valkry){
+  var said = (spellMode() === "respell") ? forVoice(respell, valkry) : asWritten(valkry);
+  if (sayMode() === "word" || !said) return said;
+  var e = BY_ID[id];
+  var m = e && e.m ? String(e.m).split("\u2014")[0].split(";")[0].split(". ")[0].replace(/[.;,]\s*$/, "") : "";
+  if (!m) return said;
+  m = m.charAt(0).toUpperCase() + m.slice(1);
+  /* a phrase already carries its own stop; only a bare word needs one */
+  var stopped = /[.!?\u2026]$/.test(said) ? said : said + ".";
+  return (e && e.p) ? (stopped + " " + m + ".") : (m + ". In Valkry, " + said + ".");
+}
+
 function speakClaude(respell, btn, valkry){
   /* Not settled yet means not answered yet, which is not the same as no voice.
      Hold the press rather than spend it on the browser's voice. */
@@ -913,7 +949,7 @@ function speakClaude(respell, btn, valkry){
   }
   var t = CAP.tts;
   if (!t || typeof t.speak !== "function"){ speakSystem(respell, btn, true, valkry); return; }
-  var text = forVoice(respell, valkry);
+  var text = voiceText(btn && btn.__id || null, respell, valkry);
   if (SACRED_RE.test(text)){ clearActive(); return; }   /* belt and braces */
   var r = Math.max(0.7, Math.min(1.5, 0.7 + rateNow() * 0.5));
   estimateProgress(btn, text);
