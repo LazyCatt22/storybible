@@ -564,7 +564,7 @@ details.lesson .body{padding:0 var(--s-4) var(--s-4)}
 
      tier 1  AUDIO_FILES[id]  a recorded file. Wins over everything.
      tier 2  a Claude voice   (the "tts" capability), used when tier 1 is empty.
-     tier 3  the browser's own speechSynthesis, used when tier 2 is unreachable.
+     there is no third tier: the browser's own voice is not used at all.
 
    The key is the entry id. Every word, phrase and example carries one; the word
    sheet shows it. "" means no recording yet. Paths are relative to this page.
@@ -755,27 +755,7 @@ function capsSettled(){
 /* ---- tier 3: the browser's own voice ---------------------------------------
    The voiceschanged wait with a 1500 ms ceiling is required, not optional:
    getVoices() is empty on first call in Chromium and on some Android builds. */
-var synth = window.speechSynthesis || null;
-var sysVoice = null;
-var sysHasVoices = false;
-var CAN_SPEAK = false;
-
-function listVoices(){
-  if (!synth) return [];
-  try { return synth.getVoices() || []; } catch(e){ return []; }
-}
-function pickVoice(){
-  var vs = listVoices();
-  if (!vs.length) return false;
-  var pref = ["Daniel","Google UK English Male","Google UK English Female","Serena","Karen","Google US English","Samantha","Alex"];
-  for (var i=0;i<pref.length;i++) for (var j=0;j<vs.length;j++) if (vs[j].name===pref[i]){ sysVoice = vs[j]; return true; }
-  for (var k=0;k<vs.length;k++) if (/^en/i.test(vs[k].lang)){ sysVoice = vs[k]; return true; }
-  sysVoice = vs[0];
-  return true;
-}
-function anyRecording(){ for (var k in AUDIO_FILES) if (audioFileFor(k)) return true; return false; }
-/* Which voice is actually speaking, stated in the header. The three faults sound
-   identical and only this tells them apart. */
+/* Which voice is actually speaking, stated in the header. */
 function paintVoiceBar(){
   var b = document.getElementById("voicebar");
   if (!b) return;
@@ -783,13 +763,13 @@ function paintVoiceBar(){
   var noRuntime = !(window.claude && typeof window.claude.use === "function");
   if (noRuntime){
     b.classList.add("bad");
-    b.textContent = "No artifact runtime on this page, so there is no Claude voice here at all \u2014 what you hear is your device's own. Open it on claude.ai.";
+    b.textContent = "No artifact runtime on this page, so there is no Claude voice here \u2014 and nothing else will be used in its place. Open it on claude.ai, on a desktop browser.";
   } else if (!TTS_ANSWERED){
     b.classList.add("wait");
-    b.textContent = "Asking for the Claude voice\u2026 it can take up to a minute to answer. Press a word and it will wait for it rather than use the wrong voice.";
+    b.textContent = "Asking for the Claude voice\u2026 it can take up to a minute to answer. Press a word and it will wait for it.";
   } else if (!CAP.tts){
     b.classList.add("bad");
-    b.textContent = "The Claude voice was asked for and not given" + (VOICE_LOG.lastError ? " (" + VOICE_LOG.lastError + ")" : "") + ". You are hearing your device's own voice, which cannot say Valkry. This view is not serving it \u2014 try a desktop browser.";
+    b.textContent = "The Claude voice was asked for and not given" + (VOICE_LOG.lastError ? " (" + VOICE_LOG.lastError + ")" : "") + ". Nothing will be spoken, because a device voice cannot say Valkry. This view is not serving it \u2014 try a desktop browser.";
   } else {
     b.classList.add("good");
     b.textContent = "Claude voice ready" + (VOICE_LOG.speaks ? " \u2014 last spoken by " + VOICE_LOG.lastSpeaker : "") + ".";
@@ -797,23 +777,16 @@ function paintVoiceBar(){
   b.hidden = false;
 }
 
+var CAN_SPEAK = true;
+/* true when any entry has a pre-baked recording, which needs no capability at all */
+function anyRecording(){ for (var k in AUDIO_FILES) if (audioFileFor(k)) return true; return false; }
 function probeSpeak(){
   var was = CAN_SPEAK;
-  sysHasVoices = pickVoice();
-  CAN_SPEAK = !!(sysHasVoices || CAP.tts || anyRecording());
+  /* while the question is still open, keep the controls: a voice may yet arrive */
+  CAN_SPEAK = !!(CAP.tts || anyRecording() || !TTS_ANSWERED);
   if (CAN_SPEAK !== was) rerenderAll();
 }
-function bootSpeakProbe(){
-  if (synth){
-    if (!pickVoice()){
-      var done = false;
-      var finish = function(){ if (done) return; done = true; probeSpeak(); };
-      try { synth.addEventListener("voiceschanged", finish, {once:true}); } catch(e){}
-      setTimeout(finish, 1500);
-    } else { sysHasVoices = true; }
-  }
-  CAN_SPEAK = !!(sysHasVoices || anyRecording());
-}
+function bootSpeakProbe(){ probeSpeak(); }
 
 /* ---- playback -------------------------------------------------------------- */
 function voiceNow(){
@@ -861,7 +834,6 @@ function clearActive(){
   if (activeCtl){ ctlIdle(activeCtl); activeCtl = null; }
 }
 function stopAll(){
-  try { if (synth) synth.cancel(); } catch(e){}
   try { if (activeAudio){ activeAudio.pause(); activeAudio = null; } } catch(e){}
   try { if (CAP.tts && CAP.tts.stop) CAP.tts.stop(); } catch(e){}
   clearActive();
@@ -983,7 +955,7 @@ function speakClaude(respell, btn, valkry){
     return;
   }
   var t = CAP.tts;
-  if (!t || typeof t.speak !== "function"){ speakSystem(respell, btn, true, valkry); return; }
+  if (!t || typeof t.speak !== "function"){ noVoice(btn); return; }
   var text = voiceText(btn && btn.__id || null, respell, valkry);
   if (SACRED_RE.test(text)){ clearActive(); return; }   /* belt and braces */
   var r = Math.max(0.7, Math.min(1.5, 0.7 + rateNow() * 0.5));
@@ -993,7 +965,7 @@ function speakClaude(respell, btn, valkry){
   var opts = { rate: r, language: "en" };
   if (vname) opts.voice = vname;          /* named, or the viewer's own when blank */
   try { p = t.speak(text, opts); }
-  catch(e){ VOICE_LOG.lastError = "speak() threw: " + ((e && e.message) || e); speakSystem(respell, btn, true, valkry); return; }
+  catch(e){ VOICE_LOG.lastError = "speak() threw: " + ((e && e.message) || e); noVoice(btn); return; }
   Promise.resolve(p).then(function(){
     /* only now is it true that the Claude voice spoke */
     VOICE_LOG.lastSpeaker = "Claude voice (" + (vname || "your own") + ")";
@@ -1004,49 +976,24 @@ function speakClaude(respell, btn, valkry){
     var code = (err && err.code) || "";
     VOICE_LOG.lastError = "speak() rejected: " + (code || (err && err.message) || "no code");
     try { paintVoiceBar(); } catch(e){}
-    if (code === "not_granted"){ CAP.tts = null; probeSpeak(); try { paintVoiceBar(); } catch(e){} speakSystem(respell, btn, true, valkry); return; }
+    if (code === "not_granted"){ CAP.tts = null; probeSpeak(); noVoice(btn); return; }
     if (code === "rate_limited" || code === "busy"){
       noteUnder(btn, code === "busy" ? "Listening to you. Press again when you have finished."
                                      : "Too many at once. A moment, then press again.");
       clearActive(); return;
     }
-    speakSystem(respell, btn, true, valkry);
+    noVoice(btn);
   });
 }
 
-function speakSystem(respell, btn, fallback, valkry){
-  if (!synth || !sysHasVoices){ ctlFail(btn); return; }
-  /* The device's own voice cannot say Valkry: it is here so the app is not silent,
-     and it says so, because a learner must never take that sound for the language. */
-  if (fallback) noteUnder(btn, "The device's own voice \u2014 not a Valkry voice. It will sound wrong.");
-  VOICE_LOG.lastSpeaker = "the device's own voice";
+/* There is no second voice. The device's own cannot say Valkry, and a learner must
+   never take that sound for the language, so when there is no Claude voice the app
+   says so and stays silent rather than speaking in the wrong one. */
+function noVoice(btn){
+  noteUnder(btn, "No Claude voice in this view, so nothing is spoken \u2014 a device voice cannot say Valkry. Open this on a desktop browser.");
+  VOICE_LOG.lastSpeaker = "nothing \u2014 there was no Claude voice to use";
   try { paintVoiceBar(); } catch(e){}
-  try { synth.cancel(); } catch(e){}
-  var parts;
-  if (stressOn()) parts = respell.split(/[-\s,]+/).filter(function(s){ return s.length; });
-  else parts = respell.split(/[\s,]+/).map(function(s){ return s.replace(/-/g,""); }).filter(function(s){ return s.length; });
-  if (!parts.length){ clearActive(); return; }
-  if (SACRED_RE.test(parts.join(" "))){ clearActive(); return; }
-  var last = parts.length - 1, failed = false, spoken = 0;
-  estimateProgress(btn, respell);
-  parts.forEach(function(p, i){
-    var u;
-    try { u = new SpeechSynthesisUtterance(p); } catch(e){ failed = true; return; }
-    u.rate = rateNow();
-    u.pitch = (stressOn() && i === last && parts.length > 1) ? 1.35 : 1;
-    u.lang = "en-GB";
-    if (sysVoice) u.voice = sysVoice;
-    u.onboundary = function(ev){
-      if (!ev || typeof ev.charIndex !== "number" || !p.length) return;
-      setProgress(btn, (spoken + ev.charIndex / p.length) / parts.length);
-    };
-    u.onerror = function(){ failed = true; ctlFail(btn); };
-    u.onend = function(){ spoken++; if (i === last && !failed) clearActive(); };
-    try { synth.speak(u); } catch(e){ failed = true; }
-  });
-  setTimeout(function(){
-    if (activeCtl === btn && !(synth.speaking || synth.pending)) clearActive();
-  }, 12000);
+  clearActive();
 }
 
 /* A control that cannot work is not rendered. There are no disabled buttons. */
@@ -3135,7 +3082,7 @@ function openSheet(id, opener){
   if (it.u){ var f = el("p","flag"); f.innerHTML = "<b>uncertain</b> " + esc(it.u); sheetBody.appendChild(f); }
   if (it.w){ var f2 = el("p","flag"); f2.innerHTML = "<b>inconsistent</b> " + esc(it.w); sheetBody.appendChild(f2); }
   if (SACRED_RE.test(it.v)) sheetBody.appendChild(el("p","meta", SACRED_NOTE));
-  if (!CAN_SPEAK) sheetBody.appendChild(el("p","meta","This device has no voice for it."));
+  if (!CAN_SPEAK) sheetBody.appendChild(el("p","meta","No Claude voice in this view."));
   var open = el("button","act"); open.type = "button"; open.textContent = "Open in Words";
   open.addEventListener("click", function(){ closeSheet(); goMode("words"); focusWord(it.id); });
   var wrap = el("p","act"); wrap.appendChild(open); sheetBody.appendChild(wrap);
