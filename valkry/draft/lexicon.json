@@ -3383,6 +3383,21 @@
 "layer": "High"
 },
 {
+"v": "gathrelk",
+"pos": "n.",
+"m": "strong drink; the kind that makes a person drunk",
+"reg": "common",
+"att": false,
+"src": "4-home",
+"layer": "First",
+"ex": "Sa gu gathrelk ve mollan se, la krend ma kar ve muvvorm. Khu skalkar!",
+"en": "He drank a lot of strong drink, and hugged everybody at the door. The neighbour too!",
+"gl": "he much strong.drink PAST drink AND at door all one PAST cuddle beside neighbour",
+"frm": "",
+"note": "",
+"more": []
+},
+{
 "v": "gathrensh",
 "pos": "v.",
 "m": "to chase",
@@ -9304,16 +9319,16 @@
 {
 "v": "kothaddal",
 "pos": "n.",
-"m": "an uncle",
+"m": "an uncle on the father's side, a father's brother",
 "reg": "common",
 "att": false,
 "src": "4-home",
 "layer": "Second",
-"ex": "Da ve' kothaddal la ma hunnal gu ve dovval se, la da du' huntark ve sommul.",
-"en": "My uncle ate well in every house, and slept on our floor.",
-"gl": "of me uncle at all house much PAST eat AND at of us floor PAST sleep",
+"ex": "Da ve' kothaddal la ma hunnal gathrelk ve mollan se, la da du' huntark ve sommul.",
+"en": "My uncle drank in every house, and slept on our floor.",
+"gl": "of me uncle at all house strong.drink PAST drink AND at of us floor PAST sleep",
 "frm": "",
-"note": "Either side of the family.",
+"note": "The mother's brother is `mosovvon`.",
 "more": []
 },
 {
@@ -9445,9 +9460,9 @@
 "att": false,
 "src": "4-home",
 "layer": "First",
-"ex": "Kranshtronth me mollan nu do lannum! To ma golaggon ve mollan se, kransh la kho thu dur.",
-"en": "You can't cure toothache by drinking! You drank the whole flask, and the tooth's still there.",
-"gl": "toothache by drink NEG UNDERGO tend you all flask PAST drink AND tooth at there AGAIN there.is",
+"ex": "Kranshtronth me gathrelk nu do lannum! To ma golaggon ve mollan se, kransh la kho thu dur.",
+"en": "Toothache isn't cured with strong drink! You drank the whole flask, and the tooth's still there.",
+"gl": "toothache by strong.drink NEG UNDERGO tend you all flask PAST drink AND tooth at there AGAIN there.is",
 "frm": "kransh (tooth) + tronth (pain)",
 "note": "",
 "more": []
@@ -11484,9 +11499,9 @@
 "att": false,
 "src": "4-home",
 "layer": "Second",
-"ex": "Lannumkar lohuddal me mithak ve glenth se, sa nu ve hakilik. Sarisk ta nu thu dovval, sa ve telik.",
-"en": "The medic pressed on my liver, and he didn't laugh. No more salt, he said.",
-"gl": "medic liver by finger PAST push AND he NEG PAST laugh salt ORDER NEG AGAIN eat he PAST speak",
+"ex": "Lannumkar lohuddal me mithak ve glenth se, sa nu ve hakilik. Gathrelk ta nu thu mollan, sa ve telik.",
+"en": "The medic pressed on my liver, and he didn't laugh. No more strong drink, he said.",
+"gl": "medic liver by finger PAST push AND he NEG PAST laugh strong.drink ORDER NEG AGAIN drink he PAST say",
 "frm": "",
 "note": "",
 "more": []
@@ -13891,6 +13906,21 @@
 "en": "This blanket is old and it's ugly, and your grandmother was born in it. Don't throw it out."
 }
 ]
+},
+{
+"v": "mosovvon",
+"pos": "n.",
+"m": "an uncle on the mother's side, a mother's brother",
+"reg": "common",
+"att": false,
+"src": "4-home",
+"layer": "Second",
+"ex": "Da ve' mosovvon ma kelivit krev khe, ma noth en kelivit telik.",
+"en": "My uncle knows every joke there is, but he tells the same one every night.",
+"gl": "of me mother's.brother all joke know BUT all night one joke speak",
+"frm": "worn from `ommal` (mother) + `sovvon` (sibling)",
+"note": "",
+"more": []
 },
 {
 "v": "mostark",
@@ -18096,7 +18126,7 @@
 {
 "v": "sadommun",
 "pos": "n.",
-"m": "an aunt",
+"m": "an aunt on the mother's side, a mother's sister",
 "reg": "common",
 "att": false,
 "src": "4-home",
@@ -18105,7 +18135,7 @@
 "en": "My aunt's coming, so sweep the dust with your hands if you must. She can see a crumb on a mountain, I know her!",
 "gl": "aunt FUT come BECAUSE dust by hand ORDER sweep she crumb at one mountain see I she know",
 "frm": "",
-"note": "Either side of the family.",
+"note": "The father's sister is `thasovvon`.",
 "more": []
 },
 {
@@ -23169,6 +23199,21 @@
 "att": true,
 "src": "dictionary",
 "layer": "High"
+},
+{
+"v": "thasovvon",
+"pos": "n.",
+"m": "an aunt on the father's side, a father's sister",
+"reg": "common",
+"att": false,
+"src": "4-home",
+"layer": "Second",
+"ex": "Da ve' thaddun mu nhar ve dreld khe, da ve' thasovvon sa na dreld.",
+"en": "My father never feared an enemy, but he's afraid of my aunt.",
+"gl": "of me father none enemy PAST fear BUT of me father's.sister he NOW fear",
+"frm": "worn from `thaddun` (father) + `sovvon` (sibling)",
+"note": "",
+"more": []
 },
 {
 "v": "thavis",

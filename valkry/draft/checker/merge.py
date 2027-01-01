@@ -20,7 +20,7 @@ sethalik:thisask muskund:daggan havovvalm:hathevisk moggom:sudamman gullalm:gogg
 tikitist:tikivik tethrelk:doklenth kelisak:malidisk tuthrelth:tukrorsh vaddom:hunovval hovaggun:goskulsh maluvvalm:melathit savinisk:hekrend hadummon:thovvul
 mitikisk:tasimik'''.split())
 GONE={'nallom krev','velit krev'}            # a chain with a plain word beside it
-HOLD={'gathrelk':'strong drink: do the Velakhar have it?'}
+HOLD={}            # strong drink was held here until the author ruled it in
 BY={e['v']:e for e in E}; 
 bad=[k for k in list(DROP)+list(DROP.values()) if k not in BY]; assert not bad,bad
 words=lambda s:re.findall(r"[A-Za-z']+(?:-[A-Za-z']+)*",s)
@@ -47,12 +47,15 @@ def rewrite(a,b):
         for k in ('from','note'):
             if e.get(k): e[k]=sub(e[k],a,b)
 for a,b in rename.items(): rewrite(a,b)
-# sentences that used a held word, rewritten without it
-REDO={'lohuddal':("Lannumkar lohuddal me mithak ve glenth se, sa nu ve hakilik. Sarisk ta nu thu dovval, sa ve telik.","medic liver by finger PAST push AND he NEG PAST laugh salt ORDER NEG AGAIN eat he PAST speak","The medic pressed on my liver, and he didn't laugh. No more salt, he said."),
- 'kranshtronth':("Kranshtronth me mollan nu do lannum! To ma golaggon ve mollan se, kransh la kho thu dur.","toothache by drink NEG UNDERGO tend you all flask PAST drink AND tooth at there AGAIN there.is","You can't cure toothache by drinking! You drank the whole flask, and the tooth's still there."),
- 'kothaddal':("Da ve' kothaddal la ma hunnal gu ve dovval se, la da du' huntark ve sommul.","of me uncle at all house much PAST eat AND at of us floor PAST sleep","My uncle ate well in every house, and slept on our floor.")}
-for e in keep:
-    if e['v'] in REDO: e['ex'],e['gl'],e['en']=REDO[e['v']]
+# ruled by the author: the mother's side and the father's side are named apart. The sister of a mother
+# and the brother of a father keep the two old roots, which already echo ommal and thaddun.
+def setm(v,m,note): e=next(x for x in keep if x['v']==v); e['m']=m; e['note']=note
+setm('sadommun',"an aunt on the mother's side, a mother's sister","The father's sister is `thasovvon`.")
+setm('kothaddal',"an uncle on the father's side, a father's brother","The mother's brother is `mosovvon`.")
+for v,m,fr,ex,gl,en in (
+ ('mosovvon',"an uncle on the mother's side, a mother's brother",'worn from `ommal` (mother) + `sovvon` (sibling)',"Da ve' mosovvon ma kelivit krev khe, ma noth en kelivit telik.","of me mother's.brother all joke know BUT all night one joke speak","My uncle knows every joke there is, but he tells the same one every night."),
+ ('thasovvon',"an aunt on the father's side, a father's sister",'worn from `thaddun` (father) + `sovvon` (sibling)',"Da ve' thaddun mu nhar ve dreld khe, da ve' thasovvon sa na dreld.","of me father none enemy PAST fear BUT of me father's.sister he NOW fear","My father never feared an enemy, but he's afraid of my aunt.")):
+    keep.append(dict(v=v,pos='n.',m=m,layer='built',reg='common',**{'from':fr},note='',ex=ex,gl=gl,en=en,file='4-home'))
 # ---- words one sound apart
 base=[w for w in taken if rules.layer(w)]
 roots=[e for e in keep if e['layer']!='built' and ' ' not in e['v']]

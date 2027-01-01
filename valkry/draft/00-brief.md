@@ -43,3 +43,24 @@ question for the author.
 
 - A day is `grelth` and weariness is `ullorm`. A hundred is `deddekh`.
 - `taken.txt` lists every form in use. Do not coin one again.
+
+## Where things stand now (read this if you are building on the finished vocabulary)
+
+- The language has about 1,900 words. **`all-words.txt`** lists every one: form, part of speech,
+  meaning. `lexicon.json` has the examples and derivations. The five files in `words/` are the raw
+  lists and hold forms that were later dropped or changed: do not use them. `taken.txt` is the list the
+  word-builders started from; it is not complete.
+- Check any line with `validate("...", "talk")` in `checker/v2.py`; `bad(...)` of the result is empty
+  when the line is right.
+- The author heard two scenes at natural length, `valkry/app/scenes/kitchen.json` and `wall.json`, and
+  said yes, they sound like people with feelings. They are the standard to match.
+- Rulings: the Velakhar have strong drink (`gathrelk`). Aunts and uncles are named by side:
+  `sadommun` mother's sister, `mosovvon` mother's brother, `thasovvon` father's sister, `kothaddal`
+  father's brother. Valkry is used for argument, in the Senate too.
+- Working assumptions he has been told of and not objected to: a word for *forgive* exists and none for
+  sorry, thank you or praise; kissing and flirting are joked about, and love itself is not said; no
+  innocent word for singing or dancing; ordinary people swear lightly by the Quiet; the dead are
+  carried (`dorn`), and plain remembering is for the living; soldiers grumble about a sergeant.
+- Still his to settle, so do not decide them: named kinds of animal; what soldiers call people who do
+  not serve; whether priests talk plainly away from a rite; which dead are burned and which are buried;
+  whether Devansh speaks Valkry.
