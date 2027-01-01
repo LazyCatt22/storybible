@@ -45,3 +45,5 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 15. **How tall is an ordinary grown person there?** Men about six foot eleven, women about six foot seven.
 
 16. **How tall is Tembren?** Seven foot one. A little tall even at home.
+
+17. **Why have they stayed so tall?** Left open.
