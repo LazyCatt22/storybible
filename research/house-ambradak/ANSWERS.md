@@ -31,3 +31,7 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 8. **Which people rules?** Moved until after question 13, because the peoples of the world are not decided yet.
 
 9. **Does the world have a moon?** A. No moon. Nights are black and full of stars.
+
+10. **How many people live on the world?** D. About 900 million, and about half its food comes from other worlds.
+
+11. **How much of its food comes from other worlds?** Settled by 10: about half.
