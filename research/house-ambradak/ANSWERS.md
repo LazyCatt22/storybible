@@ -35,3 +35,5 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 10. **How many people live on the world?** D. About 900 million, and about half its food comes from other worlds.
 
 11. **How much of its food comes from other worlds?** Settled by 10: about half.
+
+12. **Why do people still struggle to keep warm?** A ("for Apple"). The great towns are warm and the rest are not. Far from the capital and the ports, pipes and lines break in the ice, so people burn what they can carry.
