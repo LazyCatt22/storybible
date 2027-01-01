@@ -28,6 +28,8 @@ Joining. These stand at the END of their clause and the main clause follows: se 
 Chained verbs share a subject: dorn vad bring; drok velit go and look; lonnom drok want to go; sterk sommul refuse to sleep.
 After the verb, at most three, in this order: ho I saw it, vo I was told, ko I suppose; then tha truly, ne isn't it?; then ka question. mo softens an order.
 Time goes after the subject: ve grelth yesterday, sho grelth tomorrow, na noth tonight, sho stend soon.
+Or: vhe, between two nouns (hollurm vhe skond) or closing the first of two clauses (Ta divalat vhe, ta skar).
+Quick pairs may drop the verb when each half has a time or a place: Ve grelth lemisk, na grelth stulth. = Yesterday a spoon, today my head.
 Only: rasit, also: enik, in front of what they belong to. Enough: radak, a noun: Hollurm radak dur. = There's enough bread.
 Called back or joined: the reason may follow as its own sentence ending in go. Ta nu telik. Tullam na sommul go. = Don't talk, the child's asleep.
 Small answers: Tha. yes. Ne. no. Ko. I suppose. Tha ka? really? Tho ka? and then? Calls double: Tullam, tullam! Cries: Va! pain. Eth! surprise. Vhu! disgust. Hu, hu. laughter. Lu, lu. soothing.

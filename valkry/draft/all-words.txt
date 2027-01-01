@@ -98,6 +98,7 @@ dogralth | v. | to prise loose, to dig out with the fingers
 doklenth | n. | tight; tightness
 doklorsh | v. | to kneel, to go down on the knees
 dokralsh | n. | steep; steepness
+dokrel | n. | the privy on a ship
 dokrurd | n., v. | shit; to shit
 dolumman | v. | to rock a baby, or to rock to and fro
 domkrosh | n. | a cloudburst
@@ -123,6 +124,7 @@ dothovvurm | n. | a towel
 dothrald | n. | a tree
 dothuggun | n. | numbness; numb
 dovaddal | n. | the shoulder
+dovgath | n. | somebody who takes food off another person's plate
 dovval | n., v. | to eat. As a noun, a meal, a ration.
 dovval talit | v. | to eat up, to finish a meal
 dovval tirik | v. | to bolt one's food
@@ -171,6 +173,7 @@ drostend | n. | a patrol; a turn of duty spent going.
 drud | n. | armour; plate.
 druklorsh | n. | a hull breach
 drunsh | n. | the hull.
+drunshkar | n. | a hull man; what marines call themselves
 druntark | n. | a dock, a berth for a ship
 drurth | v. | to last, to hold out to the end; to bear a thing until it is over
 drurth talit | v. | to see a thing through
@@ -261,6 +264,7 @@ ge | part. | for; on behalf of.
 glelk | n. | a pan, flat, for frying
 glenth | v. | to push.
 glenth thunsh | v. | to push over
+glergrald | n. | a cold-face, one who shows you nothing
 glersh | n. | cold, as a state.
 glershlekh | n. | a miser; stingy
 glertunnorm | n. | the cold season
@@ -282,6 +286,7 @@ gommorm | n., v. | to seal against air or water; sealing stuff
 gonullalm | n. | old age; old, of a person's years
 goskald | n. | an animal
 goskdovval | n. | fodder
+goskrel | n. | a brute of a machine, one with a temper
 goskthalk | n. | a paw
 goskulsh | v., n. | to vomit
 gosterk | n. | a ridge; the long back of a hill
@@ -331,6 +336,7 @@ gumkrend | n. | a big-mouth, one who cannot keep a thing to himself
 gummal | n. | the mouth.
 gummal ta glonsh | phr. | shut your mouth
 gummalglonsh | v. | to keep one's mouth shut
+gumrel | n. | a mouth machine, one who will not get off the radio
 gumtond | n. | words that are only words; what is said because one has to say something
 gunnum | n. | illness; ill
 gunnumvesh | n. | sitting up at night with somebody who is ill
@@ -459,6 +465,7 @@ hoduggul | n. | a burrow, a den
 hogrund | n. | a heap, a pile
 hokrursh | v., n. | to burn something, food or a finger; to scorch; a burn; burnt
 holgrelth | n. | a day off
+hollurgrald | n. | bread-face; a round-faced child
 hollurm | n. | bread
 holstulth | n. | a soft-head, a dear fool
 homuddal | n. | a cheek
@@ -608,6 +615,7 @@ khemrulth | n. | a temper that flares and is gone
 kherth | n., v. | to pronounce; to give the word. As a noun, an order given, a ruling.
 kho | part. | that; out there; beyond the line; not ours.
 khu | part. | alongside; in company with. Of a person, never of a thing.
+kilik | v. | to crack up, to laugh when one should not
 kilivis | n. | small change; loose coins
 kimask | v., n. | to believe; belief
 kinis | n. | a key
@@ -678,6 +686,7 @@ krarnkar | n. | a guide, the one in front
 krelk | v. | to open.
 krend | n. | a door; a gate; a gate-mouth.
 krendnerth | n. | the right answer that comes too late, on the way out
+krendskar | n. | a doorstop; a guest who stands in the doorway and does not go
 krendtond | n. | a password
 krennalk | n. | a passage or hallway inside a house
 krersh | n. | badness; bad, of anything
@@ -798,6 +807,7 @@ lisakkar | n. | a thief
 lisamak | v., n. | to steal. As a noun, a theft
 lisamanth | n. | stolen goods
 lisavit | n. | easiness; easy
+listark | n. | the market as a place to hang about, worn down from kelistark
 litharit | n. | thinness; thin, of a person
 lithask | n. | a leaf
 lithasthunsh | n. | leaf-fall; the dropping of the leaves
@@ -843,6 +853,7 @@ lovammon | v. | to recover, to get better
 lovoggun | n. | a jug; a thing for pouring out of
 lovollorm | v. | to linger, to dawdle
 lovoltark | n. | a haunt, the spot where somebody is always to be found
+lovvum | v., n. | to milk an animal; the milking
 lu | part. | soothing, said twice or more
 luggan | n. | the belly, the stomach
 luggorm | n. | a stew
@@ -974,6 +985,7 @@ mollumkar | n. | a crybaby
 moln | n. | a spouse; the sworn partner, husband or wife.
 moln-ommal | n. | a mother-in-law
 moln-thaddun | n. | a father-in-law
+molnik | n. | hubby, wifey; a mocking little word for a sweetheart
 molnkhar | n. | in-laws; the family one marries into
 moluggon | n. | a mattress
 molvallon | n. | drinking water
@@ -1147,6 +1159,7 @@ novvun | v., n. | to like, to be fond of; fondness
 nu | part. | not.
 nu- | pref. | un-; the lack of.
 nudannom | n. | heartlessness; heartless
+nudral | n. | a no-rise, a morning spent in bed
 nudrard | n. | a dud, a round that does not fire
 nudroln | n. | against the law; illegal
 nugan | n. | a green recruit; the un-bled, the un-sworn.
@@ -1175,6 +1188,7 @@ nusikat | n. | a false coin
 nusilanak | adv. | never
 nuskenthkar | n. | a missing man, one not found
 nusketh | n. | never.
+nuskond | n. | un-meat, whatever the ration calls meat
 nuskursh | n., v. | a stink; to stink
 nusommul | n. | sleeplessness
 nutansh | n. | uselessness; useless, no use to anyone
@@ -1197,6 +1211,7 @@ nuvh | n. | a shadow; shade, a place out of the sun
 nuvimast | n. | drab, without colour
 nuvvom | n. | mist; the spray-fog standing in the Fall's basin.
 olknoth | n. | the dead middle of the night
+olkstend | n. | the watch over the dead middle of the night
 ollun | n. | a hole bored for a purpose
 ollunrel | n. | a drill for making holes
 ommal | n. | mother.
@@ -1306,6 +1321,7 @@ sarvallon | n. | salt water, brine
 satrend | v. | to leave, to go out
 sav | num. | six.
 savannon | n. | a crop; what is standing in the field
+savarit | v., n. | to write; writing, a thing written
 savik | v. | to follow.
 savik elidisk | v. | to shadow somebody, to keep behind and watch
 savoddon | v., n. | to feel, with the hand or in the body. As a noun, a feeling in the body
@@ -1362,6 +1378,7 @@ sidask | v. | to dodge; to keep out of somebody's way
 sidaskar | n. | a shirker, one who is never there when there is lifting to do
 sikamisk | n. | a kettle
 sikat | n. | a coin
+sikatrel | n. | a coin machine; the friend or parent who always pays
 sikis | n., v. | a fingernail or toenail; to scratch
 silak | n., v. | a sip; to sip
 silanak | adv. | always, every time
@@ -1431,6 +1448,7 @@ sohonkar | n. | a minder, someone left in charge of a child or a house
 soksevh | n. | stuck fast, in mud or anything else
 solannan | n. | long; length
 solannurm | n. | gladness and sadness at once; bittersweet
+solharn | n. | longbone, longshanks; from solannan and harn
 soln | n. | a rite.
 solnkar | n. | someone who never misses a rite
 soluvvorm | n. | the guts, the bowels
@@ -1477,6 +1495,7 @@ storshtrulk | n. | a current; the pull of moving water
 stortark | n. | a riverbed
 storthalk | n. | a ford; a place to cross a river on foot
 stulharn | n. | the skull
+stulkrosh | n. | head-breaker, strong drink
 stullavvam | n. | a headscarf, a hood; cloth for the head
 stulth | n. | the head.
 stulth ta nu krosh | phr. | don't break your head over it
@@ -1513,6 +1532,7 @@ sultond | n. | the last word in an argument
 sulunth | v. | to come out of hiding; to bring out a thing that was hidden
 sulutrend | v. | to come apart; to take two joined things apart
 sumdan | n. | warm-heart; said to someone who looks after everybody
+summorkar | n. | a warm one, a staff officer
 summorm | n. | warmth, warm
 sumostorsh | v. | to put right what somebody has botched
 sumostuld | v. | to empty out
@@ -1569,6 +1589,7 @@ taridneris | n. | a nickname
 tarikit | n. | dice
 tarivist | v., n. | to set out; a setting out
 tark | n. | the ground; earth underfoot.
+tarkar | n. | a grounder, one who has never lived aboard a ship
 tarkmogronth | n. | an explosive mine
 tarkthunsh | n. | a landslide
 tarlekelsh | n. | a map
@@ -1665,6 +1686,7 @@ tho | part. | when.
 thoddulm | n. | lateness; late
 thoggon | n. | the leg
 thol | n. | the void; the deep between stars.
+tholgrald | n. | a void-face; the look of someone too long out
 thollarsh | n. | a suit worn outside a ship
 thollulm | n. | porridge; grain boiled soft
 thommalm | n. | contentment, the ease of having enough
@@ -1858,6 +1880,7 @@ velithis | v. | to recognise
 velitkar | n. | a scout; a lookout.
 velitrel | n. | a spyglass; a scanner
 veln | n. | a recruit; the unblooded. Marthar rank 1.
+velnik | n. | a very new recruit, a little veln
 Velnvurn | n. | Kharvurn rank 1; seaman.
 vemik | v., n. | to peek, to take a quick look. As a noun, a glance
 venisit | n. | proof, evidence
@@ -1876,6 +1899,7 @@ vetinik | n., v. | a proposal; to propose
 vetisk | n., v. | snow; to snow
 vevis | n. | a hem; the turned edge of cloth
 vha | part. | to; toward; into.
+vhe | part. | or; stands between two nouns, or closes the first of two clauses
 vhen | n. | a world; an inhabited, settled world.
 vhu | part. | a cry of disgust
 vidat | n., v. | to buy; a purchase

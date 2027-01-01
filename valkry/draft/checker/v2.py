@@ -15,17 +15,17 @@ import re, sys, os
 H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [H, os.path.join(H, 'sound')]
 import base, lexicon, rules
 
-NEW   = {'ga','thu','le','khe','de','se','va','hu','lu','vhu'}
+NEW   = {'ga','thu','le','khe','de','se','vhe','va','hu','lu','vhu'}
 OLDP  = set("da do du ge go gu ha he ho ka ke kha kho khu ko la lo ma me mo mu na ne nu "
             "sa so su ta te tha tho to tu ve vha vo sho".split())
 REL   = {'la','vha','su','me','khu','ge'}
 TENSE = {'ve','na','sho'}
-SUB   = {'go','lo','so','tho','khe','de','se'}
+SUB   = {'go','lo','so','tho','khe','de','se','vhe'}
 EVID  = {'ho','vo','ko'}
 PRON  = {"ve'","du'",'to','sa','le'}
 TIMEN = {'grelth','noth','stend','dekhnoth','tunnorm','thern','nothskar','novhad','mev','sul',
-         'korthnoth','khem','olknoth'}
-ALWAYS= {'sketh','nusketh'}
+         'korthnoth','khem','olknoth','denirask','nikisit','arinak'}
+ALWAYS= {'sketh','nusketh','silanak','nusilanak'}
 MEAS  = {'hanth','lekh','mollan','dovval','gummal','stulth','terisk','sarn'}
 GEN   = {'vaeleth','shurneth'}
 ORDER = {'ta':0,'mo':0,'kha':1,'ve':3,'na':3,'sho':3,'nu':4,'he':5,'do':5,'ga':6,'thu':7,'gu':8}
@@ -138,7 +138,7 @@ class Clause:
         for j in s._np(i):
             if j in seen: continue
             seen.add(j); yield j
-            if j<s.n and s.w[j]=='khu':                             # bread and salt
+            if j<s.n and s.w[j] in ('khu','vhe'):                   # bread and salt, bread or salt
                 for k in s.np(j+1):
                     if k not in seen: seen.add(k); yield k
     def _np(s,i):
@@ -166,6 +166,7 @@ class Clause:
                     if alone: yield q
                     yield from s.head(q)
     def timep(s,i):
+        if i<s.n and 'FOC' in s.c[i]: yield from s.timep(i+1)
         j=i
         while j<s.n and s.w[j] in TENSE and (j==i or s.w[j]==s.w[i]) and j-i<2: j+=1
         if j>i and j<s.n and s.w[j] in TIMEN: yield j+1
@@ -221,7 +222,7 @@ class Clause:
         """3: one phrase, a lean-back particle, or a cry"""
         w=s.w
         if s.n==1 and (w[0] in CRY or 'CRY' in s.c[0]): return 'cry'
-        if w in (['ka'],['ho'],['ko'],['tha'],['ne'],['khe'],['go'],['so'],['vo','ka'],['ho','ka'],
+        if w in (['ka'],['ho'],['ko'],['vo'],['tha'],['ne'],['khe'],['go'],['so'],['vo','ka'],['ho','ka'],
                  ['ko','ka'],['tha','ka'],['tho','ka'],['de','ka'],['tha','khe'],['ne','tha','ka'],
                  ['so','ka'],['ne','ka'],['se'],['se','ka'],['khe','ka'],['go','ka'],['so'],['tho']): return 'lean'
         for j in [0]+list(s.np(0)):                       # short answer: I can, I can't
@@ -233,6 +234,17 @@ class Clause:
                 if r in ([],['ka'],['tha'],['ne'],['ne','ka'],['tha','ka']): return 'phrase'
         return None
 
+def matched(t):
+    """half of a quick pair with no verb: yesterday a spoon. It must hold a time or a place, so the
+    stone form (du' vael) stays out of the mouth"""
+    if not 2<=len(t)<=7: return False
+    c=Clause(t)
+    if 'PRON' in c.c[0]: return False
+    def go(i,anchor):
+        if i==c.n: return anchor
+        return any(go(j,True) for f in (c.pp,c.timep) for j in f(i) if j>i) or any(go(j,anchor) for j in c.np(i) if j>i)
+    return go(0,False)
+
 def units(text, marks=False):
     """clauses, each with the stop that ended it"""
     out=[]; bits=re.split(r'(\.\.\.|[,;:.!?—…])', text)
@@ -240,6 +252,7 @@ def units(text, marks=False):
         t=toks(c); part=[]
         for k,x in enumerate(t):
             part.append(x)
+            if x.lower()=='vhe' and k+1<len(t): continue               # between two nouns
             if x.lower() in SUB:
                 if [y.lower() for y in t[k+1:]]==['ka']: continue          # tho ka, de ka
                 if len(part)==1 and len(t)>1: part=['!STRANDED',x]        # khe needs its stop
@@ -281,6 +294,7 @@ def validate(text, register='talk', show=False):
         nxt=[x.lower() for x in us[k+1][0]] if k+1<len(us) else []
         if p is None and nxt in (['ne'],['ha','hanth']) and len(u) in open_start(c): fr='broken off'
         if p is None and stop in ('...','…') and broken(c): fr='broken off'
+        if p is None and not fr and matched(u) and any(0<=m<len(us) and matched(us[m][0]) for m in (k-1,k+1)): fr='phrase'
         if show: print('     ',p[0] if p else fr)
         if p is None and k and us[k-1][1]=='' and us[k-1][0][-1].lower() in SUB-{'lo'}:
             fr=None                                   # half a clause run on with no stop

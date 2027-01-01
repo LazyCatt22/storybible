@@ -34,9 +34,9 @@ for v,m in (('kuln','a hearth'),('kullum','a kitchen'),('tovvan','a companion'),
 for v,m in (('dekken','eleven'),('deddav','twelve'),('dettesh','thirteen'),('davvekh','twenty'),('deddekh','a hundred')): add(v,'num.',m,src='sound draft')
 for v,m in (('ga','can; do ga: be allowed; he ga: let; kha ga: might'),('thu','again; still'),('le','the other one: he, she, it, when sa is somebody else'),
             ('khe','although, but; closes the clause being granted'),('de','in order to, so that; closes the aim, which comes first'),('se','and; closes a clause when more is coming'),
-            ('va','a cry of pain'),('vhu','a cry of disgust'),('hu','laughter, said twice or more'),('lu','soothing, said twice or more')): add(v,'part.',m,'grammatical',src='grammar draft')
+            ('vhe','or; stands between two nouns, or closes the first of two clauses'),('va','a cry of pain'),('vhu','a cry of disgust'),('hu','laughter, said twice or more'),('lu','soothing, said twice or more')): add(v,'part.',m,'grammatical',src='grammar draft')
 bad=[]
-for e in json.loads(rd('draft/words-merged.json')):
+for e in json.loads(rd('draft/words-merged.json'))+json.loads(rd('draft/words-extra.json')):
     if e['v'] in lex: bad.append(e['v']); continue
     add(e['v'],e['pos'],e['m'],e.get('reg','common'),src=e['file'],ex=e.get('ex',''),en=e.get('en',''),gl=e.get('gl',''),frm=e.get('from',''),note=e.get('note',''),more=e.get('more',[]))
 if __name__=='__main__':

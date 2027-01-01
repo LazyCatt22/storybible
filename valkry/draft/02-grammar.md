@@ -15,7 +15,7 @@ talk is in 7.5 to 7.7, 10 and 11.
 
 ## 1. What is added
 
-Ten new particles. Everything else below is made from words and particles the language already has,
+Eleven new particles. Everything else below is made from words and particles the language already has,
 some of them allowed in places they could not go before.
 
 | | | |
@@ -26,6 +26,7 @@ some of them allowed in places they could not go before.
 | `khe` | after a clause | although; *but* |
 | `de` | after a clause | in order to; so that |
 | `se` | after a clause | and (7.5) |
+| `vhe` | between nouns, or after a clause | or (7.8) |
 | `va` | alone | a cry of pain |
 | `vhu` | alone | a cry of disgust |
 | `hu` | alone, said twice or more | laughter |
@@ -46,14 +47,14 @@ close it, which makes fifty-two places. New forms are in bold and a dot is an em
 | th | tha | · | tho | **thu** |
 | s | sa | **se** | so | su |
 | v | **va** | ve | vo | · |
-| vh | vha | · | · | **vhu** |
+| vh | vha | **vhe** | · | **vhu** |
 | h | ha | he | ho | **hu** |
 | n | na | ne | · | nu |
 | m | ma | me | mo | mu |
 | l | la | **le** | lo | **lu** |
 
-Thirty-six were filled, ten are new, and six are free: `ku`, `the`, `vu`, `vhe`, `vho`, `no`. Two of
-the six, `the` and `no`, would be misread as English on the page. `sho`, `ve'` and
+Thirty-six were filled, eleven are new, and five are free: `ku`, `the`, `vu`, `vho`, `no`. Two of
+the five, `the` and `no`, would be misread as English on the page. `sho`, `ve'` and
 `du'` stand outside the grid, and no particle shares a form with a numeral.
 
 ### 1.2 Forms kept apart
@@ -1117,6 +1118,47 @@ at of of me sibling son which one him PAST teach Q
 only ever *mother heard the child*. If the order cannot be kept, make two clauses.
 
 **After a long chain, say the subject again.** It costs one beat and saves the listener a search.
+
+### 7.8 Or, and quick pairs
+
+**`vhe`** is *or*. Between two nouns it stands where `khu` stands. Between two clauses it closes the
+first, as `se` does.
+
+```vk
+To hollurm vhe skond lonnom ka?
+you bread OR meat want Q
+"Do you want bread or meat?"
+
+Ta divalat vhe, ta skar.
+ORDER pass OR ORDER stop
+"Go past or stop."
+```
+
+**Quick pairs.** Two short phrases may be set side by side with no verb when each holds a time or a
+place and the second answers the first. Both halves are needed: one alone is an unfinished sentence.
+Two nouns side by side with no time or place, *Du' vael*, is still the stone form.
+
+```vk
+Ve grelth lemisk, na grelth stulth.
+PAST day spoon NOW day head
+"Yesterday a spoon, today my head."
+
+En la halk, en la thersh.
+one at left one at right
+"One on the left, one on the right."
+```
+
+**How many times** is a number and `arinak`, and it stands with the time. A length of time may stand
+there too.
+
+```vk
+Ve' ha hanth vha to norr arinak ve telik.
+I this thing to you seven time PAST speak
+"I've told you that seven times."
+```
+
+`Vo.` may stand alone as `Ho.` and `Ko.` do: *So I was told.* `Silanak.` and `Nusilanak.`, always and
+never, may stand alone too.
 
 ---
 

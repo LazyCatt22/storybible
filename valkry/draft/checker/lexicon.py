@@ -65,6 +65,7 @@ def add_file(path):
         LEX[f] = ('/'.join(sorted(k | old)), str(r.get('reg', r.get('register', 'common'))).lower())
 MERGED = os.path.join(DRAFT, 'words-merged.json')
 for p in ([MERGED] if os.path.exists(MERGED) else sorted(glob.glob(os.path.join(DRAFT, 'words', '*.json')))): add_file(p)
+add_file(os.path.join(DRAFT, 'words-extra.json'))      # words the scenes needed, and the slang
 
 dic = open(base.DICT, encoding='utf-8').read()
 ATTESTED = {m.group(1) for m in re.finditer(r'^\*\*(.+?)\*\* — (.*)$', dic, re.M) if 'Attested' in m.group(2)}

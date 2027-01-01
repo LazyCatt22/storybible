@@ -1347,6 +1347,21 @@
 "more": []
 },
 {
+"v": "dokrel",
+"pos": "n.",
+"m": "the privy on a ship",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Dokrel thu te toklarsh. Ke kar ve te vos ka? Ma kar hudrond na velit.",
+"en": "The head's still blocked. Who was last? Everybody's looking at the roof.",
+"gl": "ship.privy AGAIN COP blocked which one PAST COP last.one Q all one roof NOW look",
+"frm": "",
+"note": "Crews. Everybody says it and nobody writes it down.",
+"more": []
+},
+{
 "v": "dokrurd",
 "pos": "n., v.",
 "m": "shit; to shit",
@@ -1702,6 +1717,21 @@
 "gl": "at of me shoulder ORDER sit all city NOW CAN see Q",
 "frm": "",
 "note": "",
+"more": []
+},
+{
+"v": "dovgath",
+"pos": "n.",
+"m": "somebody who takes food off another person's plate",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Da ve' skond la ke dur ka? Dovgath! Da to kamit thu te kosammal!",
+"en": "Where's my meat? Food-grabber! Your own plate's still full!",
+"gl": "of me meat at which there.is Q food.grab of you plate AGAIN COP full",
+"frm": "",
+"note": "Families. Shouted by the one losing the meal.",
 "more": []
 },
 {
@@ -2264,6 +2294,21 @@
 "src": "dictionary",
 "layer": "First",
 "was": "thurd"
+},
+{
+"v": "drunshkar",
+"pos": "n.",
+"m": "a hull man; what marines call themselves",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Kar ka? Ne, tovh. Ve' te drunshkar. Ge du' skalth nu dur.",
+"en": "A line soldier? No, friend. I'm a hull man. There's no wall where we work.",
+"gl": "soldier Q no friend I COP hull.man for us wall NEG there.is",
+"frm": "",
+"note": "Marines, of themselves only. From a line soldier it is the start of something.",
+"more": []
 },
 {
 "v": "druntark",
@@ -3511,6 +3556,21 @@
 "more": []
 },
 {
+"v": "glergrald",
+"pos": "n.",
+"m": "a cold-face, one who shows you nothing",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "First",
+"ex": "Ve' vha sa ve vilivik se, sa da ve' thalarsh ve velit. Glergrald!",
+"en": "I smiled at her, and she looked at my shoes. Cold-face!",
+"gl": "I to her PAST smile AND she of me shoe PAST look cold.face",
+"frm": "",
+"note": "Civilians, of clerks and handsome strangers.",
+"more": []
+},
+{
 "v": "glersh",
 "pos": "n.",
 "m": "cold, as a state.",
@@ -3813,6 +3873,21 @@
 "gl": "fodder ten night FUT hold cold twenty night FUT hold you CAN count Q",
 "frm": "`goskald`, an animal, + `dovval`, a meal, worn",
 "note": "",
+"more": []
+},
+{
+"v": "goskrel",
+"pos": "n.",
+"m": "a brute of a machine, one with a temper",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Ha goskrel ve' thurk. Ve' sa ve deglard, ve vullarm, sa ve' ve keskorsh.",
+"en": "This brute hates me. I greased it, I washed it, and it bit me.",
+"gl": "this brute.machine me hate I it PAST grease PAST wash it me PAST bite",
+"frm": "",
+"note": "Engine rooms.",
 "more": []
 },
 {
@@ -4541,6 +4616,21 @@
 "gl": "Sev NOW come I FUT speak AND you ORDER shut.mouth friend I you know",
 "frm": "`gummal`, mouth + `glonsh`, shut",
 "note": "",
+"more": []
+},
+{
+"v": "gumrel",
+"pos": "n.",
+"m": "a mouth machine, one who will not get off the radio",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Du' te kesh skern se, gumrel te en. Gumrel thu na telik. Ke kar sa he ga telik ka?",
+"en": "There are five ships of us, and one mouth machine. It's still talking. Who lets him speak?",
+"gl": "we COP five ship AND mouth.machine COP one mouth.machine AGAIN NOW speak which one him CAUSE CAN speak Q",
+"frm": "",
+"note": "Crews.",
 "more": []
 },
 {
@@ -6428,6 +6518,21 @@
 "gl": "this day COP day.off I from blanket FUT NEG rise ORDER go AND door ORDER shut",
 "frm": "lumallorm + grelth, worn: rest-day",
 "note": "",
+"more": []
+},
+{
+"v": "hollurgrald",
+"pos": "n.",
+"m": "bread-face; a round-faced child",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "First",
+"ex": "Da ve' hollurgrald la ke dur ka? La da dastond doskund ka? Ne. Sa la ha nu dur!",
+"en": "Where's my bread-face? Under the table? No. She isn't here!",
+"gl": "of me bread.face at which there.is Q at of table bottom Q no she at here NEG there.is",
+"frm": "",
+"note": "Grandmothers, holding the cheeks in question.",
 "more": []
 },
 {
@@ -8548,6 +8653,21 @@
 "layer": ""
 },
 {
+"v": "kilik",
+"pos": "v.",
+"m": "to crack up, to laugh when one should not",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "Third",
+"ex": "Sa ve goggum se, ve rarast se, ve hikithik. Ve' ve kilik. Ma kar ve kilik.",
+"en": "He swallowed, and called out, and hiccuped. I cracked. Everybody cracked.",
+"gl": "he PAST swallow AND PAST call AND PAST hiccup I PAST crack.up all one PAST crack.up",
+"frm": "",
+"note": "The young. From hakilik with its front knocked off.",
+"more": []
+},
+{
 "v": "kilivis",
 "pos": "n.",
 "m": "small change; loose coins",
@@ -9536,6 +9656,21 @@
 "gl": "door.thought I answer NOW PAST find BUT she NOW PAST go I always at door think",
 "frm": "krend + nerth: door-thought",
 "note": "",
+"more": []
+},
+{
+"v": "krendskar",
+"pos": "n.",
+"m": "a doorstop; a guest who stands in the doorway and does not go",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Sa tesh arinak ve telik: ve' na drok. Ma glersh na vad. Sa te krendskar.",
+"en": "Three times he's said, I'm off. All the cold's coming in. He's a doorstop.",
+"gl": "he three time PAST speak I NOW go all cold NOW come he COP door.stop",
+"frm": "",
+"note": "Hosts, in the kitchen.",
 "more": []
 },
 {
@@ -11258,6 +11393,21 @@
 "more": []
 },
 {
+"v": "listark",
+"pos": "n.",
+"m": "the market as a place to hang about, worn down from kelistark",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "Third",
+"ex": "Du' la listark sho dur se, mu hanth sho vidat. Ta vad mo ne.",
+"en": "We'll be down the 'ket, not buying anything. Come on, won't you?",
+"gl": "we at market FUT there.is AND none thing FUT buy ORDER come ASK no",
+"frm": "",
+"note": "The young. Older people hear it as half a word.",
+"more": []
+},
+{
 "v": "litharit",
 "pos": "n.",
 "m": "thinness; thin, of a person",
@@ -11914,6 +12064,21 @@
 "en": "If he's not at home, look in at his usual spot. It's the river. He talks to the birds there.",
 "gl": "he at house NEG there.is IF of him haunt ORDER peek it COP river he with bird speak",
 "frm": "`lovollorm`, linger + `tark`, ground, worn",
+"note": "",
+"more": []
+},
+{
+"v": "lovvum",
+"pos": "v., n.",
+"m": "to milk an animal; the milking",
+"reg": "common",
+"att": false,
+"src": "extra",
+"layer": "Second",
+"ex": "Sa nothskar mev dral se, lovvum se, vha kelistark drok.",
+"en": "She's up before dawn, does the milking, and goes to market.",
+"gl": "she dawn before rise AND milk AND to market go",
+"frm": "",
 "note": "",
 "more": []
 },
@@ -13809,6 +13974,21 @@
 "gl": "of me father-in-law at door PAST stand AND of me scar PAST count AND PAST say ORDER come",
 "frm": "moln (spouse) + thaddun (father)",
 "note": "",
+"more": []
+},
+{
+"v": "molnik",
+"pos": "n.",
+"m": "hubby, wifey; a mocking little word for a sweetheart",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "Third",
+"ex": "Da to molnik dav arinak ve rarast se, ve' vha sa ve telik: sa na vullarm.",
+"en": "Your hubby called twice, and I told him, she's washing.",
+"gl": "of you hubby two time PAST call AND I to her PAST speak she NOW wash",
+"frm": "",
+"note": "The young, to embarrass a friend.",
 "more": []
 },
 {
@@ -16258,6 +16438,21 @@
 "more": []
 },
 {
+"v": "nudral",
+"pos": "n.",
+"m": "a no-rise, a morning spent in bed",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Ta nu tekrurk, ta nu hakisk. Na grelth te nudral. Skardoval la novhad dur.",
+"en": "Don't knock and don't shout. Today's a no-rise. Breakfast is at dusk.",
+"gl": "ORDER NEG knock ORDER NEG shout NOW day COP no.rise breakfast at dusk there.is",
+"frm": "",
+"note": "The young, and everybody on a day off.",
+"more": []
+},
+{
 "v": "nudrard",
 "pos": "n.",
 "m": "a dud, a round that does not fire",
@@ -16638,6 +16833,21 @@
 "layer": "High"
 },
 {
+"v": "nuskond",
+"pos": "n.",
+"m": "un-meat, whatever the ration calls meat",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "First",
+"ex": "Ve' ha hanth krev. Ve grelth nuskond ve dur se, na grelth nuskond dur se, sho grelth... nuskond.",
+"en": "I know this stuff. Yesterday there was un-meat, and today there's un-meat, and tomorrow... un-meat.",
+"gl": "I this thing know PAST day un.meat PAST there.is AND NOW day un.meat there.is AND FUT day un.meat",
+"frm": "",
+"note": "Soldiers and crews.",
+"more": []
+},
+{
 "v": "nuskursh",
 "pos": "n., v.",
 "m": "a stink; to stink",
@@ -16933,6 +17143,21 @@
 "att": false,
 "src": "sound draft",
 "layer": "High"
+},
+{
+"v": "olkstend",
+"pos": "n.",
+"m": "the watch over the dead middle of the night",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "First",
+"ex": "Ve' olkstend ve thu ethit. Sevkar ve' novvun ne, sa ve' gu novvun.",
+"en": "I've got the dead watch again. The sergeant likes me, doesn't she, she likes me so much.",
+"gl": "I dead.watch PAST AGAIN get sergeant me like no she me much like",
+"frm": "",
+"note": "Soldiers, sentries, night nurses.",
+"more": []
 },
 {
 "v": "ollun",
@@ -18499,6 +18724,21 @@
 "more": []
 },
 {
+"v": "savarit",
+"pos": "v., n.",
+"m": "to write; writing, a thing written",
+"reg": "common",
+"att": false,
+"src": "extra",
+"layer": "Third",
+"ex": "Ve' vha ommal savarit lonnom khe, ke nalk ivik ka?",
+"en": "I want to write to Mother, but how do I start?",
+"gl": "I to mother write want BUT which road begin Q",
+"frm": "",
+"note": "`skelsh` is to cut, and to cut words into something that lasts.",
+"more": []
+},
+{
 "v": "savik",
 "pos": "v.",
 "m": "to follow.",
@@ -19212,6 +19452,21 @@
 "att": false,
 "src": "sound draft",
 "layer": "Third"
+},
+{
+"v": "sikatrel",
+"pos": "n.",
+"m": "a coin machine; the friend or parent who always pays",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "Third",
+"ex": "Dekh sikat ka? Ve grelth enik dekh sikat ve dur! Ve' te da to thaddun se, ve' nu te da to sikatrel.",
+"en": "Ten coins? It was ten coins yesterday as well! I'm your father. I'm not your coin machine.",
+"gl": "ten coin Q PAST day also ten coin PAST there.is I COP of you father AND I NEG COP of you coin.machine",
+"frm": "",
+"note": "Parents to half-grown children; the young to each other.",
+"more": []
 },
 {
 "v": "sikis",
@@ -20192,6 +20447,21 @@
 "more": []
 },
 {
+"v": "solharn",
+"pos": "n.",
+"m": "longbone, longshanks; from solannan and harn",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Solharn ve thu sunavvurm! Ha gadronsh na khem te da da to sovvon.",
+"en": "Longshanks has grown again! These trousers are your sister's now.",
+"gl": "long.bone PAST AGAIN grow this trousers NOW moment COP of of you sibling",
+"frm": "",
+"note": "Families.",
+"more": []
+},
+{
 "v": "soln",
 "pos": "n.",
 "m": "a rite.",
@@ -20853,6 +21123,21 @@
 "more": []
 },
 {
+"v": "stulkrosh",
+"pos": "n.",
+"m": "head-breaker, strong drink",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Namommal na ve sommul. Stulkrosh la ke dur ka? La doskork ka? To te tilarast.",
+"en": "Grandmother's gone to sleep. Where's the head-breaker? In the boot? You're a clever one.",
+"gl": "grandmother NOW PAST sleep head.break at which there.is Q at boot Q you COP clever",
+"frm": "",
+"note": "The young, and off-duty soldiers. Never in front of anyone's mother.",
+"more": []
+},
+{
 "v": "stullavvam",
 "pos": "n.",
 "m": "a headscarf, a hood; cloth for the head",
@@ -21392,6 +21677,21 @@
 "gl": "warm.heart you all one CAUSE eat BUT of you eat at which there.is Q",
 "frm": "summorm + dannom, worn",
 "note": "",
+"more": []
+},
+{
+"v": "summorkar",
+"pos": "n.",
+"m": "a warm one, a staff officer",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Du summorkar ve kitisk: ha noth hudommon nu dur. Vha du sa vetisk ta rethak.",
+"en": "The warm ones have decided there's no fuel tonight. Send them some snow.",
+"gl": "PL warm.one PAST decide this night fuel NEG there.is to PL he snow ORDER send",
+"frm": "",
+"note": "Soldiers on a wall.",
 "more": []
 },
 {
@@ -22221,6 +22521,21 @@
 "att": false,
 "src": "dictionary",
 "layer": "First"
+},
+{
+"v": "tarkar",
+"pos": "n.",
+"m": "a grounder, one who has never lived aboard a ship",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "High",
+"ex": "Ta nu hakilik. Sa te tarkar se, thollarsh kaldosk ve hannulm.",
+"en": "Don't laugh. He's a grounder, and he put the suit on upside down.",
+"gl": "ORDER NEG laugh he COP grounder AND suit upside.down PAST wear",
+"frm": "",
+"note": "Crews, without malice, mostly.",
+"more": []
 },
 {
 "v": "tarkmogronth",
@@ -23577,6 +23892,21 @@
 "src": "dictionary",
 "layer": "High",
 "was": "molk"
+},
+{
+"v": "tholgrald",
+"pos": "n.",
+"m": "a void-face; the look of someone too long out",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "First",
+"ex": "Ve' da sa grald nu novvun. Sa te tholgrald. Khu sa tarikit ta taridak.",
+"en": "I don't like his face. He's got a void-face. Play dice with him.",
+"gl": "I of him face NEG like he COP void.face beside him dice ORDER play",
+"frm": "",
+"note": "Crews, of each other, and they come and sit.",
+"more": []
 },
 {
 "v": "thollarsh",
@@ -26288,6 +26618,21 @@
 "layer": "High"
 },
 {
+"v": "velnik",
+"pos": "n.",
+"m": "a very new recruit, a little veln",
+"reg": "slang",
+"att": false,
+"src": "slang",
+"layer": "Third",
+"ex": "Vha ha ta vad, velnik. Kho hanth te da to gustulth. Ne, varis, varis.",
+"en": "Come here, little one. That thing's your helmet. No, turn it, turn it.",
+"gl": "to here ORDER come little.recruit that thing COP of you helmet no turn turn",
+"frm": "",
+"note": "Soldiers. Softer than nugan, and it is dropped the day the recruit stops minding.",
+"more": []
+},
+{
 "v": "Velnvurn",
 "pos": "n.",
 "m": "Kharvurn rank 1; seaman.",
@@ -26519,6 +26864,15 @@
 "reg": "grammatical",
 "att": false,
 "src": "dictionary",
+"layer": ""
+},
+{
+"v": "vhe",
+"pos": "part.",
+"m": "or; stands between two nouns, or closes the first of two clauses",
+"reg": "grammatical",
+"att": false,
+"src": "grammar draft",
 "layer": ""
 },
 {
