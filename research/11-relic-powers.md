@@ -350,8 +350,10 @@ One rule covers all of it: whatever their body did to hold up against a steady t
 - To stop one target they can use any crossing on the target's path, even with a stranger.
 - A crowded place can make one rope fainter or harder to find.
 
+- A Relic wielder beats armies single-handed. The wielder does not have to stay and hold a knot. That limit was suggested and refused.
+- Devansh's shadows leave no rope. They are not living things. They are part of him, his extensions, and the souls live inside him.
+
 **Suggested to him, not yet agreed:**
 - A knot is tied by hand at the place where the paths crossed. The ropes stop paying out, so each person's step pulls the others back.
 - Thousands in one knot pull in every direction at once, so nobody moves. If they all pull the same way together, they can beat it.
-- A big knot lasts only while the wielder stays there holding it.
 - A faster-than-light ship breaks the rope, as Devansh's jump does.
