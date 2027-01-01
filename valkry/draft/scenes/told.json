@@ -1,0 +1,425 @@
+{
+ "id": "told",
+ "title": "Seen, told, supposed",
+ "setting": "A storehouse by a river, early. There were twelve crates last night and there are eleven now. The boss has sent for the night man.",
+ "place": "workshop",
+ "partner": {
+  "name": "Boss",
+  "label": "the boss",
+  "voice": "glassy",
+  "brief": "The boss of a small storehouse, a widow's age and a judge's manner. She listens less to what people say than to how they say they know it: seen, told, or supposed. This morning a worker lied to her in all three to cover for a hungry girl. She worked it out, then entered the missing crate in her ledger as eaten by vermin, \"so I'm told\". She will not discuss it. From now on two crates go stale every ten nights. She dislikes being called kind."
+ },
+ "lines": [
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Ve noth deddav natrard ve dur se, na khem dekken dur. La homuggan mekit dur. Ta telik.",
+   "en": "Last night there were twelve crates, and now there are eleven. There are vermin in the jar. Talk.",
+   "parts": [
+    {
+     "v": "Ve noth deddav natrard ve dur se, na khem dekken dur.",
+     "pace": 0.95,
+     "gap": 0
+    },
+    {
+     "v": "La homuggan mekit dur. Ta telik.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "Te lisakkar. Sa la olknoth ve vad se, natrard ve gath ho.",
+   "en": "It was a thief. He came in the middle of the night and took the crate. I saw it.",
+   "parts": [
+    {
+     "v": "Te lisakkar. Sa la olknoth ve vad se, natrard ve gath ho.",
+     "pace": 1.0,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Ho ka?",
+   "en": "You saw it?",
+   "parts": [
+    {
+     "v": "Ho ka?",
+     "pace": 0.92,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "Ho. Sa ve te gu lethrond.",
+   "en": "I saw it. He was very tall.",
+   "parts": [
+    {
+     "v": "Ho. Sa ve te gu lethrond.",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Se, to mu hanth ve dalk.",
+   "en": "And you did nothing.",
+   "parts": [
+    {
+     "v": "Se, to mu hanth ve dalk.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "Ve'... ve' ve sommul.",
+   "en": "I... I was asleep.",
+   "parts": [
+    {
+     "v": "Ve'... ve' ve sommul.",
+     "pace": 0.95,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "To ve sommul se, to sa ve velit.",
+   "en": "You were asleep, and you saw him.",
+   "parts": [
+    {
+     "v": "To ve sommul se, to sa ve velit.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "Ne. Ne, sa ve vad vo. En kar vha ve' ve telik.",
+   "en": "No. No, he came, I was told. Somebody told me.",
+   "parts": [
+    {
+     "v": "Ne. Ne, sa ve vad vo. En kar vha ve' ve telik.",
+     "pace": 1.05,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Ke kar ka?",
+   "en": "Who?",
+   "parts": [
+    {
+     "v": "Ke kar ka?",
+     "pace": 0.92,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "Da du' skalkar.",
+   "en": "Our neighbour.",
+   "parts": [
+    {
+     "v": "Da du' skalkar.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Ke skalkar ka? La halk storsh dur, la thersh storsh dur.",
+   "en": "What neighbour? There's river on the left and river on the right.",
+   "parts": [
+    {
+     "v": "Ke skalkar ka? La halk storsh dur, la thersh storsh dur.",
+     "pace": 0.92,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "So, ko. Natrard la ha nu dur go, lisakkar ve vad ko.",
+   "en": "I suppose so, then. The crate isn't here, so a thief must have come.",
+   "parts": [
+    {
+     "v": "So, ko. Natrard la ha nu dur go, lisakkar ve vad ko.",
+     "pace": 0.92,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Ho ka? Vo ka? Ko ka? To ma tesh ve kithet. Rethast nu dur.",
+   "en": "Seen? Told? Supposed? You've used all three. There isn't another.",
+   "parts": [
+    {
+     "v": "Ho ka? Vo ka? Ko ka?",
+     "pace": 0.88,
+     "gap": 900
+    },
+    {
+     "v": "To ma tesh ve kithet. Rethast nu dur.",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "Ve' ve sommul ko.",
+   "en": "I suppose I was asleep.",
+   "parts": [
+    {
+     "v": "Ve' ve sommul ko.",
+     "pace": 0.88,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Ko ka? To ve sommul ko ka? To la kho ve nu dur ka? La natrard ke hanth ve dur ka?",
+   "en": "You suppose? You suppose you were asleep? Weren't you there? What was in the crate?",
+   "parts": [
+    {
+     "v": "Ko ka? To ve sommul ko ka? To la kho ve nu dur ka?",
+     "pace": 0.95,
+     "gap": 300
+    },
+    {
+     "v": "La natrard ke hanth ve dur ka?",
+     "pace": 0.88,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "Hollurm. Te maskelth lo hollurm. Mu kar sa kha vidat.",
+   "en": "Bread. Stale bread. Nobody would have bought it.",
+   "parts": [
+    {
+     "v": "Hollurm. Te maskelth lo hollurm. Mu kar sa kha vidat.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Natrard ve do glonsh sevh. To ha hanth ke nalk krev ka? To khu ve' tesh thern na hadrelsh se, to en sikat nusketh ve lisamak. So, ge ke kar ka? Selarit ka?",
+   "en": "The crate was shut fast. How do you know that? You've worked with me for three years, and you've never stolen one coin. Who was it for, then? The girl?",
+   "parts": [
+    {
+     "v": "Natrard ve do glonsh sevh. To ha hanth ke nalk krev ka?",
+     "pace": 0.9,
+     "gap": 600
+    },
+    {
+     "v": "To khu ve' tesh thern na hadrelsh se, to en sikat nusketh ve lisamak. So, ge ke kar ka?",
+     "pace": 0.85,
+     "gap": 1400
+    },
+    {
+     "v": "Selarit ka?",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "Sa mu hanth ve dalk ho tha!",
+   "en": "She did nothing! I saw, and I'll swear to it!",
+   "parts": [
+    {
+     "v": "Sa mu hanth ve dalk ho tha!",
+     "pace": 1.08,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Ho. So, to ha tond telik krev.",
+   "en": "You saw. So you do know how to say that word.",
+   "parts": [
+    {
+     "v": "Ho.",
+     "pace": 0.85,
+     "gap": 900
+    },
+    {
+     "v": "So, to ha tond telik krev.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Girl",
+   "voice": "airy",
+   "v": "Maggurm... Ve' ve nallom. Sa ve nu te sa. Natrard, ve'... ge da ve' du sovvon...",
+   "en": "Boss... I heard. It wasn't him. The crate, I... it's for my brothers...",
+   "parts": [
+    {
+     "v": "Maggurm... Ve' ve nallom. Sa ve nu te sa. Natrard, ve'... ge da ve' du sovvon...",
+     "pace": 0.95,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Ta nu telik! Ve' mu hanth ve nallom. Mu hanth! Da ve' rinatkalisk la ke dur ka? Ta nallom, ma dav. Ve' na enithist. En natrard, hollurm, te maskelth. Mekit sa ve dovval vo.",
+   "en": "Don't talk! I didn't hear anything. Nothing! Where's my ledger? Listen, both of you. I'm putting it down. One crate, bread, stale. The vermin ate it, so I'm told.",
+   "parts": [
+    {
+     "v": "Ta nu telik! Ve' mu hanth ve nallom. Mu hanth!",
+     "pace": 1.12,
+     "gap": 100
+    },
+    {
+     "v": "Da ve' rinatkalisk la ke dur ka?",
+     "pace": 0.95,
+     "gap": 700
+    },
+    {
+     "v": "Ta nallom, ma dav. Ve' na enithist. En natrard, hollurm, te maskelth.",
+     "pace": 0.88,
+     "gap": 1100
+    },
+    {
+     "v": "Mekit sa ve dovval vo.",
+     "pace": 0.82,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "Vo ka?",
+   "en": "Told?",
+   "parts": [
+    {
+     "v": "Vo ka?",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Tha. Ke kar vha ve' ve telik ka? To.",
+   "en": "Yes. And who told me? You did.",
+   "parts": [
+    {
+     "v": "Tha. Ke kar vha ve' ve telik ka?",
+     "pace": 0.95,
+     "gap": 300
+    },
+    {
+     "v": "To.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Worker",
+   "voice": "buttery",
+   "v": "Ve'... tha. Tha! Gu mekit! Te gu gu dund lo mekit!",
+   "en": "I... yes. Yes! Lots of vermin! Enormous vermin!",
+   "parts": [
+    {
+     "v": "Ve'... tha. Tha! Gu mekit! Te gu gu dund lo mekit!",
+     "pace": 0.9,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "Radak. Selarit, da to mekit te ke gu ka?",
+   "en": "That'll do. Girl, how many of them are there, your vermin?",
+   "parts": [
+    {
+     "v": "Radak.",
+     "pace": 1.0,
+     "gap": 200
+    },
+    {
+     "v": "Selarit, da to mekit te ke gu ka?",
+     "pace": 0.9,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Girl",
+   "voice": "airy",
+   "v": "Vor. Se, ve'.",
+   "en": "Four. And me.",
+   "parts": [
+    {
+     "v": "Vor.",
+     "pace": 0.88,
+     "gap": 1000
+    },
+    {
+     "v": "Se, ve'.",
+     "pace": 0.85,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Boss",
+   "voice": "glassy",
+   "v": "So, ma dekhnoth dav natrard sho te maskelth. Ta drok. Ma dav, ta drok, ta hadrelsh!",
+   "en": "Two crates go stale every ten nights, then. Off you go. Both of you, go, get to work!",
+   "parts": [
+    {
+     "v": "So, ma dekhnoth dav natrard sho te maskelth. Ta drok. Ma dav, ta drok, ta hadrelsh!",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  }
+ ]
+}

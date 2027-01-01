@@ -1,0 +1,293 @@
+{
+ "id": "ships",
+ "title": "Most",
+ "setting": "A full assembly. A senator of a world about to be overrun has asked to speak, and another senator has asked to answer him.",
+ "place": "hall",
+ "partner": {
+  "name": "Second senator",
+  "label": "the second senator",
+  "voice": "glassy",
+  "brief": "A senator in her sixties, patient and exact. She has just made a colleague say aloud what his request will cost: soldiers, most of whom will not come home. She then promised him her vote, and promised to tell the mothers herself. She does not think she won. She believes a thing should be said in full before it is voted on. She is courteous to everybody and lets nobody off, herself included."
+ },
+ "lines": [
+  {
+   "who": "First senator",
+   "voice": "buttery",
+   "v": "Ma to ve' krev. Ve' nu gu telik. Na grelth ve' sho telik.",
+   "en": "You all know me. I don't speak much. Today I will speak.",
+   "parts": [
+    {
+     "v": "Ma to ve' krev. Ve' nu gu telik. Na grelth ve' sho telik.",
+     "pace": 0.92,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "First senator",
+   "voice": "buttery",
+   "v": "La da ve' vhen norr deddekh deddekh gummal dur. Nhar la da dekhnoth mev sho vad se, skalth te lurth se, du kar te tu. Du' ga sevh so, du' kha sevh. Ve' ha hanth me mu mugrolsh telik. Ve' sa ve rinat.",
+   "en": "There are seventy thousand to feed on my world. The enemy will be there before the ten-night is out, and the wall is old, and the soldiers are few. If we could hold, we would hold. I say it without shame. I have done the count.",
+   "parts": [
+    {
+     "v": "La da ve' vhen norr deddekh deddekh gummal dur. Nhar la da dekhnoth mev sho vad se, skalth te lurth se, du kar te tu.",
+     "pace": 0.88,
+     "gap": 900
+    },
+    {
+     "v": "Du' ga sevh so, du' kha sevh. Ve' ha hanth me mu mugrolsh telik. Ve' sa ve rinat.",
+     "pace": 0.85,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Second senator",
+   "voice": "glassy",
+   "v": "Du' na nallom.",
+   "en": "We are listening.",
+   "parts": [
+    {
+     "v": "Du' na nallom.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "First senator",
+   "voice": "buttery",
+   "v": "Ve' skern lenimit. Ne ge skurth, ne ge sikat, ne ge kland. Ge du tullam, ge du lurth, ge ma gummal. Vhen te klurd. Klurd ta hesh, ma gummal ta gath.",
+   "en": "I am asking for ships. Not for weapons, not for coin, not for iron. For the children, for the old, for every mouth. A world is stone. Leave the stone, and take the people.",
+   "parts": [
+    {
+     "v": "Ve' skern lenimit. Ne ge skurth, ne ge sikat, ne ge kland. Ge du tullam, ge du lurth, ge ma gummal.",
+     "pace": 0.9,
+     "gap": 500
+    },
+    {
+     "v": "Vhen te klurd. Klurd ta hesh, ma gummal ta gath.",
+     "pace": 0.85,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Second senator",
+   "voice": "glassy",
+   "v": "Ve' to sho rekisk. Ve' la da to vhen ve dur, da to dugrald vallon ve mollan. Ve' to nu dagrard.",
+   "en": "I will answer you. I have been on your world, and I have drunk the water of your well. I accuse you of nothing.",
+   "parts": [
+    {
+     "v": "Ve' to sho rekisk. Ve' la da to vhen ve dur, da to dugrald vallon ve mollan. Ve' to nu dagrard.",
+     "pace": 0.9,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Second senator",
+   "voice": "glassy",
+   "v": "Khe, to ve telik: klurd ta hesh. Mevlast en kar ha hanth ve telik. Te davalisk lo vhen, te gu kerathist. Klurd ta hesh. Du' la kho klurd ve dur.",
+   "en": "But you said: leave the stone. Long ago, somebody else said that. Those worlds are far away, and they cost too much. Leave the stone. We were on that stone.",
+   "parts": [
+    {
+     "v": "Khe, to ve telik: klurd ta hesh.",
+     "pace": 0.86,
+     "gap": 800
+    },
+    {
+     "v": "Mevlast en kar ha hanth ve telik. Te davalisk lo vhen, te gu kerathist. Klurd ta hesh.",
+     "pace": 0.85,
+     "gap": 700
+    },
+    {
+     "v": "Du' la kho klurd ve dur.",
+     "pace": 0.8,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "First senator",
+   "voice": "buttery",
+   "v": "Ma tullam ha serivat krev. Khe, du sa mu skern ve rethak! Du sa kar ve hesh. Ve' klurd hesh se, ma kar lonnom dorn. Ha hanth te elathis!",
+   "en": "Every child knows that story. But they sent no ships! They abandoned people. I would abandon stone, and carry every person. That is not the same thing!",
+   "parts": [
+    {
+     "v": "Ma tullam ha serivat krev. Khe, du sa mu skern ve rethak! Du sa kar ve hesh. Ve' klurd hesh se, ma kar lonnom dorn. Ha hanth te elathis!",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Second senator",
+   "voice": "glassy",
+   "v": "Te elathis. Tha. Ve' ha hanth khu to noddam. So, ma kar ka? To ve rinat khe, ve' enik ve rinat. Ge ma gummal radak skern nu dur.",
+   "en": "It is not the same. Yes. I agree with you there. Every person, then? You have done the count, but so have I. There are not enough ships for every mouth.",
+   "parts": [
+    {
+     "v": "Te elathis. Tha. Ve' ha hanth khu to noddam.",
+     "pace": 0.9,
+     "gap": 600
+    },
+    {
+     "v": "So, ma kar ka? To ve rinat khe, ve' enik ve rinat. Ge ma gummal radak skern nu dur.",
+     "pace": 0.88,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "First senator",
+   "voice": "buttery",
+   "v": "Ge nelithest dur.",
+   "en": "There are for most.",
+   "parts": [
+    {
+     "v": "Ge nelithest dur.",
+     "pace": 0.85,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Second senator",
+   "voice": "glassy",
+   "v": "Ge nelithest.",
+   "en": "For most.",
+   "parts": [
+    {
+     "v": "Ge nelithest.",
+     "pace": 0.82,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "First senator",
+   "voice": "buttery",
+   "v": "Du' hovvam so, mu kar. Du' na khem ivik so, nelithest. Ve' ma noth ha dav tond timis se, ma noth nothskar vad.",
+   "en": "If we wait, no one. If we begin now, most. Every night I weigh those two words, and every night it gets light.",
+   "parts": [
+    {
+     "v": "Du' hovvam so, mu kar. Du' na khem ivik so, nelithest. Ve' ma noth ha dav tond timis se, ma noth nothskar vad.",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Second senator",
+   "voice": "glassy",
+   "v": "Se, skern dral tho, krend ke kar sho sevh ka? Mu kar krend sevh so, mu skern dral. To skern ve lenimit khe, kar ve nu lenimit. Ke thar ka?",
+   "en": "And while the ships are rising, who holds the gate? If no one holds the gate, no ship rises. You asked for ships, but you did not ask for soldiers. Why?",
+   "parts": [
+    {
+     "v": "Se, skern dral tho, krend ke kar sho sevh ka? Mu kar krend sevh so, mu skern dral.",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "To skern ve lenimit khe, kar ve nu lenimit. Ke thar ka?",
+     "pace": 0.85,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "First senator",
+   "voice": "buttery",
+   "v": "To ve' krev.",
+   "en": "You know why.",
+   "parts": [
+    {
+     "v": "To ve' krev.",
+     "pace": 0.82,
+     "gap": 1300
+    }
+   ]
+  },
+  {
+   "who": "Second senator",
+   "voice": "glassy",
+   "v": "Ve' krev. Khe, ma kar nu krev. Ha hanth ta telik. Ne vha ve'. Vha ma sa.",
+   "en": "I know. But not everyone here does. Say it. Not to me. To all of them.",
+   "parts": [
+    {
+     "v": "Ve' krev. Khe, ma kar nu krev. Ha hanth ta telik. Ne vha ve'. Vha ma sa.",
+     "pace": 0.9,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "First senator",
+   "voice": "buttery",
+   "v": "Ve' dekh deddekh kar enik lenimit. Nelithest sho nu thu vad.",
+   "en": "I am also asking for a thousand soldiers. Most will not come back.",
+   "parts": [
+    {
+     "v": "Ve' dekh deddekh kar enik lenimit.",
+     "pace": 0.8,
+     "gap": 1500
+    },
+    {
+     "v": "Nelithest sho nu thu vad.",
+     "pace": 0.82,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Second senator",
+   "voice": "glassy",
+   "v": "Na khem ve' to ve nallom. Ve' khu to sho vanidat.",
+   "en": "Now I have heard you. I will vote with you.",
+   "parts": [
+    {
+     "v": "Na khem ve' to ve nallom.",
+     "pace": 0.85,
+     "gap": 1100
+    },
+    {
+     "v": "Ve' khu to sho vanidat.",
+     "pace": 0.88,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "First senator",
+   "voice": "buttery",
+   "v": "To ve telik: klurd...",
+   "en": "You said: the stone...",
+   "parts": [
+    {
+     "v": "To ve telik: klurd...",
+     "pace": 0.85,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Second senator",
+   "voice": "glassy",
+   "v": "Ve' klurd sho nu thush. Ma to klurd enik ta nu thush. Se, da kho dekh deddekh ommal vha ve' sho vad. Ne vha to. Vha ve'. Ve' sho vanidat go.",
+   "en": "I will not forget the stone. Do not forget it either, any of you. And the mothers of that thousand will come to me. Not to you. To me. Because I will have voted for it.",
+   "parts": [
+    {
+     "v": "Ve' klurd sho nu thush. Ma to klurd enik ta nu thush.",
+     "pace": 0.88,
+     "gap": 300
+    },
+    {
+     "v": "Se, da kho dekh deddekh ommal vha ve' sho vad. Ne vha to. Vha ve'. Ve' sho vanidat go.",
+     "pace": 0.85,
+     "gap": 800
+    }
+   ]
+  }
+ ]
+}

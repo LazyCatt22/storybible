@@ -1,0 +1,424 @@
+{
+ "id": "third-stair",
+ "title": "The third stair",
+ "setting": "The top of a wall on a cold night. Two soldiers and a recruit have five hours left and no dice.",
+ "place": "wall",
+ "partner": {
+  "name": "First soldier",
+  "label": "the first soldier",
+  "voice": "buttery",
+  "brief": "A line soldier who has been bored on this wall for years and has made a craft of it. He bets on anything: birds, weather, whether the sergeant will trip on the third stair, as he has every night for twenty years. Tonight he lost. He complains about the rations, his boots and the sergeant in that order, and is fonder of all three than he lets on. He teases recruits and then gives them his blanket without comment."
+ },
+ "lines": [
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Ke gu denirask thu dur ka?",
+   "en": "How many hours left?",
+   "parts": [
+    {
+     "v": "Ke gu denirask thu dur ka?",
+     "pace": 0.9,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Kesh. To en nikisit mev ve hesit. Kho khem, kesh ve dur.",
+   "en": "Five. You asked me a minute ago. There were five then, too.",
+   "parts": [
+    {
+     "v": "Kesh. To en nikisit mev ve hesit. Kho khem, kesh ve dur.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Se, na khem ka?",
+   "en": "And now?",
+   "parts": [
+    {
+     "v": "Se, na khem ka?",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Kesh.",
+   "en": "Five.",
+   "parts": [
+    {
+     "v": "Kesh.",
+     "pace": 0.9,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Nhar ha noth sho vad ka?",
+   "en": "Will the enemy come tonight?",
+   "parts": [
+    {
+     "v": "Nhar ha noth sho vad ka?",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Ta nu kadis.",
+   "en": "Don't get your hopes up.",
+   "parts": [
+    {
+     "v": "Ta nu kadis.",
+     "pace": 0.92,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Nhar nu te rikinisk, veln. Sa glersh savoddon.",
+   "en": "The enemy aren't mad, recruit. They feel the cold.",
+   "parts": [
+    {
+     "v": "Nhar nu te rikinisk, veln. Sa glersh savoddon.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Da ve' ommal luggorm me tomuddol dalk. La ha stend ma kar la dastond na nold ko.",
+   "en": "My mother makes a stew with roots. I suppose they're all at the table about now.",
+   "parts": [
+    {
+     "v": "Da ve' ommal luggorm me tomuddol dalk. La ha stend ma kar la dastond na nold ko.",
+     "pace": 0.95,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Veln. Ne. Na noth luggorm ta nu telik.",
+   "en": "Recruit. No. We don't talk about stew tonight.",
+   "parts": [
+    {
+     "v": "Veln. Ne. Na noth luggorm ta nu telik.",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Ne, ne, ta telik. Me tomuddol. Se ka?",
+   "en": "No, no, let's hear it. With roots. And?",
+   "parts": [
+    {
+     "v": "Ne, ne, ta telik. Me tomuddol. Se ka?",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Se, me skond. Te gugrund lo skond, tu sarisk, se, hollurm la mavvul na...",
+   "en": "And with meat. Thick meat, a little salt, and the bread's by the fire and...",
+   "parts": [
+    {
+     "v": "Se, me skond. Te gugrund lo skond, tu sarisk, se, hollurm la mavvul na...",
+     "pace": 0.98,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Ta skar! Ve' stendovval ve dovval. Da sa lathik te doskork!",
+   "en": "Stop! I've just eaten rations. They taste of boot!",
+   "parts": [
+    {
+     "v": "Ta skar! Ve' stendovval ve dovval. Da sa lathik te doskork!",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Da ve' doskork su stendovval te gu huvvan. Ve' ma dav na ve lathik.",
+   "en": "My boots are better than the rations. I've tried both.",
+   "parts": [
+    {
+     "v": "Da ve' doskork su stendovval te gu huvvan. Ve' ma dav na ve lathik.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "So, tarikit.",
+   "en": "Dice, then.",
+   "parts": [
+    {
+     "v": "So, tarikit.",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Sev tarikit ve gath. So, sidamit. Sev sho vad tho, sa la tasis tesh sho nokrulsh.",
+   "en": "The sergeant took the dice. A bet, then. When Sev comes up, he'll trip on the third stair.",
+   "parts": [
+    {
+     "v": "Sev tarikit ve gath.",
+     "pace": 0.92,
+     "gap": 300
+    },
+    {
+     "v": "So, sidamit. Sev sho vad tho, sa la tasis tesh sho nokrulsh.",
+     "pace": 1.0,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "La tasis tesh ka? Sketh ka?",
+   "en": "The third stair? Always?",
+   "parts": [
+    {
+     "v": "La tasis tesh ka? Sketh ka?",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Sketh. Sa davvekh thern la ha skalth na vesh se, kho tasis thu nu krev.",
+   "en": "Always. Twenty years he's stood on this wall, and he still doesn't know that stair.",
+   "parts": [
+    {
+     "v": "Sketh. Sa davvekh thern la ha skalth na vesh se, kho tasis thu nu krev.",
+     "pace": 0.95,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Sa tasis nu krev khe, tasis sa krev. Tasis sa hovvam.",
+   "en": "He doesn't know the stair, but the stair knows him. The stair waits for him.",
+   "parts": [
+    {
+     "v": "Sa tasis nu krev khe, tasis sa krev. Tasis sa hovvam.",
+     "pace": 0.9,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Tesh sikat. Sa sho nokrulsh.",
+   "en": "Three coins. He trips.",
+   "parts": [
+    {
+     "v": "Tesh sikat. Sa sho nokrulsh.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Tesh sikat. Sa sho nokrulsh.",
+   "en": "Three coins. He trips.",
+   "parts": [
+    {
+     "v": "Tesh sikat. Sa sho nokrulsh.",
+     "pace": 0.95,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Ha hanth nu te sidamit. Du' ha hanth telik. Ma dav.",
+   "en": "That isn't a bet. We're saying the same thing. Both of us.",
+   "parts": [
+    {
+     "v": "Ha hanth nu te sidamit. Du' ha hanth telik. Ma dav.",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "So, veln. To ta telik: sa sho nu nokrulsh.",
+   "en": "Recruit, then. You say he won't trip.",
+   "parts": [
+    {
+     "v": "So, veln. To ta telik: sa sho nu nokrulsh.",
+     "pace": 0.98,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "Khe, sa sho nokrulsh! To ve telik: sketh!",
+   "en": "But he will trip! You said always!",
+   "parts": [
+    {
+     "v": "Khe, sa sho nokrulsh! To ve telik: sketh!",
+     "pace": 1.1,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Me hullom. Doskork. Ta nallom. En.",
+   "en": "Quiet. Boots. Listen. One.",
+   "parts": [
+    {
+     "v": "Me hullom. Doskork. Ta nallom.",
+     "pace": 0.9,
+     "gap": 500
+    },
+    {
+     "v": "En.",
+     "pace": 0.82,
+     "gap": 1100
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Dav.",
+   "en": "Two.",
+   "parts": [
+    {
+     "v": "Dav.",
+     "pace": 0.82,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Ne. Vor. Kesh. Sa vor ve divalat!",
+   "en": "No. Four. Five. He's past four!",
+   "parts": [
+    {
+     "v": "Ne.",
+     "pace": 0.8,
+     "gap": 1500
+    },
+    {
+     "v": "Vor. Kesh. Sa vor ve divalat!",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Davvekh thern. Davvekh thern! Se, na noth!",
+   "en": "Twenty years. Twenty years, and tonight!",
+   "parts": [
+    {
+     "v": "Davvekh thern. Davvekh thern! Se, na noth!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "glassy",
+   "v": "Sa na hakisk. Sa telik: ve' la katirit vesh se, ma to ga nallom. Mu tarikit, mu sidamit.",
+   "en": "He's shouting. He says: I'm standing on the stairs, and I can hear the lot of you. No dice, no bets.",
+   "parts": [
+    {
+     "v": "Sa na hakisk. Sa telik: ve' la katirit vesh se, ma to ga nallom. Mu tarikit, mu sidamit.",
+     "pace": 0.9,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Recruit",
+   "voice": "airy",
+   "v": "So, ve' sav sikat ve hekrend ka? Ve' mu hanth ve dalk!",
+   "en": "So I've won six coins? I didn't do anything!",
+   "parts": [
+    {
+     "v": "So, ve' sav sikat ve hekrend ka? Ve' mu hanth ve dalk!",
+     "pace": 1.0,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Sho noth sa sho nokrulsh. Ve' deddav sikat sidamit. Ha halunnom ta gath, veln. Sa da ve' skarsh he ritikis.",
+   "en": "Tomorrow night he'll trip. Twelve coins says so. Take this blanket, recruit. It makes my scars itch.",
+   "parts": [
+    {
+     "v": "Sho noth sa sho nokrulsh. Ve' deddav sikat sidamit.",
+     "pace": 0.95,
+     "gap": 400
+    },
+    {
+     "v": "Ha halunnom ta gath, veln. Sa da ve' skarsh he ritikis.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  }
+ ]
+}

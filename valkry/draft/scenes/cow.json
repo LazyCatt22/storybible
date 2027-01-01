@@ -1,0 +1,362 @@
+{
+ "id": "cow",
+ "title": "The cow in the bedroom",
+ "setting": "Nearly time to eat. Grandfather has lost his hat, Mother has lost her temper with the pump, and a child has some news.",
+ "place": "kitchen",
+ "partner": {
+  "name": "Child",
+  "label": "the child",
+  "voice": "airy",
+  "brief": "A child of seven who tells the truth and is not heard. There was a cow in the bedroom this evening. The child said so seven times, and counted. Now that the cow has eaten Grandfather's hat and the good sheet, everyone has questions, and the child is considering whether to answer. Polite, exact, a little offended, and very interested in cows."
+ },
+ "lines": [
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Ommal, la somvuddal hoddorm dur.",
+   "en": "Mother, there's a cow in the bedroom.",
+   "parts": [
+    {
+     "v": "Ommal, la somvuddal hoddorm dur.",
+     "pace": 1.0,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Da to du lekh ta vullarm. Duklulk thu ve skar se, vallon nu dur se, ve' me ke hanth sho kavvorm ka?",
+   "en": "Wash your hands. The pump's stopped again, and there isn't any water, and what am I supposed to cook with?",
+   "parts": [
+    {
+     "v": "Da to du lekh ta vullarm. Duklulk thu ve skar se, vallon nu dur se, ve' me ke hanth sho kavvorm ka?",
+     "pace": 1.08,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Grandfather",
+   "voice": "buttery",
+   "v": "Da ve' komuddul la ke dur ka? Ve' sa la ha ve lothrend ho. La ha!",
+   "en": "Where's my hat? I put it here, I saw myself do it. Here!",
+   "parts": [
+    {
+     "v": "Da ve' komuddul la ke dur ka? Ve' sa la ha ve lothrend ho. La ha!",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Hoddorm na dovval.",
+   "en": "The cow's eating.",
+   "parts": [
+    {
+     "v": "Hoddorm na dovval.",
+     "pace": 1.0,
+     "gap": 350
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Ma kar sho dovval! Ma kar ta hovvam!",
+   "en": "Everybody's going to eat! Everybody can wait!",
+   "parts": [
+    {
+     "v": "Ma kar sho dovval! Ma kar ta hovvam!",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Grandfather",
+   "voice": "buttery",
+   "v": "Ma grelth en hanth drok. Lemisk ve grelth ve drok se, komuddul na grelth ve drok! La ha hunnal lisakkar dur.",
+   "en": "Every day something goes. Yesterday a spoon, today a hat. There's a thief in this house.",
+   "parts": [
+    {
+     "v": "Ma grelth en hanth drok. Lemisk ve grelth ve drok se, komuddul na grelth ve drok! La ha hunnal lisakkar dur.",
+     "pace": 0.98,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Vha da to gavvom norr arinak ve telik... norr! Duklulk ta tathrend, ta tathrend! Sa ke hanth telik ka? Ve' sa sho grelth sho tathrend!",
+   "en": "I've told your son seven times... seven! Mend the pump, mend it! And what does he say? I'll mend it tomorrow!",
+   "parts": [
+    {
+     "v": "Vha da to gavvom norr arinak ve telik... norr! Duklulk ta tathrend, ta tathrend! Sa ke hanth telik ka? Ve' sa sho grelth sho tathrend!",
+     "pace": 1.08,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Grandfather",
+   "voice": "buttery",
+   "v": "Da ve' gavvom komuddul ve gath ka?",
+   "en": "My son took my hat?",
+   "parts": [
+    {
+     "v": "Da ve' gavvom komuddul ve gath ka?",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Hoddorm la somtark na nold.",
+   "en": "The cow's sitting on the bed.",
+   "parts": [
+    {
+     "v": "Hoddorm la somtark na nold.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "La somtark ta nu nold! Halimisk te sallulm!",
+   "en": "Don't sit on the bed! That sheet's clean!",
+   "parts": [
+    {
+     "v": "La somtark ta nu nold! Halimisk te sallulm!",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Ve' na nu nold. Hoddorm na nold.",
+   "en": "I'm not sitting. The cow's sitting.",
+   "parts": [
+    {
+     "v": "Ve' na nu nold. Hoddorm na nold.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Grandfather",
+   "voice": "buttery",
+   "v": "Hoddorm te huvvan lo goskald. Ve' ve te tammon tho, du' vor hoddorm ve sevh. En ve te gu sethalis...",
+   "en": "Cows are fine animals. When I was a boy we kept four. One of them was very sly...",
+   "parts": [
+    {
+     "v": "Hoddorm te huvvan lo goskald. Ve' ve te tammon tho, du' vor hoddorm ve sevh. En ve te gu sethalis...",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Nathaddul, ha hoddorm...",
+   "en": "Grandfather, this cow...",
+   "parts": [
+    {
+     "v": "Nathaddul, ha hoddorm...",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Grandfather",
+   "voice": "buttery",
+   "v": "Ta nu tekivit, mimit. Sa hekik ve krev krelk! Me koggul! Ve' sa ve velit ho.",
+   "en": "Don't interrupt, little one. She knew how to open a latch! With her nose! I saw her do it.",
+   "parts": [
+    {
+     "v": "Ta nu tekivit, mimit. Sa hekik ve krev krelk! Me koggul! Ve' sa ve velit ho.",
+     "pace": 1.0,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Ke hanth na kirirast ka? Hudrond ka? Mev duklulk ve skar se, na khem hudrond na thunsh! Ha hunnal me nedit na thunsh!",
+   "en": "What's that creaking? Is it the roof? First the pump stops, and now the roof's coming down! This house is falling down bit by bit!",
+   "parts": [
+    {
+     "v": "Ke hanth na kirirast ka? Hudrond ka? Mev duklulk ve skar se, na khem hudrond na thunsh! Ha hunnal me nedit na thunsh!",
+     "pace": 1.05,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Somtark na kirirast.",
+   "en": "It's the bed that's creaking.",
+   "parts": [
+    {
+     "v": "Somtark na kirirast.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Grandfather",
+   "voice": "buttery",
+   "v": "Sa lavvam enik ve dovval. Tesemisk, tummun, ma hanth. En grelth sa da ve' thaddun komuddul... Mimit.",
+   "en": "And she ate cloth. Shirts, socks, anything. One day she took my father's hat and... Little one.",
+   "parts": [
+    {
+     "v": "Sa lavvam enik ve dovval. Tesemisk, tummun, ma hanth. En grelth sa da ve' thaddun komuddul...",
+     "pace": 0.95,
+     "gap": 300
+    },
+    {
+     "v": "Mimit.",
+     "pace": 0.85,
+     "gap": 1300
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Tha, nathaddul.",
+   "en": "Yes, Grandfather.",
+   "parts": [
+    {
+     "v": "Tha, nathaddul.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Grandfather",
+   "voice": "buttery",
+   "v": "Hoddorm ke hanth na dovval ka?",
+   "en": "What is the cow eating?",
+   "parts": [
+    {
+     "v": "Hoddorm ke hanth na dovval ka?",
+     "pace": 0.88,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Da to komuddul.",
+   "en": "Your hat.",
+   "parts": [
+    {
+     "v": "Da to komuddul.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Ke hoddorm ka?",
+   "en": "What cow?",
+   "parts": [
+    {
+     "v": "Ke hoddorm ka?",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "La somvuddal hoddorm dur. Ve' norr arinak ve telik, ommal. Norr!",
+   "en": "There's a cow in the bedroom. I've told you seven times, Mother. Seven!",
+   "parts": [
+    {
+     "v": "La somvuddal hoddorm dur. Ve' norr arinak ve telik, ommal. Norr!",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Da ve' halimisk!",
+   "en": "My sheet!",
+   "parts": [
+    {
+     "v": "Da ve' halimisk!",
+     "pace": 1.15,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Grandfather",
+   "voice": "buttery",
+   "v": "Da ve' komuddul!",
+   "en": "My hat!",
+   "parts": [
+    {
+     "v": "Da ve' komuddul!",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Gu lavvam la da sa gummal dur! Ta skar! Skar, skar! Sa ke kar ve he vad ka? Ke thar mu kar vha ve' ve telik ka?",
+   "en": "Her mouth's full of it! Stop that! Stop, stop! Who let her in? Why did nobody tell me?",
+   "parts": [
+    {
+     "v": "Gu lavvam la da sa gummal dur! Ta skar! Skar, skar!",
+     "pace": 1.1,
+     "gap": 600
+    },
+    {
+     "v": "Sa ke kar ve he vad ka? Ke thar mu kar vha ve' ve telik ka?",
+     "pace": 1.05,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Child",
+   "voice": "airy",
+   "v": "Ve' da ve' du lekh sho vullarm.",
+   "en": "I'm going to wash my hands.",
+   "parts": [
+    {
+     "v": "Ve' da ve' du lekh sho vullarm.",
+     "pace": 0.9,
+     "gap": 1400
+    }
+   ]
+  }
+ ]
+}

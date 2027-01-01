@@ -1,0 +1,411 @@
+{
+ "id": "leaven",
+ "title": "The family leaven",
+ "setting": "A kitchen in the afternoon, flour everywhere. A man is trying to make bread, and his mother-in-law has dropped in to watch him do it wrong.",
+ "place": "kitchen",
+ "partner": {
+  "name": "Mother-in-law",
+  "label": "the mother-in-law",
+  "voice": "glassy",
+  "brief": "A woman in her sixties with flour on her elbows in somebody else's kitchen. She has told everyone for years that her leaven was her grandmother's. It died on the stove twenty years ago, and the one she uses came from the neighbour with the red door. Today she found out that her son-in-law killed his and went to the same neighbour, and that her daughter has known all along. She covers embarrassment with instruction. Hand her dough and she will tell you it is too wet."
+ },
+ "lines": [
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Duthoddal te gu gu suddarm! Ta velit, sa la da to du lekh te tuggal.",
+   "en": "The dough's far too wet! Look, it's sticking to your hands.",
+   "parts": [
+    {
+     "v": "Duthoddal te gu gu suddarm! Ta velit, sa la da to du lekh te tuggal.",
+     "pace": 1.05,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Ve' tathelik sho thu thend.",
+   "en": "I'll put some more flour in.",
+   "parts": [
+    {
+     "v": "Ve' tathelik sho thu thend.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Ne, ne tathelik! Rikist lo hollurm te grurd. Ta nuvaddol! To sa na somallarm. Sa nu te tirivis, ta nuvaddol!",
+   "en": "No, not flour! Hurried bread is raw bread. Knead! You're stroking it. It isn't a little bird, knead it!",
+   "parts": [
+    {
+     "v": "Ne, ne tathelik! Rikist lo hollurm te grurd. Ta nuvaddol!",
+     "pace": 1.08,
+     "gap": 120
+    },
+    {
+     "v": "To sa na somallarm. Sa nu te tirivis, ta nuvaddol!",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Da ve' moln me ha nalk nusketh telik.",
+   "en": "My wife never talks like that.",
+   "parts": [
+    {
+     "v": "Da ve' moln me ha nalk nusketh telik.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Da ve' sannul te gu mannarm. Sa su da sa thaddun sa ve gath, ne su ve'.",
+   "en": "My daughter's very kind. She got that from her father, not from me.",
+   "parts": [
+    {
+     "v": "Da ve' sannul te gu mannarm. Sa su da sa thaddun sa ve gath, ne su ve'.",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Sa la da dav dekhnoth sul sho vad. Ve' hollurm la dastond lonnom.",
+   "en": "She'll be home in twenty days. I want there to be bread on the table.",
+   "parts": [
+    {
+     "v": "Sa la da dav dekhnoth sul sho vad. Ve' hollurm la dastond lonnom.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Dav dekhnoth! So, ke thar na grelth na nuvaddol ka?",
+   "en": "Twenty days! Then why are you kneading today?",
+   "parts": [
+    {
+     "v": "Dav dekhnoth! So, ke thar na grelth na nuvaddol ka?",
+     "pace": 0.98,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Ve' na rathikist.",
+   "en": "I'm practising.",
+   "parts": [
+    {
+     "v": "Ve' na rathikist.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Ko. Kuthommun la ke dur ka? Ve' kuthommun lonnom velit.",
+   "en": "I suppose so. Where's the leaven? I want to see the leaven.",
+   "parts": [
+    {
+     "v": "Ko.",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "Kuthommun la ke dur ka? Ve' kuthommun lonnom velit.",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Kuthommun na sommul.",
+   "en": "The leaven's asleep.",
+   "parts": [
+    {
+     "v": "Kuthommun na sommul.",
+     "pace": 0.88,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Kuthommun nu sommul! Homuggan ta krelk.",
+   "en": "Leaven doesn't sleep! Open the crock.",
+   "parts": [
+    {
+     "v": "Kuthommun nu sommul! Homuggan ta krelk.",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Tollalm te soksevh.",
+   "en": "The lid's stuck.",
+   "parts": [
+    {
+     "v": "Tollalm te soksevh.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Da ve' ommal ha kuthommun ve sevh. Da sa ommal ha kuthommun ve sevh. Sa hunnal ve satrend tho, mu hanth rethast ve dorn. Rasit kuthommun, la mathrond, vor dekhnoth!",
+   "en": "My mother kept that leaven. Her mother kept that leaven. When she left her house she carried nothing else. Only the leaven, against her chest, for forty days!",
+   "parts": [
+    {
+     "v": "Da ve' ommal ha kuthommun ve sevh. Da sa ommal ha kuthommun ve sevh. Sa hunnal ve satrend tho, mu hanth rethast ve dorn. Rasit kuthommun, la mathrond, vor dekhnoth!",
+     "pace": 0.92,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Ve' krev. To ma tunnorm ha serivat telik.",
+   "en": "I know. You tell that story every season.",
+   "parts": [
+    {
+     "v": "Ve' krev. To ma tunnorm ha serivat telik.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "So, ta krelk.",
+   "en": "Then open it.",
+   "parts": [
+    {
+     "v": "So, ta krelk.",
+     "pace": 0.95,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Sa na ve dren.",
+   "en": "It's dead.",
+   "parts": [
+    {
+     "v": "Sa na ve dren.",
+     "pace": 0.82,
+     "gap": 1300
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Ke khem ka?",
+   "en": "When?",
+   "parts": [
+    {
+     "v": "Ke khem ka?",
+     "pace": 0.88,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "La glertunnorm. Ve' sa la krend ve thush se, nothskar sa ve te glersh se, ve te luskenth se, ve nuskursh.",
+   "en": "In the cold season. I forgot it by the door, and at dawn it was cold, and it was grey, and it stank.",
+   "parts": [
+    {
+     "v": "La glertunnorm. Ve' sa la krend ve thush se, nothskar sa ve te glersh se, ve te luskenth se, ve nuskursh.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "La glertunnorm! Khe, to ma dekhnoth hollurm dalk! Ve' da to hollurm dovval! Me ke kuthommun ka?",
+   "en": "In the cold season! But you make bread every ten nights! I eat your bread! With what leaven?",
+   "parts": [
+    {
+     "v": "La glertunnorm! Khe, to ma dekhnoth hollurm dalk! Ve' da to hollurm dovval! Me ke kuthommun ka?",
+     "pace": 0.95,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Me da skalkar kuthommun. Te kerimat lo krend, la halk. Ta hakisk. Ve' na ve kenithet. Ta hakisk.",
+   "en": "The neighbour's. The red door, on the left. Shout. I'm ready. Shout.",
+   "parts": [
+    {
+     "v": "Me da skalkar kuthommun. Te kerimat lo krend, la halk.",
+     "pace": 0.88,
+     "gap": 900
+    },
+    {
+     "v": "Ta hakisk. Ve' na ve kenithet. Ta hakisk.",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Sa vha to ke hanth ve telik ka?",
+   "en": "What did she say to you?",
+   "parts": [
+    {
+     "v": "Sa vha to ke hanth ve telik ka?",
+     "pace": 0.85,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Mu hanth. Sa ve hakilik.",
+   "en": "Nothing. She laughed.",
+   "parts": [
+    {
+     "v": "Mu hanth. Sa ve hakilik.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Sa ve hakilik. Sa ve hakilik! Enik vha ve' sa me ha nalk ve hakilik!",
+   "en": "She laughed. She laughed! She laughed like that with me as well!",
+   "parts": [
+    {
+     "v": "Sa ve hakilik. Sa ve hakilik! Enik vha ve' sa me ha nalk ve hakilik!",
+     "pace": 1.05,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Ka?",
+   "en": "What?",
+   "parts": [
+    {
+     "v": "Ka?",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Ha hanth davvekh thern mev ve dur. Ve' sa la kogrelk ve lothrend se, ve' ve sommul. Sa ve te hunoddal. Khu hollurm!",
+   "en": "Twenty years ago. I put it down on the stove, and I fell asleep. It cooked. Like bread!",
+   "parts": [
+    {
+     "v": "Ha hanth davvekh thern mev ve dur. Ve' sa la kogrelk ve lothrend se, ve' ve sommul. Sa ve te hunoddal. Khu hollurm!",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "So, la mathrond, vor dekhnoth...",
+   "en": "So, against her chest, for forty days...",
+   "parts": [
+    {
+     "v": "So, la mathrond, vor dekhnoth...",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Te da skalkar, tha! Ta nu hakilik! Ta nuvaddol! Vha da ve' sannul mu hanth ta telik.",
+   "en": "It's the neighbour's, yes! Don't laugh! Knead! Don't say anything to my daughter.",
+   "parts": [
+    {
+     "v": "Te da skalkar, tha! Ta nu hakilik! Ta nuvaddol!",
+     "pace": 1.08,
+     "gap": 120
+    },
+    {
+     "v": "Vha da ve' sannul mu hanth ta telik.",
+     "pace": 0.95,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Son-in-law",
+   "voice": "buttery",
+   "v": "Sa krev. Sa homuggan ve krelk se, ve hinimak se, ve telik: skalkar.",
+   "en": "She knows. She opened the crock, and smelled it, and said: the neighbour.",
+   "parts": [
+    {
+     "v": "Sa krev. Sa homuggan ve krelk se, ve hinimak se, ve telik: skalkar.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Mother-in-law",
+   "voice": "glassy",
+   "v": "Duthoddal thu te gu gu suddarm.",
+   "en": "The dough's still far too wet.",
+   "parts": [
+    {
+     "v": "Duthoddal thu te gu gu suddarm.",
+     "pace": 0.85,
+     "gap": 1400
+    }
+   ]
+  }
+ ]
+}

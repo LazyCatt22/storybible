@@ -1,0 +1,429 @@
+{
+ "id": "boundary",
+ "title": "The stone that walks",
+ "setting": "The dead middle of the night, at the edge of two fields. A man is carrying something heavy, and a woman has come out with a spade.",
+ "place": "field",
+ "partner": {
+  "name": "Woman",
+  "label": "the neighbour with the spade",
+  "voice": "glassy",
+  "brief": "A farmer who lost her harvest this year and told nobody. Every night since leaf-fall she has crept out and carried the boundary stone into her own field, because her neighbour has five children to feed; every night he has carried it back into his, because her harvest failed. They have just caught each other. Her back hurts. She is furious about being pitied and has agreed to feed two of his children. She claims it was the wind."
+ },
+ "lines": [
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Ke kar la kho dur ka? La ve' grunthrel dur!",
+   "en": "Who's there? I've got a spade!",
+   "parts": [
+    {
+     "v": "Ke kar la kho dur ka? La ve' grunthrel dur!",
+     "pace": 1.08,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Sa te ve', skalkar. Te ve'. Grunthrel ta lothrend.",
+   "en": "It's me, neighbour. It's me. Put the spade down.",
+   "parts": [
+    {
+     "v": "Sa te ve', skalkar. Te ve'. Grunthrel ta lothrend.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Te olknoth! To la galth ke hanth dalk ka?",
+   "en": "It's the middle of the night! What are you doing in the field?",
+   "parts": [
+    {
+     "v": "Te olknoth! To la galth ke hanth dalk ka?",
+     "pace": 1.02,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Mu hanth. Ve' na tralth. Se, to ka?",
+   "en": "Nothing. I'm walking. And you?",
+   "parts": [
+    {
+     "v": "Mu hanth. Ve' na tralth.",
+     "pace": 0.92,
+     "gap": 400
+    },
+    {
+     "v": "Se, to ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Ve' enik na tralth.",
+   "en": "I'm walking too.",
+   "parts": [
+    {
+     "v": "Ve' enik na tralth.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Khu grunthrel ka?",
+   "en": "With a spade?",
+   "parts": [
+    {
+     "v": "Khu grunthrel ka?",
+     "pace": 0.95,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Khu grunthrel. Ta hovvam. La da to lekh ke hanth dur ka?",
+   "en": "With a spade. Wait. What's that in your hands?",
+   "parts": [
+    {
+     "v": "Khu grunthrel.",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "Ta hovvam. La da to lekh ke hanth dur ka?",
+     "pace": 1.1,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Klurd.",
+   "en": "A stone.",
+   "parts": [
+    {
+     "v": "Klurd.",
+     "pace": 0.85,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Sa te herklurd! To da du' herklurd na lisamak! Ve' ve krev! Ma nothskar ha galth te elathis!",
+   "en": "It's the boundary stone! You're stealing our boundary stone! I knew it! This field is different every morning!",
+   "parts": [
+    {
+     "v": "Sa te herklurd! To da du' herklurd na lisamak! Ve' ve krev! Ma nothskar ha galth te elathis!",
+     "pace": 1.15,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Tha! Te elathis tha! Ve' sa ma grelth retesk! Dekh grelth mev galth norr-dekh tasis ve sevh se, na khem davvekh enik dur! Da ke kar galth la noth todrend ka?",
+   "en": "Yes! It is different! I measure it every day! Ten days ago the field was seventy paces, and now there are twenty more! Whose field grows in the night?",
+   "parts": [
+    {
+     "v": "Tha! Te elathis tha! Ve' sa ma grelth retesk! Dekh grelth mev galth norr-dekh tasis ve sevh se, na khem davvekh enik dur! Da ke kar galth la noth todrend ka?",
+     "pace": 1.1,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Te huvvan lo mogrerk, ko.",
+   "en": "Good soil, I suppose.",
+   "parts": [
+    {
+     "v": "Te huvvan lo mogrerk, ko.",
+     "pace": 0.9,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Mogrerk ka?",
+   "en": "Soil?",
+   "parts": [
+    {
+     "v": "Mogrerk ka?",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "So, hesisk. Te gu thrund lo hesisk. Khe, to! To sa vha ke na dorn ka?",
+   "en": "The wind, then. A very strong wind. But you! Which way are you carrying it?",
+   "parts": [
+    {
+     "v": "So, hesisk. Te gu thrund lo hesisk.",
+     "pace": 1.0,
+     "gap": 300
+    },
+    {
+     "v": "Khe, to! To sa vha ke na dorn ka?",
+     "pace": 1.05,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Vha ha. Vha da ve' galth.",
+   "en": "This way. Into my field.",
+   "parts": [
+    {
+     "v": "Vha ha. Vha da ve' galth.",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Da to galth sho te gu mimit.",
+   "en": "That'll make your field smaller.",
+   "parts": [
+    {
+     "v": "Da to galth sho te gu mimit.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Tu.",
+   "en": "A bit.",
+   "parts": [
+    {
+     "v": "Tu.",
+     "pace": 0.92,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "To da to galth na lisamak ka? Ge ke kar ka?",
+   "en": "You're stealing your own field? Who for?",
+   "parts": [
+    {
+     "v": "To da to galth na lisamak ka? Ge ke kar ka?",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Da to thranth na ve guddorm. Ve' sa ve velit ho. To vha mu kar ve telik.",
+   "en": "Your grain's rotted. I saw it. You didn't tell anyone.",
+   "parts": [
+    {
+     "v": "Da to thranth na ve guddorm. Ve' sa ve velit ho. To vha mu kar ve telik.",
+     "pace": 0.88,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Ve' vha mu kar sho telik! Ha hanth nu te da to!",
+   "en": "And I'm not going to! It's no business of yours!",
+   "parts": [
+    {
+     "v": "Ve' vha mu kar sho telik! Ha hanth nu te da to!",
+     "pace": 1.1,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "So, to ka? To ke thar khu grunthrel na tralth ka? Ve' klurd ma noth la da ve' galth lothrend se, ma nothskar sa la da to galth dur.",
+   "en": "And what about you? Why are you out walking with a spade? Every night I put the stone down in my field, and every morning it's in yours.",
+   "parts": [
+    {
+     "v": "So, to ka? To ke thar khu grunthrel na tralth ka?",
+     "pace": 0.95,
+     "gap": 400
+    },
+    {
+     "v": "Ve' klurd ma noth la da ve' galth lothrend se, ma nothskar sa la da to galth dur.",
+     "pace": 0.9,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "La to kesh gummal dur. La ve' rasit en dur.",
+   "en": "You've got five mouths. I've got one.",
+   "parts": [
+    {
+     "v": "La to kesh gummal dur. La ve' rasit en dur.",
+     "pace": 0.88,
+     "gap": 1100
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Su ke tunnorm ka?",
+   "en": "Since what season?",
+   "parts": [
+    {
+     "v": "Su ke tunnorm ka?",
+     "pace": 0.85,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Su lithasthunsh.",
+   "en": "Since leaf-fall.",
+   "parts": [
+    {
+     "v": "Su lithasthunsh.",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Su lithasthunsh! Va, da ve' thrark! Ve' ve nerth: ve' na te lurth. Ve' nu te lurth! Te to!",
+   "en": "Since leaf-fall! Oh, my back! I thought: I'm getting old. I'm not old! It's you!",
+   "parts": [
+    {
+     "v": "Su lithasthunsh! Va, da ve' thrark! Ve' ve nerth: ve' na te lurth. Ve' nu te lurth! Te to!",
+     "pace": 1.05,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Hu, hu! Da ve' du dovaddal ka? Ve' sa ma noth na thonnalm!",
+   "en": "Ha! What about my shoulders? I bind them up every night!",
+   "parts": [
+    {
+     "v": "Hu, hu! Da ve' du dovaddal ka? Ve' sa ma noth na thonnalm!",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "So, ha klurd la ke sho nollorm ka?",
+   "en": "So where does this stone go?",
+   "parts": [
+    {
+     "v": "So, ha klurd la ke sho nollorm ka?",
+     "pace": 0.92,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "La sammol. Da du' du thaddun sa la kho ve lothrend.",
+   "en": "In the middle. Where our fathers put it.",
+   "parts": [
+    {
+     "v": "La sammol. Da du' du thaddun sa la kho ve lothrend.",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Se, ve' dav tullam sho rethak. Sho grelth. Da ve' hunnal te gu gu hakrurk. Sa grunth krev. Khe, sa gu dovval.",
+   "en": "And I'll send you two children. Tomorrow. My house is too noisy. They know how to dig. But they eat a lot.",
+   "parts": [
+    {
+     "v": "Se, ve' dav tullam sho rethak. Sho grelth. Da ve' hunnal te gu gu hakrurk. Sa grunth krev. Khe, sa gu dovval.",
+     "pace": 0.92,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Woman",
+   "voice": "glassy",
+   "v": "Ve' silanak gu gu kavvorm. Vha ve' en latrald ta thend. En, dav...",
+   "en": "I always cook too much. Give me one end of it. One, two...",
+   "parts": [
+    {
+     "v": "Ve' silanak gu gu kavvorm.",
+     "pace": 0.92,
+     "gap": 700
+    },
+    {
+     "v": "Vha ve' en latrald ta thend. En, dav...",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Man",
+   "voice": "buttery",
+   "v": "Va! Ne la kho! Da ve' thalk la kho dur!",
+   "en": "Ow! Not there! My foot's there!",
+   "parts": [
+    {
+     "v": "Va! Ne la kho! Da ve' thalk la kho dur!",
+     "pace": 1.15,
+     "gap": 300
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "id": "river-story",
+ "title": "Who pulled whom",
+ "setting": "Two old friends at a table, late, with a flask of strong drink between them and one story they always tell.",
+ "place": "hall",
+ "partner": {
+  "name": "Old woman",
+  "label": "the old woman",
+  "voice": "glassy",
+  "brief": "A woman past seventy, sharp and merry, who can drink anybody under a table and has. Once, when she was young and vain, she and her oldest friend went through the ice, and for decades each has claimed to have pulled the other out. It was a third friend who did it, and he is dead, and tonight they finally said so without saying his name. She has decided the old version is better for company. She will insult you to your face if she likes you."
+ },
+ "lines": [
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ta nu silak, ta mollan! Ha gathrelk khu ve' te moskenth khe, su ve' te gu huvvan.",
+   "en": "Don't sip it, drink it! This stuff's as old as I am, but it's better.",
+   "parts": [
+    {
+     "v": "Ta nu silak, ta mollan! Ha gathrelk khu ve' te moskenth khe, su ve' te gu huvvan.",
+     "pace": 1.0,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Vhu! Ha hanth klandgan su skern kha ga dorn drok! Rethast tuggon ta thend.",
+   "en": "Ugh! That could take the rust off a ship! Give me another cup.",
+   "parts": [
+    {
+     "v": "Vhu! Ha hanth klandgan su skern kha ga dorn drok!",
+     "pace": 1.05,
+     "gap": 500
+    },
+    {
+     "v": "Rethast tuggon ta thend.",
+     "pace": 1.0,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Hu, hu. Storsh ta nahuvvan! Ve' to ve trulk tho, to me ha nalk ve gakrolsh.",
+   "en": "Ha! Remember the river! When I pulled you out, you swore just like that.",
+   "parts": [
+    {
+     "v": "Hu, hu. Storsh ta nahuvvan! Ve' to ve trulk tho, to me ha nalk ve gakrolsh.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "To ve' ve trulk ka? Ne, ne, ne. Ve' to ve trulk! Me salathik!",
+   "en": "You pulled me out? No, no, no. I pulled you out! By the hair!",
+   "parts": [
+    {
+     "v": "To ve' ve trulk ka? Ne, ne, ne. Ve' to ve trulk! Me salathik!",
+     "pace": 1.12,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ke salathik ka?",
+   "en": "What hair?",
+   "parts": [
+    {
+     "v": "Ke salathik ka?",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Kho thern salathik ve dur! Tu.",
+   "en": "There was some that year! A little.",
+   "parts": [
+    {
+     "v": "Kho thern salathik ve dur! Tu.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "To la sekralsh ve vesh se, ma kar ve telik: ta nu drok, ta nu drok! To ve hakisk: sa sevh, sa sevh!",
+   "en": "You were standing on the ice, and everyone said: don't go, don't go! And you shouted: it's holding, it's holding!",
+   "parts": [
+    {
+     "v": "To la sekralsh ve vesh se, ma kar ve telik: ta nu drok, ta nu drok! To ve hakisk: sa sevh, sa sevh!",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Sa ve sevh tha! To ve vad tho, sa ve skar sevh. To ve te dumoddol!",
+   "en": "It was holding! It stopped holding when you came along. You were fat!",
+   "parts": [
+    {
+     "v": "Sa ve sevh tha! To ve vad tho, sa ve skar sevh. To ve te dumoddol!",
+     "pace": 1.05,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ve' ve te gu thrund!",
+   "en": "I was strong!",
+   "parts": [
+    {
+     "v": "Ve' ve te gu thrund!",
+     "pace": 1.0,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "La luggan ka?",
+   "en": "In the belly?",
+   "parts": [
+    {
+     "v": "La luggan ka?",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Tha, tha. Du' ve thunsh se, vallon... eth, te gu glersh! Se, ve' to me tomavvorm ve gukrord se, ve trulk se, ve trulk se, sa ve thu sevh.",
+   "en": "Yes, yes. In we went, and the water... oh, the cold of it! And I grabbed you by the sleeve, and pulled, and pulled, and it still held.",
+   "parts": [
+    {
+     "v": "Tha, tha. Du' ve thunsh se, vallon... eth, te gu glersh! Se, ve' to me tomavvorm ve gukrord se, ve trulk se, ve trulk se, sa ve thu sevh.",
+     "pace": 0.98,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Da ve' hamuvvarm mu tomavvorm ve sevh.",
+   "en": "My coat had no sleeves.",
+   "parts": [
+    {
+     "v": "Da ve' hamuvvarm mu tomavvorm ve sevh.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Mu tomavvorm ka?",
+   "en": "No sleeves?",
+   "parts": [
+    {
+     "v": "Mu tomavvorm ka?",
+     "pace": 0.9,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Mu. Ve' ve te livarat se, ve' ve te gu lirast. Te gu glersh khe, gu lirast!",
+   "en": "None. I was young, and I was very vain. Freezing, but very vain!",
+   "parts": [
+    {
+     "v": "Mu. Ve' ve te livarat se, ve' ve te gu lirast. Te gu glersh khe, gu lirast!",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "So, kho tomavvorm ve te da ke kar ka?",
+   "en": "Then whose sleeve was it?",
+   "parts": [
+    {
+     "v": "So, kho tomavvorm ve te da ke kar ka?",
+     "pace": 0.85,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Ta mollan.",
+   "en": "Drink up.",
+   "parts": [
+    {
+     "v": "Ta mollan.",
+     "pace": 0.9,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ne, ne. En tomavvorm ve dur ho. Te mevilask lo tomavvorm.",
+   "en": "No, no. There was a sleeve. I had hold of it. A blue sleeve.",
+   "parts": [
+    {
+     "v": "Ne, ne. En tomavvorm ve dur ho. Te mevilask lo tomavvorm.",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Mevilask. Tha.",
+   "en": "Blue. Yes.",
+   "parts": [
+    {
+     "v": "Mevilask. Tha.",
+     "pace": 0.8,
+     "gap": 1400
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Sa.",
+   "en": "Him.",
+   "parts": [
+    {
+     "v": "Sa.",
+     "pace": 0.8,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Sa.",
+   "en": "Him.",
+   "parts": [
+    {
+     "v": "Sa.",
+     "pace": 0.8,
+     "gap": 700
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ve' to ve nu trulk.",
+   "en": "I didn't pull you out.",
+   "parts": [
+    {
+     "v": "Ve' to ve nu trulk.",
+     "pace": 0.88,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Se, ve' to ve nu trulk. Sa ma dav ve trulk. Me en lekh. Rethast lekh ve krosh, ne?",
+   "en": "And I didn't pull you out. He pulled us both. With one hand. The other one was broken, wasn't it?",
+   "parts": [
+    {
+     "v": "Se, ve' to ve nu trulk.",
+     "pace": 0.9,
+     "gap": 400
+    },
+    {
+     "v": "Sa ma dav ve trulk. Me en lekh. Rethast lekh ve krosh, ne?",
+     "pace": 0.9,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ve krosh, tha. Se, la sul, la lasterk, sa ke hanth ve telik ka? Sa en hanth ve telik.",
+   "en": "It was, yes. And afterwards, on the bank, what was it he said? He said something.",
+   "parts": [
+    {
+     "v": "Ve krosh, tha. Se, la sul, la lasterk, sa ke hanth ve telik ka? Sa en hanth ve telik.",
+     "pace": 0.92,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Sa ve telik: ve' rinalisk ve lonnom.",
+   "en": "He said: I was hoping for fish.",
+   "parts": [
+    {
+     "v": "Sa ve telik: ve' rinalisk ve lonnom.",
+     "pace": 0.9,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Hu, hu, hu! Tha! Ve' rinalisk ve lonnom! Du' ha serivat davvekh thern na telik se, sa la kho nusketh ve dur.",
+   "en": "Ha, ha, ha! Yes! I was hoping for fish! Twenty years we've been telling that story, and he's never once been in it.",
+   "parts": [
+    {
+     "v": "Hu, hu, hu! Tha! Ve' rinalisk ve lonnom!",
+     "pace": 1.0,
+     "gap": 500
+    },
+    {
+     "v": "Du' ha serivat davvekh thern na telik se, sa la kho nusketh ve dur.",
+     "pace": 0.85,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Ne. Ve' vha to velit se, to vha ve' velit se, mu kar telik.",
+   "en": "No. I look at you, and you look at me, and nobody says it.",
+   "parts": [
+    {
+     "v": "Ne. Ve' vha to velit se, to vha ve' velit se, mu kar telik.",
+     "pace": 0.85,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Sho thern ka? Du' sa me ke nalk sho telik ka?",
+   "en": "And next year? How do we tell it?",
+   "parts": [
+    {
+     "v": "Sho thern ka? Du' sa me ke nalk sho telik ka?",
+     "pace": 0.9,
+     "gap": 1000
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Sho thern ve' to sho trulk. Me salathik.",
+   "en": "Next year I pull you out. By the hair.",
+   "parts": [
+    {
+     "v": "Sho thern ve' to sho trulk. Me salathik.",
+     "pace": 1.0,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Old man",
+   "voice": "buttery",
+   "v": "Ne! Sho thern ve' to sho trulk! Me tomavvorm!",
+   "en": "No! Next year I pull you out! By the sleeve!",
+   "parts": [
+    {
+     "v": "Ne! Sho thern ve' to sho trulk! Me tomavvorm!",
+     "pace": 1.1,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Old woman",
+   "voice": "glassy",
+   "v": "Mu tomavvorm! Ta mollan, loglanth!",
+   "en": "What sleeve! Drink up, baldy!",
+   "parts": [
+    {
+     "v": "Mu tomavvorm! Ta mollan, loglanth!",
+     "pace": 1.05,
+     "gap": 250
+    }
+   ]
+  }
+ ]
+}

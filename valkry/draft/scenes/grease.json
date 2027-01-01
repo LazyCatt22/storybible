@@ -1,0 +1,411 @@
+{
+ "id": "grease",
+ "title": "Grease on the table",
+ "setting": "Evening. A wife comes in and finds her husband's boots on the kitchen table, freshly greased.",
+ "place": "kitchen",
+ "partner": {
+  "name": "Husband",
+  "label": "the husband",
+  "voice": "buttery",
+  "brief": "A man of forty who has agreed to go back to the line for one more year and has not managed to tell his wife. There is a paper on the shelf; she has read it and calls it dust. He greased his boots on the table where the bread goes, which was a mistake. He has just found out that she has bought boots of her own. He is good at hinges and roofs and bad at beginning sentences. He will talk about the roof for as long as anyone lets him."
+ },
+ "lines": [
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "To da to doskork ve deglard.",
+   "en": "You've greased your boots.",
+   "parts": [
+    {
+     "v": "To da to doskork ve deglard.",
+     "pace": 0.95,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Sa ve te kaskenth.",
+   "en": "They were dry.",
+   "parts": [
+    {
+     "v": "Sa ve te kaskenth.",
+     "pace": 0.98,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Sa dav thern ve te kaskenth se, mu kar sa ve deglard.",
+   "en": "They've been dry for two years and nobody greased them.",
+   "parts": [
+    {
+     "v": "Sa dav thern ve te kaskenth se, mu kar sa ve deglard.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "So, ve' sa na grelth ve deglard. Ha hanth te metrulth ka?",
+   "en": "So I greased them today. Is that a crime?",
+   "parts": [
+    {
+     "v": "So, ve' sa na grelth ve deglard. Ha hanth te metrulth ka?",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "La dastond ka? La dastond! Hollurm la kho nollorm, hollurm!",
+   "en": "On the table? On the table! That's where the bread lies, the bread!",
+   "parts": [
+    {
+     "v": "La dastond ka? La dastond! Hollurm la kho nollorm, hollurm!",
+     "pace": 1.1,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Ve' dastond sho vullarm.",
+   "en": "I'll wash the table.",
+   "parts": [
+    {
+     "v": "Ve' dastond sho vullarm.",
+     "pace": 1.0,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Ta nu huddon! Ve' sa sho vullarm. To vaddon se, ve' vullarm. To vaddon se, ve' vullarm!",
+   "en": "Don't touch it! I'll wash it. You spill and I wash. You spill and I wash!",
+   "parts": [
+    {
+     "v": "Ta nu huddon! Ve' sa sho vullarm. To vaddon se, ve' vullarm. To vaddon se, ve' vullarm!",
+     "pace": 1.08,
+     "gap": 120
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Ve' mu hanth ve vaddon!",
+   "en": "I didn't spill anything!",
+   "parts": [
+    {
+     "v": "Ve' mu hanth ve vaddon!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Se, hudrond ka? To ve telik: la da domtunnorm mev. Domtunnorm na vad.",
+   "en": "And the roof? You said: before the rains. The rains are coming.",
+   "parts": [
+    {
+     "v": "Se, hudrond ka? To ve telik: la da domtunnorm mev. Domtunnorm na vad.",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Ve' sa sho tathrend. Ha dekhnoth.",
+   "en": "I'll mend it. This ten-night.",
+   "parts": [
+    {
+     "v": "Ve' sa sho tathrend. Ha dekhnoth.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Ha dekhnoth. Ne sho dekhnoth ka? Ne sho sho dekhnoth ka?",
+   "en": "This ten-night. Not the next one? Not the one after?",
+   "parts": [
+    {
+     "v": "Ha dekhnoth.",
+     "pace": 0.92,
+     "gap": 500
+    },
+    {
+     "v": "Ne sho dekhnoth ka? Ne sho sho dekhnoth ka?",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Ha dekhnoth.",
+   "en": "This ten-night.",
+   "parts": [
+    {
+     "v": "Ha dekhnoth.",
+     "pace": 0.85,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Se, teklerk. Se, dugronsh. Se, nogrelsh! Sa ma noth kirirast khe, to sa nu nallom. To sommul!",
+   "en": "And the fence. And the drain. And the hinge! It creaks all night, but you don't hear it. You sleep!",
+   "parts": [
+    {
+     "v": "Se, teklerk. Se, dugronsh. Se, nogrelsh! Sa ma noth kirirast khe, to sa nu nallom. To sommul!",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Ve' na nu sommul. Sav noth.",
+   "en": "I'm not sleeping. Not for six nights.",
+   "parts": [
+    {
+     "v": "Ve' na nu sommul. Sav noth.",
+     "pace": 0.92,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Ve' krev. Ve' khu to nollorm, ne?",
+   "en": "I know. I lie next to you, don't I?",
+   "parts": [
+    {
+     "v": "Ve' krev. Ve' khu to nollorm, ne?",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "So, ta telik! Ta telik, ta hakisk, ta nu thu hovvam!",
+   "en": "Then say it! Say it, shout it, stop waiting!",
+   "parts": [
+    {
+     "v": "So, ta telik! Ta telik, ta hakisk, ta nu thu hovvam!",
+     "pace": 1.12,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Ke hanth ka? Ve' hudrond na telik! Na grelth ve' hudrond na telik!",
+   "en": "Say what? I'm talking about the roof! Today I'm talking about the roof!",
+   "parts": [
+    {
+     "v": "Ke hanth ka? Ve' hudrond na telik! Na grelth ve' hudrond na telik!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "La lestond siritisk dur. To sa ve velit, ko.",
+   "en": "There's a paper on the shelf. I suppose you've seen it.",
+   "parts": [
+    {
+     "v": "La lestond siritisk dur. To sa ve velit, ko.",
+     "pace": 0.88,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "La lestond hidast dur. Ve' hidast ve velit.",
+   "en": "There's dust on the shelf. I saw dust.",
+   "parts": [
+    {
+     "v": "La lestond hidast dur. Ve' hidast ve velit.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Rasit en thern. Sa rasit...",
+   "en": "It's only a year. It's only...",
+   "parts": [
+    {
+     "v": "Rasit en thern. Sa rasit...",
+     "pace": 0.9,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Hidast, ve' telik!",
+   "en": "Dust, I said!",
+   "parts": [
+    {
+     "v": "Hidast, ve' telik!",
+     "pace": 1.1,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Hidast.",
+   "en": "Dust.",
+   "parts": [
+    {
+     "v": "Hidast.",
+     "pace": 0.85,
+     "gap": 1100
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Deglard thu dur ka?",
+   "en": "Is there any grease left?",
+   "parts": [
+    {
+     "v": "Deglard thu dur ka?",
+     "pace": 0.92,
+     "gap": 1300
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Ka?",
+   "en": "What?",
+   "parts": [
+    {
+     "v": "Ka?",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Deglard. To ma hanth ve kithet ka?",
+   "en": "Grease. Did you use all of it?",
+   "parts": [
+    {
+     "v": "Deglard. To ma hanth ve kithet ka?",
+     "pace": 0.98,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Ne. Kemis thu dur. Ke thar ka?",
+   "en": "No. There's half left. Why?",
+   "parts": [
+    {
+     "v": "Ne. Kemis thu dur. Ke thar ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "La da krend hoskalsh en tollon dur. Ta krelk.",
+   "en": "There's a bag behind the door. Open it.",
+   "parts": [
+    {
+     "v": "La da krend hoskalsh en tollon dur. Ta krelk.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Husband",
+   "voice": "buttery",
+   "v": "Doskork. Te hilis. Khe, ha doskork te gu gu mimit. Sa ve' sho nu nevesit.",
+   "en": "Boots. New ones. But these are far too small. They won't fit me.",
+   "parts": [
+    {
+     "v": "Doskork. Te hilis.",
+     "pace": 0.85,
+     "gap": 1500
+    },
+    {
+     "v": "Khe, ha doskork te gu gu mimit. Sa ve' sho nu nevesit.",
+     "pace": 0.95,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Wife",
+   "voice": "glassy",
+   "v": "Ne. Sa to sho nu nevesit. Te kesh sikat khe, ve' vor ve thavis. Ta deglard. Ne la dastond!",
+   "en": "No. They won't fit you. They were five coins, but I paid four. Grease them. Not on the table!",
+   "parts": [
+    {
+     "v": "Ne. Sa to sho nu nevesit.",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "Te kesh sikat khe, ve' vor ve thavis. Ta deglard.",
+     "pace": 1.0,
+     "gap": 1300
+    },
+    {
+     "v": "Ne la dastond!",
+     "pace": 1.05,
+     "gap": 500
+    }
+   ]
+  }
+ ]
+}

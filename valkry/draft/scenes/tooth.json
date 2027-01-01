@@ -1,0 +1,434 @@
+{
+ "id": "tooth",
+ "title": "On three",
+ "setting": "A field medic's room, mid-morning. A big soldier with a toothache has been brought in by his friend, who is enjoying it.",
+ "place": "sickroom",
+ "partner": {
+  "name": "Medic",
+  "label": "the medic",
+  "voice": "glassy",
+  "brief": "A line medic with steady hands and a dry manner. She says \"on three\" and always pulls on two. This morning she pulled a soldier's tooth, and it was a perfectly good tooth, and she has just asked him to sit down again. She answers questions about her experience with other questions. She is unbothered by blood, shouting or rank, and strict about salt. If a visitor mentions a toothache she will reach for the tongs."
+ },
+ "lines": [
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Ta nold. Gummal ta krelk.",
+   "en": "Sit down. Open your mouth.",
+   "parts": [
+    {
+     "v": "Ta nold. Gummal ta krelk.",
+     "pace": 0.95,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ve' ga vesh. Ve' te huvvan.",
+   "en": "I can stand. I'm fine.",
+   "parts": [
+    {
+     "v": "Ve' ga vesh. Ve' te huvvan.",
+     "pace": 0.98,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Comrade",
+   "voice": "airy",
+   "v": "Sa su nothskar nu te huvvan! Sa nu dovval se, nu sommul se, nu skar gakrolsh. Ma dekkar te novvalm!",
+   "en": "He hasn't been fine since dawn! He won't eat, and he won't sleep, and he won't stop swearing. The whole squad's had enough!",
+   "parts": [
+    {
+     "v": "Sa su nothskar nu te huvvan! Sa nu dovval se, nu sommul se, nu skar gakrolsh. Ma dekkar te novvalm!",
+     "pace": 1.05,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Tronth na ve drok. La krend sa ve drok. Me tesh kransh!",
+   "en": "The pain's gone. It went at the door. By three teeth, I swear it!",
+   "parts": [
+    {
+     "v": "Tronth na ve drok. La krend sa ve drok. Me tesh kransh!",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Ta nold.",
+   "en": "Sit down.",
+   "parts": [
+    {
+     "v": "Ta nold.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Comrade",
+   "voice": "airy",
+   "v": "Sa dav hirilast me dovaddal ve gath se, mu tond ve telik. Mu tond!",
+   "en": "He took two rounds in the shoulder and never said a word. Not a word!",
+   "parts": [
+    {
+     "v": "Sa dav hirilast me dovaddal ve gath se, mu tond ve telik. Mu tond!",
+     "pace": 1.02,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Hirilast te elathis. Hirilast nu telik: ta nold, gummal ta krelk!",
+   "en": "Rounds are different. A round doesn't say: sit down, open your mouth!",
+   "parts": [
+    {
+     "v": "Hirilast te elathis. Hirilast nu telik: ta nold, gummal ta krelk!",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Ke kransh ka? Me mithak ta lakist.",
+   "en": "Which tooth? Point with your finger.",
+   "parts": [
+    {
+     "v": "Ke kransh ka? Me mithak ta lakist.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ha hanth. Ne. Ha hanth, ko. Ma hanth! Ma kransh te tronth!",
+   "en": "This one. No. This one, I suppose. All of them! All my teeth hurt!",
+   "parts": [
+    {
+     "v": "Ha hanth.",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "Ne. Ha hanth, ko. Ma hanth! Ma kransh te tronth!",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Te radak.",
+   "en": "That'll do.",
+   "parts": [
+    {
+     "v": "Te radak.",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Kho hanth te ke hanth ka? Te daklelsh! Te ge... La dalktark ve' ha hanth ve velit!",
+   "en": "What's that? Those are tongs! Those are for... I've seen those in a workshop!",
+   "parts": [
+    {
+     "v": "Kho hanth te ke hanth ka? Te daklelsh! Te ge... La dalktark ve' ha hanth ve velit!",
+     "pace": 1.1,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Sa te sallulm.",
+   "en": "They're clean.",
+   "parts": [
+    {
+     "v": "Sa te sallulm.",
+     "pace": 0.95,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "To ke gu kransh ve trulk ka?",
+   "en": "How many teeth have you pulled?",
+   "parts": [
+    {
+     "v": "To ke gu kransh ve trulk ka?",
+     "pace": 0.98,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Ge kar ka, ge goskald ka?",
+   "en": "For people, or for animals?",
+   "parts": [
+    {
+     "v": "Ge kar ka, ge goskald ka?",
+     "pace": 0.9,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ge kar!",
+   "en": "For people!",
+   "parts": [
+    {
+     "v": "Ge kar!",
+     "pace": 1.12,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Ta nu medrurk.",
+   "en": "Don't worry.",
+   "parts": [
+    {
+     "v": "Ta nu medrurk.",
+     "pace": 0.9,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Comrade",
+   "voice": "airy",
+   "v": "Sa ve nu rekisk ho.",
+   "en": "I noticed she didn't answer.",
+   "parts": [
+    {
+     "v": "Sa ve nu rekisk ho.",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "To ve nu rekisk!",
+   "en": "You didn't answer!",
+   "parts": [
+    {
+     "v": "To ve nu rekisk!",
+     "pace": 1.1,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "La tesh ve' sho trulk. Khu ve' ta rinat.",
+   "en": "I'll pull on three. Count with me.",
+   "parts": [
+    {
+     "v": "La tesh ve' sho trulk. Khu ve' ta rinat.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "La tesh. Tha. Vha da ve' ommal ta telik: to ve te retist. Kransh ma noth me sarisk ta vullarm!",
+   "en": "On three. Yes. Tell my mother: you were right. Wash your teeth with salt every night!",
+   "parts": [
+    {
+     "v": "La tesh. Tha.",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "Vha da ve' ommal ta telik: to ve te retist. Kransh ma noth me sarisk ta vullarm!",
+     "pace": 1.0,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "En.",
+   "en": "One.",
+   "parts": [
+    {
+     "v": "En.",
+     "pace": 0.95,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "En. Ta hovvam! Ve' hisist nestalth, ve' en khem...",
+   "en": "One. Wait! I need to pee, I just need a...",
+   "parts": [
+    {
+     "v": "En. Ta hovvam! Ve' hisist nestalth, ve' en khem...",
+     "pace": 1.08,
+     "gap": 150
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Dav.",
+   "en": "Two.",
+   "parts": [
+    {
+     "v": "Dav.",
+     "pace": 1.0,
+     "gap": 100
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Va! Va, va, va! To ve telik: tesh! La tesh!",
+   "en": "Ow! Ow, ow, ow! You said three! On three!",
+   "parts": [
+    {
+     "v": "Va! Va, va, va!",
+     "pace": 1.15,
+     "gap": 200
+    },
+    {
+     "v": "To ve telik: tesh! La tesh!",
+     "pace": 1.1,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Ma kar vha ve' ha hanth telik.",
+   "en": "Everybody says that to me.",
+   "parts": [
+    {
+     "v": "Ma kar vha ve' ha hanth telik.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Nu te tronth. Eth, nu te tronth! Ta velit! Ta velit, ha hanth te da ve' kransh!",
+   "en": "It doesn't hurt. Oh, it doesn't hurt! Look! Look, that's my tooth!",
+   "parts": [
+    {
+     "v": "Nu te tronth.",
+     "pace": 0.92,
+     "gap": 900
+    },
+    {
+     "v": "Eth, nu te tronth! Ta velit! Ta velit, ha hanth te da ve' kransh!",
+     "pace": 1.05,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Comrade",
+   "voice": "airy",
+   "v": "Te huvvan lo kransh. Te gu huvvan. Mu honsh, mu kathrark...",
+   "en": "It's a good tooth. It's a very good tooth. No hole, no crack...",
+   "parts": [
+    {
+     "v": "Te huvvan lo kransh.",
+     "pace": 0.95,
+     "gap": 600
+    },
+    {
+     "v": "Te gu huvvan. Mu honsh, mu kathrark...",
+     "pace": 0.9,
+     "gap": 900
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Vha ve' ta thend. Ta nold.",
+   "en": "Give that to me. Sit down.",
+   "parts": [
+    {
+     "v": "Vha ve' ta thend.",
+     "pace": 0.85,
+     "gap": 1400
+    },
+    {
+     "v": "Ta nold.",
+     "pace": 0.85,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "Soldier",
+   "voice": "buttery",
+   "v": "Ke thar ka?",
+   "en": "Why?",
+   "parts": [
+    {
+     "v": "Ke thar ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Medic",
+   "voice": "glassy",
+   "v": "Gummal ta krelk.",
+   "en": "Open your mouth.",
+   "parts": [
+    {
+     "v": "Gummal ta krelk.",
+     "pace": 0.95,
+     "gap": 400
+    }
+   ]
+  }
+ ]
+}
