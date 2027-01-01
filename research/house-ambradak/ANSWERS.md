@@ -49,3 +49,7 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 17. **Why have they stayed so tall?** Left open.
 
 18. **How dark are they, as a people?** From warm brown to very dark. Tembren is among the darkest.
+
+19. **Who else has red hands?** Only people raised near the ice.
+
+20. **Who rules now?** Settled by 3: one man, the paralysed ruler, with his son-in-law in his place.
