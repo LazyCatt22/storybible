@@ -118,3 +118,23 @@ counted by name; whether the three peoples are the ones behind the recorded name
 - The app becomes one page: scenes, and a character who answers his English in Valkry. No words,
   lines, drill, rules or speak tabs. The old app and its information are in `valkry/archive/`.
 - He said go to the five word-building agents.
+
+## Where the build stands
+
+- Stage one is done and revised. Stage two is done: 1,620 new entries came in, 90 doubles were
+  dropped and 52 words one sound apart were reshaped. With the old stock the language has about 1,900.
+- `valkry/draft/words-merged.json` is the merged list, made by `valkry/draft/checker/merge.py`.
+  `valkry/draft/lexicon.json` is every word, made by `valkry/app/lexicon.py`.
+- The app is built by `valkry/app/build.py` from `template.html`, `scenes/`, `art/` and `partner.md`.
+- The tool ending is `-rel`, worn from `trelsh`. Home's two tools on `-lekh` were moved to it.
+- Still to do: stage three (proverbs and slang; twenty scenes), stage four (an outside check), then
+  the permanent GRAMMAR, DICTIONARY and CORPUS and the three lines in the bible.
+
+Going ahead unless he says otherwise: a word for *forgive* stays; kissing and flirting are spoken of
+lightly, love is not; no innocent word for singing or dancing; people swear lightly by the Quiet;
+*remember* is for the living and for lost keys, and the dead are carried; soldiers may grumble about a
+sergeant.
+
+Waiting on him: strong drink (`gathrelk` is held back); separate names for aunts and uncles on each
+side; named kinds of animal; what soldiers call people who do not serve; whether priests talk plainly
+away from a rite.

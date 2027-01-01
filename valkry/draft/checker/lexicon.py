@@ -45,7 +45,7 @@ def read_pos(p):
     if t & {'name'}: out.add('name')
     if t & {'foc', 'focus', 'adv', 'adverb', 'limiter'}: out.add('foc')
     if t & {'quant', 'quantifier', 'quantity', 'amount', 'det'}: out.add('amt')
-    if t & {'interj', 'interjection', 'cry', 'phrase', 'excl'}: out.add('interj')
+    if t & {'interj', 'interjection', 'cry', 'phrase', 'phr', 'excl'}: out.add('interj')
     return out
 
 NEWWORDS, ODD = {}, []
@@ -56,14 +56,15 @@ def add_file(path):
            [dict(v, form=k) for k, v in d.items() if isinstance(v, dict)]
     for r in rows:
         if not isinstance(r, dict): continue
-        f = r.get('form') or r.get('word') or r.get('w') or r.get('valkry')
+        f = r.get('v') or r.get('form') or r.get('word') or r.get('w') or r.get('valkry')
         pos = r.get('pos'); pos = '/'.join(pos) if isinstance(pos, list) else pos
         k = read_pos(pos)
         if not f or not k: ODD.append((os.path.basename(path), f, pos)); continue
         NEWWORDS[f] = os.path.basename(path)
         old = set(LEX[f][0].split('/')) if f in LEX else set()
-        LEX[f] = ('/'.join(sorted(k | old)), str(r.get('register', 'common')).lower())
-for p in sorted(glob.glob(os.path.join(DRAFT, 'words', '*.json'))): add_file(p)
+        LEX[f] = ('/'.join(sorted(k | old)), str(r.get('reg', r.get('register', 'common'))).lower())
+MERGED = os.path.join(DRAFT, 'words-merged.json')
+for p in ([MERGED] if os.path.exists(MERGED) else sorted(glob.glob(os.path.join(DRAFT, 'words', '*.json')))): add_file(p)
 
 dic = open(base.DICT, encoding='utf-8').read()
 ATTESTED = {m.group(1) for m in re.finditer(r'^\*\*(.+?)\*\* — (.*)$', dic, re.M) if 'Attested' in m.group(2)}

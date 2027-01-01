@@ -1,21 +1,239 @@
 {
  "id": "wall",
  "title": "On the wall",
- "setting": "Two soldiers, the last watch of the night.",
+ "setting": "Two soldiers on a night watch, and a gate that will not close.",
  "partner": {
   "name": "Soldier",
   "label": "the soldier",
   "voice": "buttery",
-  "brief": "A soldier."
+  "brief": "A line soldier, the man who could not get the gate shut, holding it with a rope while he waits for a maker. Dry, steady, exact about what he saw, funny when it is bad. He complains about the cold, the food and his boots like anyone. He will say plainly what happened and how many times, and he will not say he is frightened; he counts things instead. A stranger has come up the stairs, and he would rather talk than listen to the wind."
  },
  "lines": [
   {
-   "who": "Soldier",
-   "v": "Gu glersh.",
-   "en": "It's so cold.",
+   "who": "First soldier",
    "voice": "buttery",
-   "pace": 0.95,
-   "gap": 0
+   "v": "Ve' krend nu ga glonsh. Ve' sa me gu thrund ve glenth khe, sa ve nu gu vad se, ve thu skar.",
+   "en": "I can't get the gate shut. I've put my back into it, but it barely moved, and then it stuck again.",
+   "parts": [
+    {
+     "v": "Ve' krend nu ga glonsh.",
+     "pace": 1.0,
+     "gap": 0
+    },
+    {
+     "v": "Ve' sa me gu thrund ve glenth khe, sa ve nu gu vad se, ve thu skar.",
+     "pace": 1.02,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "airy",
+   "v": "Nuvvom na vad se, krend ha noth sterk glonsh. Ta hovvam. Ve' rivask sho dorn vad se, du' sho velit.",
+   "en": "Fog's coming in, and tonight's the night the gate won't shut. Wait. I'll bring a light, and we'll have a look.",
+   "parts": [
+    {
+     "v": "Nuvvom na vad se, krend ha noth sterk glonsh.",
+     "pace": 0.95,
+     "gap": 500
+    },
+    {
+     "v": "Ta hovvam.",
+     "pace": 0.9,
+     "gap": 350
+    },
+    {
+     "v": "Ve' rivask sho dorn vad se, du' sho velit.",
+     "pace": 0.97,
+     "gap": 200
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "La ha ta velit. Kland na ve do krosh khe, ve grelth ve sevh ho. Ve' sa ve glonsh go.",
+   "en": "Look, here. The iron's gone, but yesterday it held. I know, I'm the one who shut it.",
+   "parts": [
+    {
+     "v": "La ha ta velit.",
+     "pace": 0.95,
+     "gap": 1200
+    },
+    {
+     "v": "Kland na ve do krosh khe, ve grelth ve sevh ho.",
+     "pace": 0.95,
+     "gap": 350
+    },
+    {
+     "v": "Ve' sa ve glonsh go.",
+     "pace": 0.85,
+     "gap": 300
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "airy",
+   "v": "Kland te ullorm ko ne.",
+   "en": "Tired metal, I suppose.",
+   "parts": [
+    {
+     "v": "Kland te ullorm ko ne.",
+     "pace": 0.88,
+     "gap": 800
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Ullorm du selk nu dalk. Hanth sa su kho ve glenth se, sa ve te gu thrund ko.",
+   "en": "Tired doesn't leave marks. Something pushed it from out there, and it was strong, I'd say.",
+   "parts": [
+    {
+     "v": "Ullorm du selk nu dalk.",
+     "pace": 0.85,
+     "gap": 700
+    },
+    {
+     "v": "Hanth sa su kho ve glenth se,",
+     "pace": 0.88,
+     "gap": 600
+    },
+    {
+     "v": "sa ve te gu thrund ko.",
+     "pace": 0.8,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "airy",
+   "v": "To sa ve nallom ka?",
+   "en": "Did you hear it?",
+   "parts": [
+    {
+     "v": "To sa ve nallom ka?",
+     "pace": 0.82,
+     "gap": 1200
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Ve' hesisk ve nallom. Ve' vha ve' ve telik: sa te hesisk. Ve' sa tesh khem ve telik.",
+   "en": "I heard wind. I told myself it was wind. I told myself that three times.",
+   "parts": [
+    {
+     "v": "Ve' hesisk ve nallom.",
+     "pace": 0.85,
+     "gap": 1000
+    },
+    {
+     "v": "Ve' vha ve' ve telik: sa te hesisk.",
+     "pace": 0.84,
+     "gap": 500
+    },
+    {
+     "v": "Ve' sa tesh khem ve telik.",
+     "pace": 0.76,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "airy",
+   "v": "So, vha Korvuun ta rethak. Sa thu nu vad tho, du' krend me terisk sho sevh.",
+   "en": "Then send for a maker. Until he gets here, we'll hold the gate with rope.",
+   "parts": [
+    {
+     "v": "So, vha Korvuun ta rethak.",
+     "pace": 0.98,
+     "gap": 1300
+    },
+    {
+     "v": "Sa thu nu vad tho, du' krend me terisk sho sevh.",
+     "pace": 0.95,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Me terisk ka?",
+   "en": "With rope?",
+   "parts": [
+    {
+     "v": "Me terisk ka?",
+     "pace": 0.95,
+     "gap": 500
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "airy",
+   "v": "Me terisk khu to. To su terisk te gu thrund ne.",
+   "en": "With rope and you. You're stronger than rope, aren't you?",
+   "parts": [
+    {
+     "v": "Me terisk khu to.",
+     "pace": 0.95,
+     "gap": 400
+    },
+    {
+     "v": "To su terisk te gu thrund ne.",
+     "pace": 0.95,
+     "gap": 350
+    }
+   ]
+  },
+  {
+   "who": "First soldier",
+   "voice": "buttery",
+   "v": "Ha noth, tu. Ta drok se, ta nu gu gu hovvam.",
+   "en": "Tonight, a bit. Go, and don't take too long about it.",
+   "parts": [
+    {
+     "v": "Ha noth, tu.",
+     "pace": 0.85,
+     "gap": 700
+    },
+    {
+     "v": "Ta drok se, ta nu gu gu hovvam.",
+     "pace": 0.88,
+     "gap": 600
+    }
+   ]
+  },
+  {
+   "who": "Second soldier",
+   "voice": "airy",
+   "v": "Ve' la ha dur khe, ve' na ve drok. To hesisk nallom so... ta hakisk.",
+   "en": "I'm as good as back already. If you hear the wind... shout.",
+   "parts": [
+    {
+     "v": "Ve' la ha dur khe, ve' na ve drok.",
+     "pace": 1.05,
+     "gap": 600
+    },
+    {
+     "v": "To hesisk nallom so...",
+     "pace": 0.85,
+     "gap": 700
+    },
+    {
+     "v": "ta hakisk.",
+     "pace": 0.8,
+     "gap": 300
+    }
+   ]
   }
  ]
 }

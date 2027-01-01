@@ -36,10 +36,9 @@ for v,m in (('ga','can; do ga: be allowed; he ga: let; kha ga: might'),('thu','a
             ('khe','although, but; closes the clause being granted'),('de','in order to, so that; closes the aim, which comes first'),('se','and; closes a clause when more is coming'),
             ('va','a cry of pain'),('vhu','a cry of disgust'),('hu','laughter, said twice or more'),('lu','soothing, said twice or more')): add(v,'part.',m,'grammatical',src='grammar draft')
 bad=[]
-for f in sorted(glob.glob(os.path.join(R,'draft/words/*.json'))):
-    for e in json.load(io.open(f,encoding='utf-8')):
-        if e['v'] in lex: bad.append((os.path.basename(f),e['v']))
-        else: add(e['v'],e['pos'],e['m'],e.get('reg','common'),src=os.path.basename(f)[:-5],ex=e.get('ex',''),en=e.get('en',''),gl=e.get('gl',''),frm=e.get('from',''),note=e.get('note',''))
+for e in json.loads(rd('draft/words-merged.json')):
+    if e['v'] in lex: bad.append(e['v']); continue
+    add(e['v'],e['pos'],e['m'],e.get('reg','common'),src=e['file'],ex=e.get('ex',''),en=e.get('en',''),gl=e.get('gl',''),frm=e.get('from',''),note=e.get('note',''),more=e.get('more',[]))
 if __name__=='__main__':
     missing=[n for n,_ in new.values() if n not in lex]
     io.open(os.path.join(R,'draft/lexicon.json'),'w',encoding='utf-8').write(json.dumps(sorted(lex.values(),key=lambda e:e['v'].lower()),ensure_ascii=False,indent=0)+'\n')

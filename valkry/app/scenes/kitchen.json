@@ -1,173 +1,478 @@
 {
  "id": "kitchen",
  "title": "A kitchen, late",
- "setting": "A cold night. A mother at the stove. Her daughter comes in from the market. The grandmother is asleep.",
+ "setting": "A cold night. A mother is at the stove, and her daughter comes in from the market.",
  "partner": {
   "name": "Mother",
   "label": "the mother",
   "voice": "glassy",
-  "brief": "A mother in her fifties."
+  "brief": "A mother in her fifties. She runs her kitchen and everyone in it. Practical, quick, dry; she worries by feeding people. She never says she is afraid or that she loves someone: she asks if they have eaten, scolds them about the door, and changes the subject. Someone she does not know has come in out of the cold, and she has decided they look thin. Her son has just come home from the wall and is eating; her daughter is by the stove; her own mother is asleep, so she keeps things quiet."
  },
  "lines": [
   {
    "who": "Mother",
-   "v": "Sannul, sannul! Krend ta glonsh! Gu hesisk!",
-   "en": "Daughter! Shut the door! That wind!",
    "voice": "glassy",
-   "pace": 0.95,
-   "gap": 0
+   "v": "Sannul! Krend ta glonsh, krend ta glonsh! Hesisk vha ma vuddal na vad!",
+   "en": "Daughter! Shut the door, shut the door! The wind's getting into every room!",
+   "parts": [
+    {
+     "v": "Sannul! Krend ta glonsh, krend ta glonsh!",
+     "pace": 1.12,
+     "gap": 0
+    },
+    {
+     "v": "Hesisk vha ma vuddal na vad!",
+     "pace": 1.08,
+     "gap": 0
+    }
+   ]
   },
   {
    "who": "Daughter",
-   "v": "Va, va! Da ve' du lekh te gu glersh.",
-   "en": "Ow, ow! My hands are freezing.",
    "voice": "airy",
-   "pace": 0.95,
-   "gap": 500
+   "v": "Va! Da ve' du lekh te gu gu glersh se, ve' hollurm ve lotruld. Dav arinak!",
+   "en": "Ow! My hands are so cold that I dropped the bread. Twice!",
+   "parts": [
+    {
+     "v": "Va! Da ve' du lekh te gu gu glersh se, ve' hollurm ve lotruld.",
+     "pace": 1.05,
+     "gap": 450
+    },
+    {
+     "v": "Dav arinak!",
+     "pace": 0.95,
+     "gap": 350
+    }
+   ]
   },
   {
    "who": "Mother",
-   "v": "Me hullom. Namommal na sommul.",
-   "en": "Quietly. Your grandmother's asleep.",
    "voice": "glassy",
-   "pace": 0.95,
-   "gap": 700
+   "v": "Me hullom, me hullom. Da to namommal na sommul se, sa ma noth ve gugrorsh.",
+   "en": "Quietly, quietly. Your grandmother's asleep, and she was coughing all night.",
+   "parts": [
+    {
+     "v": "Me hullom, me hullom.",
+     "pace": 0.85,
+     "gap": 300
+    },
+    {
+     "v": "Da to namommal na sommul se, sa ma noth ve gugrorsh.",
+     "pace": 0.85,
+     "gap": 250
+    }
+   ]
   },
   {
    "who": "Mother",
-   "v": "La mavvul ta nold. To ke hanth ve gath ka?",
-   "en": "Sit by the stove. What did you get?",
    "voice": "glassy",
-   "pace": 0.95,
-   "gap": 500
+   "v": "La mavvul ta nold se, vha ve' da to du lekh ta thend.",
+   "en": "Sit by the stove, and give me your hands.",
+   "parts": [
+    {
+     "v": "La mavvul ta nold se,",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "vha ve' da to du lekh ta thend.",
+     "pace": 0.82,
+     "gap": 200
+    }
+   ]
   },
   {
    "who": "Daughter",
-   "v": "Ve' hollurm khu sarisk ve gath. Me dav sikat.",
-   "en": "I got bread and salt. For two coins.",
    "voice": "airy",
-   "pace": 0.95,
-   "gap": 500
+   "v": "Ommal. Ve' nu thu te tullam.",
+   "en": "Mother. I'm not a child any more.",
+   "parts": [
+    {
+     "v": "Ommal.",
+     "pace": 0.85,
+     "gap": 500
+    },
+    {
+     "v": "Ve' nu thu te tullam.",
+     "pace": 0.95,
+     "gap": 300
+    }
+   ]
   },
   {
    "who": "Mother",
-   "v": "Dav sikat ka? Gu gu! Salkar ve hakilik ka?",
-   "en": "Two coins? Too much! Did the seller laugh?",
    "voice": "glassy",
-   "pace": 0.95,
-   "gap": 350
+   "v": "Ko, ko. Ha hollurm te ke gu sikat ka?",
+   "en": "So you tell me. How much was this bread?",
+   "parts": [
+    {
+     "v": "Ko, ko.",
+     "pace": 0.95,
+     "gap": 350
+    },
+    {
+     "v": "Ha hollurm te ke gu sikat ka?",
+     "pace": 1.0,
+     "gap": 300
+    }
+   ]
   },
   {
    "who": "Daughter",
-   "v": "Hu, hu. Sa ve gu hakilik.",
-   "en": "Ha. He laughed a lot.",
    "voice": "airy",
-   "pace": 0.95,
-   "gap": 350
+   "v": "Tesh sikat. Ta nu telik. Ommal, ta nu telik. Ve' krev.",
+   "en": "Three coins. Don't say it. Mother, don't say it. I know.",
+   "parts": [
+    {
+     "v": "Tesh sikat.",
+     "pace": 0.9,
+     "gap": 500
+    },
+    {
+     "v": "Ta nu telik. Ommal, ta nu telik. Ve' krev.",
+     "pace": 1.08,
+     "gap": 350
+    }
+   ]
   },
   {
    "who": "Mother",
-   "v": "Tha, tha. Ta dovval mo.",
-   "en": "Yes, yes. Do eat something.",
    "voice": "glassy",
-   "pace": 0.95,
-   "gap": 500
+   "v": "Tesh sikat! To ve satrend tho, salkar ve hakilik ka?",
+   "en": "Three coins! When you walked away, did the seller laugh?",
+   "parts": [
+    {
+     "v": "Tesh sikat!",
+     "pace": 1.1,
+     "gap": 250
+    },
+    {
+     "v": "To ve satrend tho, salkar ve hakilik ka?",
+     "pace": 1.02,
+     "gap": 250
+    }
+   ]
   },
   {
    "who": "Daughter",
-   "v": "Ommal. Vor dovval la ha dur khe, du' te tesh.",
-   "en": "Mother. There are four meals here, but we are three.",
    "voice": "airy",
-   "pace": 0.85,
-   "gap": 1200
+   "v": "Hu, hu. Sa thu na hakilik ko.",
+   "en": "Ha! He's still laughing, I expect.",
+   "parts": [
+    {
+     "v": "Hu, hu.",
+     "pace": 1.0,
+     "gap": 300
+    },
+    {
+     "v": "Sa thu na hakilik ko.",
+     "pace": 0.95,
+     "gap": 200
+    }
+   ]
   },
   {
    "who": "Mother",
-   "v": "Ve' krev.",
-   "en": "I know.",
    "voice": "glassy",
-   "pace": 0.85,
-   "gap": 1100
+   "v": "Ta dovval, ta dovval. Luggorm sho te glersh.",
+   "en": "Eat, eat. The stew will go cold.",
+   "parts": [
+    {
+     "v": "Ta dovval, ta dovval.",
+     "pace": 0.95,
+     "gap": 400
+    },
+    {
+     "v": "Luggorm sho te glersh.",
+     "pace": 0.92,
+     "gap": 200
+    }
+   ]
   },
   {
    "who": "Daughter",
-   "v": "Da ve' sovvon la skalth na vesh. Sa na noth sho nu vad.",
-   "en": "My brother is standing watch on the wall. He won't come tonight.",
    "voice": "airy",
-   "pace": 0.85,
-   "gap": 700
+   "v": "Ommal... La dastond vor gommon dur khe, du' te tesh.",
+   "en": "Mother... There are four bowls on the table, but there are three of us.",
+   "parts": [
+    {
+     "v": "Ommal...",
+     "pace": 0.8,
+     "gap": 1400
+    },
+    {
+     "v": "La dastond vor gommon dur khe, du' te tesh.",
+     "pace": 0.85,
+     "gap": 700
+    }
+   ]
   },
   {
    "who": "Mother",
-   "v": "Sa vad so, sa sho te naggul.",
-   "en": "If he comes, he'll be hungry.",
    "voice": "glassy",
-   "pace": 0.85,
-   "gap": 900
+   "v": "Ve' krev. Ta dovval.",
+   "en": "I know. Eat.",
+   "parts": [
+    {
+     "v": "Ve' krev.",
+     "pace": 0.82,
+     "gap": 1300
+    },
+    {
+     "v": "Ta dovval.",
+     "pace": 0.9,
+     "gap": 900
+    }
+   ]
   },
   {
    "who": "Daughter",
-   "v": "To dreld ka?",
+   "voice": "airy",
+   "v": "Da ve' sovvon la skalth na vesh se, ma kar ve telik: sa ha dekhnoth sho nu vad. To enik ve nallom.",
+   "en": "My brother's standing on the wall, and everyone said he won't be home these ten nights. You heard it too.",
+   "parts": [
+    {
+     "v": "Da ve' sovvon la skalth na vesh se, ma kar ve telik: sa ha dekhnoth sho nu vad.",
+     "pace": 0.92,
+     "gap": 900
+    },
+    {
+     "v": "To enik ve nallom.",
+     "pace": 0.85,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Ve' ve nallom. Ve' ve nallom khe, sa vad so, sa sho te naggul. Sa sketh te naggul.",
+   "en": "I heard. I heard, but if he comes, he'll be hungry. He's always hungry.",
+   "parts": [
+    {
+     "v": "Ve' ve nallom.",
+     "pace": 0.85,
+     "gap": 900
+    },
+    {
+     "v": "Ve' ve nallom khe, sa vad so, sa sho te naggul.",
+     "pace": 0.85,
+     "gap": 500
+    },
+    {
+     "v": "Sa sketh te naggul.",
+     "pace": 0.8,
+     "gap": 400
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "Ma noth ka? To ha gommon ma noth lothrend ka?",
+   "en": "Every night? You put this bowl out every night?",
+   "parts": [
+    {
+     "v": "Ma noth ka?",
+     "pace": 0.9,
+     "gap": 800
+    },
+    {
+     "v": "To ha gommon ma noth lothrend ka?",
+     "pace": 0.9,
+     "gap": 350
+    }
+   ]
+  },
+  {
+   "who": "Mother",
+   "voice": "glassy",
+   "v": "Ne. Tha. Ve' sa lothrend se, nothskar vad tho, ve' sa vullarm.",
+   "en": "No. Yes. I put it out, and when dawn comes, I wash it.",
+   "parts": [
+    {
+     "v": "Ne.",
+     "pace": 0.95,
+     "gap": 700
+    },
+    {
+     "v": "Tha.",
+     "pace": 0.78,
+     "gap": 1100
+    },
+    {
+     "v": "Ve' sa lothrend se, nothskar vad tho,",
+     "pace": 0.84,
+     "gap": 500
+    },
+    {
+     "v": "ve' sa vullarm.",
+     "pace": 0.78,
+     "gap": 350
+    }
+   ]
+  },
+  {
+   "who": "Daughter",
+   "voice": "airy",
+   "v": "To na dreld ka?",
    "en": "Are you afraid?",
-   "voice": "airy",
-   "pace": 0.85,
-   "gap": 900
+   "parts": [
+    {
+     "v": "To na dreld ka?",
+     "pace": 0.82,
+     "gap": 1100
+    }
+   ]
   },
   {
    "who": "Mother",
-   "v": "Ne. Ve' hovvam.",
-   "en": "No. I'm waiting.",
    "voice": "glassy",
-   "pace": 0.85,
-   "gap": 1100
+   "v": "Ve' nu dreld. Ve' na hovvam. Sa te elathis.",
+   "en": "I'm not afraid. I'm waiting. It's different.",
+   "parts": [
+    {
+     "v": "Ve' nu dreld. Ve' na hovvam.",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "Sa te elathis.",
+     "pace": 0.8,
+     "gap": 500
+    }
+   ]
   },
   {
    "who": "Daughter",
-   "v": "So, ve' khu to sho hovvam.",
-   "en": "Then I'll wait with you.",
    "voice": "airy",
-   "pace": 0.85,
-   "gap": 800
+   "v": "So, ve' khu to sho hovvam. Nothskar vad tho, ve' sa sho vullarm.",
+   "en": "Then I'll wait with you. And when dawn comes, I'll be the one to wash it.",
+   "parts": [
+    {
+     "v": "So, ve' khu to sho hovvam.",
+     "pace": 0.86,
+     "gap": 900
+    },
+    {
+     "v": "Nothskar vad tho, ve' sa sho vullarm.",
+     "pace": 0.84,
+     "gap": 500
+    }
+   ]
   },
   {
    "who": "Mother",
-   "v": "Ka? To ve nallom ka?",
-   "en": "What was that? Did you hear it?",
    "voice": "glassy",
-   "pace": 0.95,
-   "gap": 1400
+   "v": "Ta hovvam. To ve nallom ka?",
+   "en": "Wait. Did you hear that?",
+   "parts": [
+    {
+     "v": "Ta hovvam.",
+     "pace": 1.1,
+     "gap": 1500
+    },
+    {
+     "v": "To ve nallom ka?",
+     "pace": 1.05,
+     "gap": 500
+    }
+   ]
   },
   {
    "who": "Daughter",
-   "v": "Sa te hesisk ko.",
-   "en": "It's the wind, I suppose.",
    "voice": "airy",
-   "pace": 0.95,
-   "gap": 450
+   "v": "Sa te hesisk, ommal. Sa silanak te hesisk.",
+   "en": "It's the wind, mother. It's always the wind.",
+   "parts": [
+    {
+     "v": "Sa te hesisk, ommal.",
+     "pace": 0.88,
+     "gap": 500
+    },
+    {
+     "v": "Sa silanak te hesisk.",
+     "pace": 0.82,
+     "gap": 300
+    }
+   ]
   },
   {
    "who": "Mother",
-   "v": "Ne. Krend na krelk.",
-   "en": "No. The door's opening.",
    "voice": "glassy",
-   "pace": 0.95,
-   "gap": 600
+   "v": "Ne. Hesisk nu tekrurk.",
+   "en": "No. The wind doesn't knock.",
+   "parts": [
+    {
+     "v": "Ne.",
+     "pace": 0.9,
+     "gap": 700
+    },
+    {
+     "v": "Hesisk nu tekrurk.",
+     "pace": 0.8,
+     "gap": 500
+    }
+   ]
   },
   {
    "who": "Son",
-   "v": "Ommal, ommal! Gu glersh! Dovval dur ka?",
-   "en": "Mother! It's so cold! Is there any food?",
    "voice": "buttery",
-   "pace": 0.95,
-   "gap": 700
+   "v": "Ommal, ommal! Krend ta krelk mo! Ve' tesh noth ve tralth se, ve' te gu glersh!",
+   "en": "Mother! Open the door! I've walked three nights, and I'm frozen!",
+   "parts": [
+    {
+     "v": "Ommal, ommal! Krend ta krelk mo!",
+     "pace": 1.05,
+     "gap": 1200
+    },
+    {
+     "v": "Ve' tesh noth ve tralth se, ve' te gu glersh!",
+     "pace": 1.0,
+     "gap": 250
+    }
+   ]
+  },
+  {
+   "who": "Son",
+   "voice": "buttery",
+   "v": "Dovval thu dur ka?",
+   "en": "Is there any food left?",
+   "parts": [
+    {
+     "v": "Dovval thu dur ka?",
+     "pace": 0.95,
+     "gap": 800
+    }
+   ]
   },
   {
    "who": "Mother",
-   "v": "Dur. Vor.",
-   "en": "There is. Four.",
    "voice": "glassy",
-   "pace": 0.85,
-   "gap": 1100
+   "v": "Dur. Da to gommon la dastond dur. Ta vad, ta nold... ne. Ne, ta nu telik. Ta dovval.",
+   "en": "There is. Your bowl's on the table. Come in, sit down... no. No, don't talk. Eat.",
+   "parts": [
+    {
+     "v": "Dur.",
+     "pace": 0.75,
+     "gap": 1100
+    },
+    {
+     "v": "Da to gommon la dastond dur.",
+     "pace": 0.8,
+     "gap": 700
+    },
+    {
+     "v": "Ta vad, ta nold... ne. Ne, ta nu telik.",
+     "pace": 0.9,
+     "gap": 500
+    },
+    {
+     "v": "Ta dovval.",
+     "pace": 0.75,
+     "gap": 600
+    }
+   ]
   }
  ]
 }

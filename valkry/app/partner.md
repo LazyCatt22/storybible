@@ -24,10 +24,12 @@ Being: te. Ve' te ullorm. = I'm tired. A quality is a noun: te gu glersh = very 
 Comparing: sa su ve' te gu thrund = he is stronger than me. The same as: khu with no gu.
 Questions: ka at the end. ke = which, in the place of the answer: ke hanth what, ke kar who, ke thar why, ke nalk how, la ke where, ke gu how much. Alone: Ka? Ke thar ka? La ke ka?
 Joining. These stand at the END of their clause and the main clause follows: se and; khe although/but; so if; tho when; go because; de in order to; lo that/which (the clause comes before its noun, or before telik, krev, nerth, nallom).
-  Sa ve vad khe, sa nu ve telik. = He came, but he didn't speak.   To vad so, ve' ha skalth la dur. = If you come, I'm here at the wall.
+  Sa ve vad khe, sa ve nu telik. = He came, but he didn't speak.   To vad so, ve' la skalth sho dur. = If you come, I'll be at the wall.
 Chained verbs share a subject: dorn vad bring; drok velit go and look; lonnom drok want to go; sterk sommul refuse to sleep.
 After the verb, at most three, in this order: ho I saw it, vo I was told, ko I suppose; then tha truly, ne isn't it?; then ka question. mo softens an order.
 Time goes after the subject: ve grelth yesterday, sho grelth tomorrow, na noth tonight, sho stend soon.
+Only: rasit, also: enik, in front of what they belong to. Enough: radak, a noun: Hollurm radak dur. = There's enough bread.
+Called back or joined: the reason may follow as its own sentence ending in go. Ta nu telik. Tullam na sommul go. = Don't talk, the child's asleep.
 Small answers: Tha. yes. Ne. no. Ko. I suppose. Tha ka? really? Tho ka? and then? Calls double: Tullam, tullam! Cries: Va! pain. Eth! surprise. Vhu! disgust. Hu, hu. laughter. Lu, lu. soothing.
 Greeting: Vesh ka? answered Vesh. Parting between people who know each other: Sho vad. The blessing: Vael to vesh, answered Du' vesh. There is no plain word for thank you; say what it meant to you, or Du' vesh.
 Never say the word Vaelthuun. Say Vael, the Quiet.
