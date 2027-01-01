@@ -710,6 +710,7 @@ var CAP = { tts:null, dict:null, sample:null, sampleResolved:false };
    minute. Until it answers, "there is no Claude voice" is not yet a fact, so every
    speech path waits on this before it is allowed to reach for the browser's voice. */
 var CAPS_SETTLED = false;
+var TTS_ANSWERED = false;   /* did use("tts") actually come back, either way */
 var capsWaiters = [];
 function capsReady(){
   if (CAPS_SETTLED) return Promise.resolve();
@@ -735,13 +736,13 @@ function bootCaps(){
       Promise.resolve(window.claude.use(p[0])).then(function(v){
         if (p[1] === "sample"){ CAP.sample = (typeof v === "function") ? v : null; CAP.sampleResolved = true; }
         else CAP[p[1]] = v || null;
-        if (p[0] === "tts") VOICE_LOG.resolved = v ? (typeof v.speak === "function" ? "namespace with speak()" : "namespace, but no speak()") : "null";
+        if (p[0] === "tts"){ TTS_ANSWERED = true; VOICE_LOG.resolved = v ? (typeof v.speak === "function" ? "namespace with speak()" : "namespace, but no speak()") : "null"; }
         capsSettled(); done();
-      }, function(e){ if (p[0] === "tts") VOICE_LOG.resolved = "rejected: " + ((e && e.message) || e); done(); });
-    } catch(e){ if (p[0] === "tts") VOICE_LOG.resolved = "threw: " + ((e && e.message) || e); done(); }
+      }, function(e){ if (p[0] === "tts"){ TTS_ANSWERED = true; VOICE_LOG.resolved = "rejected: " + ((e && e.message) || e); } done(); });
+    } catch(e){ if (p[0] === "tts"){ TTS_ANSWERED = true; VOICE_LOG.resolved = "threw: " + ((e && e.message) || e); } done(); }
   });
   /* a ceiling, so a view that is never going to answer still gets a voice */
-  setTimeout(markCapsSettled, 20000);
+  setTimeout(markCapsSettled, 60000);   /* the contract allows an answer to take this long */
 }
 function capsSettled(){
   try { probeSpeak(); } catch(e){}
@@ -783,12 +784,12 @@ function paintVoiceBar(){
   if (noRuntime){
     b.classList.add("bad");
     b.textContent = "No artifact runtime on this page, so there is no Claude voice here at all \u2014 what you hear is your device's own. Open it on claude.ai.";
-  } else if (!CAPS_SETTLED){
+  } else if (!TTS_ANSWERED){
     b.classList.add("wait");
-    b.textContent = "Asking for the Claude voice\u2026";
+    b.textContent = "Asking for the Claude voice\u2026 it can take up to a minute to answer. Press a word and it will wait for it rather than use the wrong voice.";
   } else if (!CAP.tts){
     b.classList.add("bad");
-    b.textContent = "The Claude voice was asked for and not given" + (VOICE_LOG.lastError ? " (" + VOICE_LOG.lastError + ")" : "") + ". You are hearing your device's own voice, which cannot say Valkry.";
+    b.textContent = "The Claude voice was asked for and not given" + (VOICE_LOG.lastError ? " (" + VOICE_LOG.lastError + ")" : "") + ". You are hearing your device's own voice, which cannot say Valkry. This view is not serving it \u2014 try a desktop browser.";
   } else {
     b.classList.add("good");
     b.textContent = "Claude voice ready" + (VOICE_LOG.speaks ? " \u2014 last spoken by " + VOICE_LOG.lastSpeaker : "") + ".";
@@ -976,7 +977,7 @@ function voiceText(id, respell, valkry){
 function speakClaude(respell, btn, valkry){
   /* Not settled yet means not answered yet, which is not the same as no voice.
      Hold the press rather than spend it on the browser's voice. */
-  if (!CAPS_SETTLED){
+  if (!TTS_ANSWERED && !CAPS_SETTLED){
     noteUnder(btn, "Finding the voice\u2026");
     capsReady().then(function(){ clearNoteUnder(btn); speakClaude(respell, btn, valkry); });
     return;
