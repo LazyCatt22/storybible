@@ -187,11 +187,11 @@
   {
    "who": "Midwife",
    "voice": "glassy",
-   "v": "To la huvvarm dur. Thu. Ta glenth! Stulth na velit! Salathik dur!",
+   "v": "To la huvvarm dur. Thu. Ta glenth! Ve' stulth na velit! Salathik dur!",
    "en": "You are at home. Again. Push! I see a head! There's hair!",
    "parts": [
     {
-     "v": "To la huvvarm dur. Thu. Ta glenth! Stulth na velit! Salathik dur!",
+     "v": "To la huvvarm dur. Thu. Ta glenth! Ve' stulth na velit! Salathik dur!",
      "pace": 0.95,
      "gap": 300
     }

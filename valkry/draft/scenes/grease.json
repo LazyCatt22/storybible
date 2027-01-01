@@ -91,11 +91,11 @@
   {
    "who": "Wife",
    "voice": "glassy",
-   "v": "Ta nu huddon! Ve' sa sho vullarm. To vaddon se, ve' vullarm. To vaddon se, ve' vullarm!",
+   "v": "Ta nu huddon! Ve' sa sho vullarm. To salumman se, ve' vullarm. To salumman se, ve' vullarm!",
    "en": "Don't touch it! I'll wash it. You spill and I wash. You spill and I wash!",
    "parts": [
     {
-     "v": "Ta nu huddon! Ve' sa sho vullarm. To vaddon se, ve' vullarm. To vaddon se, ve' vullarm!",
+     "v": "Ta nu huddon! Ve' sa sho vullarm. To salumman se, ve' vullarm. To salumman se, ve' vullarm!",
      "pace": 1.08,
      "gap": 120
     }
@@ -104,11 +104,11 @@
   {
    "who": "Husband",
    "voice": "buttery",
-   "v": "Ve' mu hanth ve vaddon!",
+   "v": "Ve' mu hanth ve salumman!",
    "en": "I didn't spill anything!",
    "parts": [
     {
-     "v": "Ve' mu hanth ve vaddon!",
+     "v": "Ve' mu hanth ve salumman!",
      "pace": 1.05,
      "gap": 200
     }

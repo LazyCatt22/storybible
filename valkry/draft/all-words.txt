@@ -4,6 +4,8 @@
 -kar | suf. | the one who; and, of a machine, the thing that does it.
 -khar | suf. | a body of people.
 -n | suf. | a state. Dead; do not build with it.
+-rel | suffix | the tool for it: skelsh cut, skelshrel a knife
+-tark | suffix | the ground where it goes on: kelist trade, kelistark a market
 -thar | suf. | a seat; a holding.
 -thuun | suf. | an office; lordship.
 -uun | suf. | an office. The older form of -thuun.
@@ -31,7 +33,7 @@ dakh | v. | to kill in combat; to put an enemy down.
 daklard | n. | an alarm, the clang that wakes people
 daklelsh | n. | tongs, pliers
 dakrulk | n. | a hammer
-dalk | v. | to make; to build; to fashion.
+dalk | v. | to make, to build; and, of an act, to do
 dalktark | n. | a workshop
 dallalm | n. | flat, level; a plain
 dangath | v. | to fall in love
@@ -199,7 +201,7 @@ dumtark | n. | a jetty; the place a boat ties up
 dund | n. | big; size
 dunnam | v., n. | to toddle; to walk as a small child does; a first step
 dunuggan | n. | a nappy, a baby's cloth
-dur | v. | there is; to stand in the world. Negated with nu: Gond nu dalth. — there is nothing.
+dur | v. | there is; to stand in the world. Negated with nu: Hanth nu dur. — there is nothing.
 duskerd | n. | laziness; lazy
 duskonth | n. | weight; heavy
 duthoddal | n. | dough
@@ -261,6 +263,7 @@ gathtullam | n. | a child taken in and raised as one's own
 gathvhen | n. | an absorbed world.
 gavvom | n. | son.
 ge | part. | for; on behalf of.
+glard | v., n. | to freeze; frozen
 glelk | n. | a pan, flat, for frying
 glenth | v. | to push.
 glenth thunsh | v. | to push over
@@ -406,7 +409,7 @@ hegrensh | v. | to scratch an itch; to claw at
 hegrurk | v. | to bear it, to grit one's teeth and last
 hekh | v. | to lose — a man, a world, an argument.
 hekik | n. | a latch, a bolt on a door
-hekrend | v., n. | to win, to get the better of
+hekrend | v., n. | to win a game, a bet or an argument; to get the better of someone. Never said of a war
 hekrork | n. | a cog, a gear wheel
 hemilast | n. | age, how old; an age of time
 herk | n. | an edge, a rim; where a thing stops
@@ -452,6 +455,7 @@ hisat | n. | a valve
 hisirik | n. | grass
 hisist | v., n. | to pee; pee
 hithekisk | v., n. | to giggle; a giggle
+hivisk | v., n. | to blow, of wind or a breath; a puff
 ho | part. | seen. It came in through the body.
 hoddorm | n. | a herd animal; any beast kept in a herd for what it gives
 hoddul | v. | to serve food, to ladle it out
@@ -562,7 +566,6 @@ kastuld | v., n. | to stack, to pile up. As a noun, a pile
 kastunnorm | n. | the dry season
 kathrark | n., v. | a crack; to crack
 kathrorsh | v., n. | to tear, to rip. As a noun, a tear in cloth
-kathuvvan | v., n. | to make up after a quarrel; a making up
 katirit | n. | stairs; a stair
 katrunsh | n. | gravel; broken stone underfoot
 kavist | n. | a wing
@@ -593,7 +596,6 @@ kesh | num. | five.
 kesirisk | n., v. | to sharpen
 keskorsh | v., n. | to bite. As a noun, a bite, and the mark it leaves
 ketenis | n., v. | a comb; to comb
-kethikist | v., n. | to hiccup. As a noun, the hiccups
 kethinak | n., v. | to save up, a coin at a time; savings
 ketik | n., v. | a sting; to sting
 ketikisk | v., n. | to stammer, to trip over one's words; a stammer
@@ -613,8 +615,8 @@ khem | n. | a moment
 khemhollal | n. | a breather, a moment's rest
 khemrulth | n. | a temper that flares and is gone
 kherth | n., v. | to pronounce; to give the word. As a noun, an order given, a ruling.
-kho | part. | that; out there; beyond the line; not ours.
-khu | part. | alongside; in company with. Of a person, never of a thing.
+kho | part. | that; out there. Plain of things and places. Of a person, or of a world under the banner, an insult.
+khu | part. | beside, together with; of people and of things. Between two nouns, and. With te and no gu, the same as.
 kilik | v. | to crack up, to laugh when one should not
 kilivis | n. | small change; loose coins
 kimask | v., n. | to believe; belief
@@ -751,7 +753,6 @@ lasisk | v. | to poke
 laskord | v. | to peel off, to strip away a skin or a layer
 lasterk | n. | a shore; the land's side of the water
 lastonsh | n. | the shin
-lasummom | v. | to miss somebody, to feel the lack of them
 lasuvvon | n. | beauty; beautiful
 lathik | n., v. | taste; to taste
 latrald | n. | a side
@@ -783,6 +784,7 @@ lenesisk | v. | to run out, to be used up
 lenimit | v., n. | to ask for something; a request
 lerist | v., n. | to understand; understanding
 lesenik | n. | a spare part; the extra one kept by
+lesik | v. | to leave a thing or a place behind; to let go of it
 leskunth | n. | seriousness; serious, in earnest
 lestond | n. | a shelf
 lestorsh | v. | to cross, to get to the other side of
@@ -871,7 +873,6 @@ lumuggon | v., n. | to drool, to dribble; drool
 lunavvorm | n. | a scarf or shawl, for the neck and shoulders
 lunkeliskar | n. | a smuggler
 lunkelist | n., v. | to smuggle; smuggling
-lunnulm | v. | to rock a child
 lunsikat | n. | a bribe
 lunth | v. | to hide; to conceal.
 lunthtark | n. | a hiding place
@@ -1049,8 +1050,8 @@ naldovval | n. | food packed for a journey
 nalherk | n. | the roadside
 nalk | n. | a road; a path.
 nalkalisk | n. | a travel permit, a pass
-nalkdoval | n. | food for the road; what is wrapped up for a journey
 nalkskar | n. | a dead end
+nallarm | n. | a woman
 nallom | v. | to hear; to listen.
 nallom sterk | v. | to pretend not to hear
 nalselk | n. | a signpost
@@ -1429,9 +1430,9 @@ skernkhar | n. | a ship's company; the crew as kin.
 skerntark | n. | a landing ground for ships
 skerthunsh | n., v. | a crash; to crash, of a ship
 skervad | n., v. | to land, of a ship; a landing
-sketh | n. | always; without end. Emphatic only — the habitual is already the unmarked clause.
+sketh | n. | always, for ever; the strong word, where silanak is every time
 skond | n. | meat
-skork | n. | a lock, a bolt on a door
+skork | n. | a lock, or a bolt that locks
 skov | n. | a blade.
 skurth | n. | a weapon.
 skurthtark | n. | an armoury, a weapon store
@@ -1481,11 +1482,10 @@ stanth | n. | a nut; the kernel inside a shell
 stard | n., v. | a nail; to nail
 stend | n. | a watch; a turn of duty; a shift.
 stendenithist | n. | a duty roster
-stendgath | n., v. | to relieve someone on watch; the handover
 stendkar | n. | a sentry, whoever has the watch
 stendovval | n. | a ration, a field meal
 stendtark | n. | a sentry post
-sterk | v. | to refuse; to deny. Nek. is the flat refusal a man gives an order he will not carry.
+sterk | v. | to refuse; to deny. Sterk. is the flat refusal a man gives an order he will not carry.
 stordosk | n. | downstream; the lower river
 storgummal | n. | a river mouth
 storkalsh | n. | upstream; the upper river
@@ -1503,6 +1503,7 @@ stultronth | n. | a headache
 stunalk | n. | a shortcut
 stunsh | n. | short; shortness, of length and not of time
 su | part. | from; out of; since.
+su- | prefix | takes an act back: glonsh shut, suglonsh unfasten
 sudamman | v. | to stir
 suddarm | n. | wet; wetness
 sudedralth | v. | to clear somebody of blame
@@ -1549,7 +1550,7 @@ susommul dral | v. | to get up in the morning
 sutanist | v. | to take down a thing that was hanging
 sutavilat | v. | to take back an invitation
 sutoddan | v. | to unfold, to spread out
-sutogrorsh | v. | to make up after a quarrel
+sutogrorsh | v., n. | to make up after a quarrel
 sutonavvul | v. | to uncover, to take the lid off
 sutukrorsh | v. | to untwist, to get the tangles out
 sutuvval | v. | to undress
@@ -1605,7 +1606,6 @@ tavaggun | n. | thirst; thirsty
 tavilat | v., n. | to invite. As a noun, an invitation
 tavinik | n. | a spring, a coil
 tavollal | n. | good sense
-tavvun | v., n. | to invite, to make welcome; a welcome
 te | part. | is — stands as. The spoken copula.
 tegrark | n. | the elbow
 tegrolsh | v., n. | to scold; a scolding
@@ -1648,6 +1648,7 @@ thaddun | n. | father.
 thadit | n., v. | to owe; a debt
 thalarsh | n. | a shoe
 thalasisk | v. | to dry
+thalisis | v., n. | to flow; a flow
 thalk | n. | the foot.
 thalklurd | n. | a small thing that will not stop hurting; a niggle
 thallal | n. | patience; patient
@@ -1716,7 +1717,6 @@ thush | v. | to forget; to let go of a name.
 thuvvol | n. | sap, resin
 tidist | n. | a button
 tikidit | n. | a clock
-tikirisk | n., v. | hurry; to hurry
 tikisk | n., v. | excitement; to be too excited to keep still
 tikivik | v., n. | to tickle
 tilanis | v., n. | to drip, to leak; a drip, a leak
@@ -1755,6 +1755,7 @@ tivastvhen | n. | a world under the banner.
 tivathet | v., n. | to swap. As a noun, a swap
 to | pron. | you.
 toddan | v., n. | to fold. As a noun, a fold, a crease
+toddurm | n. | a man, a grown man
 todrend | v. | to grow, to get bigger or taller
 toggam | v., n. | to help. As a noun, help
 togrenth | n. | brown
@@ -1800,7 +1801,7 @@ trulk | v. | to pull.
 trulk krelk | v. | to pull open
 trulkrel | n. | a winch
 trulterisk | n. | a tow line
-tu | part. | few; not enough of them.
+tu | part. | few; a little.
 tuddun | v., n. | to faint
 tugaddol | n., v. | a patch; to patch
 tuggal | n. | sticky; stickiness
@@ -1835,7 +1836,6 @@ ummul | n. | the sea; a sea
 unnan | n. | shelter; anything to get under or behind
 va | part. | a cry of pain
 vad | v. | to come.
-vaddon | v., n. | to spill. As a noun, a mess on the floor
 vadisk | v. | to move, to shift
 vadthrund | n. | reinforcements
 vael | n. | the Quiet; sacred silence; the state the Choir cannot enter. Also the lay clipping of Vaelthuun.

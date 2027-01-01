@@ -125,7 +125,7 @@
   {
    "who": "First soldier",
    "voice": "buttery",
-   "v": "Ve' hesisk ve nallom. Ve' vha ve' ve telik: sa te hesisk. Ve' sa tesh khem ve telik.",
+   "v": "Ve' hesisk ve nallom. Ve' vha ve' ve telik: sa te hesisk. Ve' sa tesh arinak ve telik.",
    "en": "I heard wind. I told myself it was wind. I told myself that three times.",
    "parts": [
     {
@@ -139,7 +139,7 @@
      "gap": 500
     },
     {
-     "v": "Ve' sa tesh khem ve telik.",
+     "v": "Ve' sa tesh arinak ve telik.",
      "pace": 0.76,
      "gap": 600
     }

@@ -78,11 +78,11 @@
   {
    "who": "Old woman",
    "voice": "glassy",
-   "v": "Se, da skern katirit ve' ve velit ho. Gu katirit. Ne.",
+   "v": "Se, ve' da skern katirit ve velit ho. Gu katirit. Ne.",
    "en": "And I've seen the stairs on those ships. Lots of stairs. No.",
    "parts": [
     {
-     "v": "Se, da skern katirit ve' ve velit ho. Gu katirit. Ne.",
+     "v": "Se, ve' da skern katirit ve velit ho. Gu katirit. Ne.",
      "pace": 0.92,
      "gap": 300
     }

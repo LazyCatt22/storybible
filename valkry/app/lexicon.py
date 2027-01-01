@@ -35,6 +35,10 @@ for v,m in (('dekken','eleven'),('deddav','twelve'),('dettesh','thirteen'),('dav
 for v,m in (('ga','can; do ga: be allowed; he ga: let; kha ga: might'),('thu','again; still'),('le','the other one: he, she, it, when sa is somebody else'),
             ('khe','although, but; closes the clause being granted'),('de','in order to, so that; closes the aim, which comes first'),('se','and; closes a clause when more is coming'),
             ('vhe','or; stands between two nouns, or closes the first of two clauses'),('va','a cry of pain'),('vhu','a cry of disgust'),('hu','laughter, said twice or more'),('lu','soothing, said twice or more')): add(v,'part.',m,'grammatical',src='grammar draft')
+# definitions the grammar has overtaken; DICTIONARY.md takes these when the draft becomes permanent
+for v,m in json.loads('{"dur": "there is; to stand in the world. Negated with `nu`: `Hanth nu dur.` — there is nothing.", "sterk": "to refuse; to deny. `Sterk.` is the flat refusal a man gives an order he will not carry.", "khu": "beside, together with; of people and of things. Between two nouns, and. With `te` and no `gu`, the same as.", "kho": "that; out there. Plain of things and places. Of a person, or of a world under the banner, an insult.", "tu": "few; a little.", "sketh": "always, for ever; the strong word, where `silanak` is every time", "dalk": "to make, to build; and, of an act, to do"}').items(): lex[v]['m']=m
+for v,m in (('-rel','the tool for it: `skelsh` cut, `skelshrel` a knife'),('-tark','the ground where it goes on: `kelist` trade, `kelistark` a market')): add(v,'suffix',m,src='grammar draft')
+add('su-','prefix','takes an act back: `glonsh` shut, `suglonsh` unfasten',src='grammar draft')
 bad=[]
 for e in json.loads(rd('draft/words-merged.json'))+json.loads(rd('draft/words-extra.json')):
     if e['v'] in lex: bad.append(e['v']); continue

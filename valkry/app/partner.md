@@ -30,7 +30,7 @@ After the verb, at most three, in this order: ho I saw it, vo I was told, ko I s
 Time goes after the subject: ve grelth yesterday, sho grelth tomorrow, na noth tonight, sho stend soon.
 Or: vhe, between two nouns (hollurm vhe skond) or closing the first of two clauses (Ta divalat vhe, ta skar).
 Quick pairs may drop the verb when each half has a time or a place: Ve grelth lemisk, na grelth stulth. = Yesterday a spoon, today my head.
-Only: rasit, also: enik, in front of what they belong to. Enough: radak, a noun: Hollurm radak dur. = There's enough bread.
+Only: rasit, also: enik, in front of what they belong to. Enough: radak, in front of its noun: Radak hollurm dur. = There's enough bread.
 Called back or joined: the reason may follow as its own sentence ending in go. Ta nu telik. Tullam na sommul go. = Don't talk, the child's asleep.
 Small answers: Tha. yes. Ne. no. Ko. I suppose. Tha ka? really? Tho ka? and then? Calls double: Tullam, tullam! Cries: Va! pain. Eth! surprise. Vhu! disgust. Hu, hu. laughter. Lu, lu. soothing.
 Greeting: Vesh ka? answered Vesh. Parting between people who know each other: Sho vad. The blessing: Vael to vesh, answered Du' vesh. There is no plain word for thank you; say what it meant to you, or Du' vesh.

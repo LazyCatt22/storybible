@@ -490,8 +490,8 @@
 "file": "3-verbs",
 "more": [
 {
-"ex": "Sa la da ve' doskork ve goskulsh se, ve' ve velit se, ve' te naggul, sa ve telik!",
-"gl": "she at of me boot PAST vomit AND I PAST see AND I COP hunger she PAST say",
+"ex": "Sa la da ve' doskork ve goskulsh se, sa ve' ve velit se, ve' te naggul, sa ve telik!",
+"gl": "she at of me boot PAST vomit AND she me PAST look AND I COP hunger she PAST say",
 "en": "She was sick in my boot, and looked up at me, and said, I'm hungry!"
 }
 ]
@@ -551,7 +551,7 @@
 {
 "v": "hekrend",
 "pos": "v., n.",
-"m": "to win, to get the better of",
+"m": "to win a game, a bet or an argument; to get the better of someone. Never said of a war",
 "layer": "First",
 "reg": "common",
 "from": "",
@@ -752,8 +752,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Du sa ge en klurd galth dekh thern na togrorsh, dekh thern!",
-"gl": "PL they for one stone field ten year NOW quarrel ten year",
+"ex": "Du sa ge da klurd en galth dekh thern na togrorsh, dekh thern!",
+"gl": "PL they for of stone one field ten year NOW quarrel ten year",
 "en": "They've been quarrelling over one stony field for ten years. Ten years!",
 "file": "3-verbs",
 "more": [
@@ -874,7 +874,14 @@
 "ex": "Ke kar ve' sho kastend ka? Nothskar na vad se, ve' mu kar velit.",
 "gl": "which one me FUT relieve Q dawn NOW come AND I none one see",
 "en": "Who's relieving me? Dawn's coming, and I don't see anybody.",
-"file": "3-verbs"
+"file": "3-verbs",
+"more": [
+{
+"ex": "To ve' la nothskar kastend ka? Ve' la da ve' thalk na sommul.",
+"gl": "you I at dawn relieve Q I at of I foot NOW sleep",
+"en": "Are you relieving me at dawn? I'm asleep on my feet."
+}
+]
 },
 {
 "v": "kaskalth",
@@ -1251,7 +1258,7 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Namommal ta hunovval. Sa to lasummom khe, sa nusketh sho telik.",
+"ex": "Namommal ta hunovval. Sa to honnurm khe, sa nusketh sho telik.",
 "gl": "grandmother ORDER visit she you miss BUT she never FUT speak",
 "en": "Visit your grandmother. She misses you, but she'll never say so.",
 "file": "3-verbs",
@@ -1355,8 +1362,8 @@
 "file": "3-verbs",
 "more": [
 {
-"ex": "Halimisk du' sho toddan. Vha ve' ta vad, ta drok, ta vad. Te norrvor ne, te hunnaldalk!",
-"gl": "sheet we FUT fold to me ORDER come ORDER go ORDER come COP nonsense no COP housework",
+"ex": "Du' halimisk sho toddan. Vha ve' ta vad, ta drok, ta vad. Te norrvor ne, te hunnaldalk!",
+"gl": "we sheet FUT fold to me ORDER come ORDER go ORDER come COP nonsense no COP housework",
 "en": "We'll fold the sheet. Come to me, go back, come. It isn't nonsense, it's housework!"
 }
 ]
@@ -1401,19 +1408,6 @@
 "file": "3-verbs"
 },
 {
-"v": "lunnulm",
-"pos": "v.",
-"m": "to rock a child",
-"layer": "Second",
-"reg": "common",
-"from": "",
-"note": "",
-"ex": "Ve' lamullan ma noth ve lunnulm se, na grelth ve' sa nu lunnulm so, ve' nu ga sommul.",
-"gl": "I cradle all night PAST rock AND NOW day I it NEG rock IF I NEG CAN sleep",
-"en": "I've rocked that cradle every night, and now if I'm not rocking it I can't sleep.",
-"file": "3-verbs"
-},
-{
 "v": "thonnalm",
 "pos": "v., n.",
 "m": "to bandage, to bind up a wound. As a noun, a bandage",
@@ -1427,8 +1421,8 @@
 "file": "3-verbs",
 "more": [
 {
-"ex": "Ha thonnalm te da ve' tesemisk. Sallulm lavvam nu ve dur go, ve' sa ve skelsh.",
-"gl": "this bandage COP of me shirt clean cloth NEG PAST there.is BECAUSE I it PAST cut",
+"ex": "Ha thonnalm te da ve' tesemisk. Te sallulm lo lavvam ve nu dur go, ve' sa ve skelsh.",
+"gl": "this bandage COP of me shirt COP clean THAT cloth PAST NEG there.is BECAUSE I it PAST cut",
 "en": "This bandage is my shirt. There wasn't any clean cloth, so I cut it up."
 }
 ]
@@ -1483,19 +1477,6 @@
 "ex": "Ma lavvam la storsh ve thunsh se, na ve huvollurm. Ma tha!",
 "gl": "all cloth at river PAST fall AND NOW PAST soak all yes",
 "en": "All the washing fell in the river, and now it's soaked. All of it!",
-"file": "3-verbs"
-},
-{
-"v": "vaddon",
-"pos": "v., n.",
-"m": "to spill. As a noun, a mess on the floor",
-"layer": "Second",
-"reg": "common",
-"from": "",
-"note": "",
-"ex": "Sarisk ve do vaddon ka? Ne, ne. Ke kar sa ve vaddon ka?",
-"gl": "salt PAST UNDERGO spill Q no no which one it PAST spill Q",
-"en": "The salt got spilled? No, no. Who spilled it?",
 "file": "3-verbs"
 },
 {
@@ -1568,19 +1549,6 @@
 "ex": "Sa la krend sketh lovollorm se, mu hanth telik, la sul drok.",
 "gl": "he at door always linger AND none thing speak at after go",
 "en": "He always lingers at the door, says nothing, and then goes.",
-"file": "3-verbs"
-},
-{
-"v": "lasummom",
-"pos": "v.",
-"m": "to miss somebody, to feel the lack of them",
-"layer": "Second",
-"reg": "common",
-"from": "",
-"note": "",
-"ex": "Ve' to ve lasummom. Ma grelth, ma noth. Da to lovollorm ve lasummom.",
-"gl": "I you PAST miss all day all night of you dawdling PAST miss",
-"en": "I missed you. Every day, every night. I even missed your dawdling.",
 "file": "3-verbs"
 },
 {
@@ -1734,8 +1702,8 @@
 "file": "3-verbs",
 "more": [
 {
-"ex": "Sa nu ve tuddun, da sa moln ve tuddun! Sa monnam ve sevh se, sa la huntark ve dur.",
-"gl": "he NEG PAST faint of him spouse PAST faint he baby PAST hold AND he at floor PAST there.is",
+"ex": "Sa ve nu tuddun, da sa moln ve tuddun! Sa monnam ve sevh se, sa la huntark ve dur.",
+"gl": "he PAST NEG faint of him spouse PAST faint he baby PAST hold AND he at floor PAST there.is",
 "en": "She didn't faint, her husband fainted! She had the baby, and he was on the floor."
 }
 ]
@@ -1819,24 +1787,11 @@
 "file": "3-verbs",
 "more": [
 {
-"ex": "Sa riris se, riris se, ve' ma halunnom ve thend. Glersh ka, dreld ka? Ve' nu ve krev.",
-"gl": "he shiver AND shiver AND I all blanket PAST give cold Q fear Q I NEG PAST know",
+"ex": "Sa riris se, riris se, ve' ma halunnom ve thend. Glersh ka, dreld ka? Ve' ve nu krev.",
+"gl": "he shiver AND shiver AND I all blanket PAST give cold Q fear Q I PAST NEG know",
 "en": "He shivered and shivered, and I gave him every blanket. Was it cold, or fear? I didn't know."
 }
 ]
-},
-{
-"v": "kethikist",
-"pos": "v., n.",
-"m": "to hiccup. As a noun, the hiccups",
-"layer": "Third",
-"reg": "common",
-"from": "",
-"note": "",
-"ex": "Ve' na kethikist, kethikist, ve' nu ga skar. Ta nu hakilik! Va, thu!",
-"gl": "I NOW hiccup hiccup I NEG CAN stop ORDER NEG laugh pain AGAIN",
-"en": "I've got the hiccups, the hiccups, and I can't stop. Don't laugh! Ow, there's another!",
-"file": "3-verbs"
 },
 {
 "v": "varis",
@@ -1862,7 +1817,14 @@
 "ex": "Ta nu rikist. Du' ve grelth ve rikist khe, krend thu ve do glonsh.",
 "gl": "ORDER NEG hurry we PAST day PAST hurry BUT door AGAIN PAST UNDERGO shut",
 "en": "Don't hurry. We hurried yesterday, and the gate was still shut.",
-"file": "3-verbs"
+"file": "3-verbs",
+"more": [
+{
+"ex": "Ta nu rikist! Storsh nu drok se, kelistark nu drok.",
+"gl": "ORDER NEG hurry river NEG go AND market NEG go",
+"en": "Don't rush! The river isn't going anywhere, and neither is the market."
+}
+]
 },
 {
 "v": "melathit",
@@ -2433,7 +2395,14 @@
 "ex": "Du' sa ve nu tavilat khe, sa khu ma khar la krend dur!",
 "gl": "we him PAST NEG invite BUT he with all kin at door there.is",
 "en": "We didn't invite him, but there he is at the door with the whole family!",
-"file": "3-verbs"
+"file": "3-verbs",
+"more": [
+{
+"ex": "Sa ve' ve nu tavilat khe, ve' ve drok. Ve' ve te naggul!",
+"gl": "they I PAST NEG invite BUT I PAST go I PAST COP hunger",
+"en": "They didn't invite me, but I went. I was hungry!"
+}
+]
 },
 {
 "v": "havinist",
@@ -2861,8 +2830,8 @@
 "file": "3-verbs",
 "more": [
 {
-"ex": "Ommal, da ve' thalterisk mo sulinist. Da ve' mithak te gu glersh go, sa ve' nu na nallom.",
-"gl": "mother of me bootlace ASK untie of me finger COP much cold BECAUSE they I NEG NOW hear",
+"ex": "Ommal, da ve' thalterisk mo sulinist. Da ve' mithak te gu glersh go, sa ve' na nu nallom.",
+"gl": "mother of me bootlace ASK untie of me finger COP much cold BECAUSE they I NOW NEG hear",
 "en": "Mother, untie my laces, please. My fingers are so cold they're not listening to me."
 }
 ]
@@ -3031,8 +3000,8 @@
 "reg": "common",
 "from": "`su-` + `tukrorsh`, twist",
 "note": "",
-"ex": "Ha terisk ke kar me thalk ve senekist ka? Ve' ma noth sho sutukrorsh!",
-"gl": "this cord which one by foot PAST sort Q I all night FUT un.twist",
+"ex": "Ke kar ha terisk me thalk ve senekist ka? Ve' ma noth sho sutukrorsh!",
+"gl": "which one this cord by foot PAST sort Q I all night FUT un.twist",
 "en": "Who put these cords away, and did he use his feet? I'll be untangling them all night!",
 "file": "3-verbs"
 },
@@ -3051,7 +3020,7 @@
 },
 {
 "v": "sutogrorsh",
-"pos": "v.",
+"pos": "v., n.",
 "m": "to make up after a quarrel",
 "layer": "built",
 "reg": "common",
@@ -3060,7 +3029,14 @@
 "ex": "Du' ma noth ve togrorsh se, la nothskar ve sutogrorsh. Hollurm dur go.",
 "gl": "we all night PAST quarrel AND at dawn PAST un.quarrel bread there.is BECAUSE",
 "en": "We quarrelled all night and made up at dawn. There was bread, that's why.",
-"file": "3-verbs"
+"file": "3-verbs",
+"more": [
+{
+"ex": "Du' ve togrorsh se, du' ve sutogrorsh se, du' la sutogrorsh ve thu togrorsh.",
+"gl": "we PAST quarrel AND we PAST make.up AND we at make.up PAST AGAIN quarrel",
+"en": "We quarrelled, and we made up, and while we were making up we quarrelled again."
+}
+]
 },
 {
 "v": "sudedralth",
@@ -3174,7 +3150,7 @@
 "reg": "common",
 "from": "`su-` + `munnalm`, soothe",
 "note": "",
-"ex": "Sa ve na sommul khe, to krend ve densh, sa na ve sumunnalm. So, to sa ta lunnulm!",
+"ex": "Sa ve na sommul khe, to krend ve densh, sa na ve sumunnalm. So, to sa ta dolumman!",
 "gl": "she PAST NOW sleep BUT you door PAST hit she NOW PAST un.soothe IF you her ORDER rock",
 "en": "She was asleep, but you banged the door, and now she's off again. So you rock her!",
 "file": "3-verbs"
@@ -3590,8 +3566,8 @@
 "reg": "common",
 "from": "`drok`, go + `hekh`, lose",
 "note": "A chain of two verbs.",
-"ex": "Du' na ve drok hekh ko. Ve' ha klurd na grelth tesh khem ve velit.",
-"gl": "we NOW PAST go lose INFERRED I this stone NOW day three moment PAST see",
+"ex": "Du' na ve drok hekh ko. Ve' ha klurd na grelth tesh arinak ve velit.",
+"gl": "we NOW PAST go lose INFERRED I this stone NOW day three time PAST see",
 "en": "I think we're lost. I've seen this rock three times today.",
 "file": "3-verbs"
 },
@@ -3785,8 +3761,8 @@
 "reg": "common",
 "from": "`visisk`, sneak + `satrend`, leave",
 "note": "A chain of two verbs.",
-"ex": "Lurth ve ivik telik so, du' ta visisk satrend. Me hullom. Da to thalarsh ta gath.",
-"gl": "elder PAST begin speak IF us ORDER sneak leave by quiet of you shoe ORDER take",
+"ex": "Lurth ivik telik so, du' ta visisk satrend. Me hullom. Da to thalarsh ta gath.",
+"gl": "elder begin speak IF us ORDER sneak leave by quiet of you shoe ORDER take",
 "en": "If the old man starts talking, we slip away. Quietly. Bring your shoes.",
 "file": "3-verbs"
 },
@@ -3973,8 +3949,8 @@
 "file": "3-verbs",
 "more": [
 {
-"ex": "Krarnkar tesh khem la ha dothrald ve skar. Sa nalk nu krev ko, tovvan.",
-"gl": "guide three moment at this tree PAST stop he road NEG know INFERRED companion",
+"ex": "Krarnkar tesh arinak la ha dothrald ve skar. Sa nalk nu krev ko, tovvan.",
+"gl": "guide three time at this tree PAST stop he road NEG know INFERRED companion",
 "en": "The guide's stopped at this tree three times. I don't think he knows the road, mate."
 }
 ]
@@ -4195,8 +4171,8 @@
 "reg": "common",
 "from": "`lumallorm`, rest + `tark`, ground, worn",
 "note": "",
-"ex": "La ke lumaltark dur ka? Du' sho khem tustanth lo to ma grelth ve telik se, novhad na vad!",
-"gl": "at which resting.place there.is Q we FUT moment arrive THAT you all day PAST speak AND dusk NOW come",
+"ex": "La ke lumaltark dur ka? Du' sho khem sho tustanth lo to ma grelth ve telik se, novhad na vad!",
+"gl": "at which resting.place there.is Q we FUT moment FUT arrive THAT you all day PAST speak AND dusk NOW come",
 "en": "Where's this resting place? All day you've said we'd be there in a moment, and now dusk is coming!",
 "file": "3-verbs"
 },
@@ -4750,8 +4726,8 @@
 "reg": "common",
 "from": "",
 "note": "Also a very small amount of anything.",
-"ex": "To hollurm nu ve dovval ka? Dimisk ke thar la da to grald dur ka?",
-"gl": "you bread NEG PAST eat Q crumb which ground at of you face there.is Q",
+"ex": "To hollurm ve nu dovval ka? Dimisk ke thar la da to grald dur ka?",
+"gl": "you bread PAST NEG eat Q crumb which ground at of you face there.is Q",
 "en": "You didn't eat the bread? Then why are there crumbs on your face?",
 "file": "4-home"
 },
@@ -4829,8 +4805,8 @@
 "reg": "common",
 "from": "",
 "note": "Used like naggul, hunger: ve' te tavaggun, I'm thirsty.",
-"ex": "Ve' te gu tavaggun khe, kho toskond la sul ve' nu lonnom mollan.",
-"gl": "I COP much thirst BUT that bucket at after I NEG want drink",
+"ex": "Ve' te gu tavaggun khe, la da kho toskond sul ve' nu lonnom mollan.",
+"gl": "I COP much thirst BUT at of that bucket after I NEG want drink",
 "en": "I'm very thirsty, but after seeing that bucket I don't want to drink.",
 "file": "4-home"
 },
@@ -4940,19 +4916,6 @@
 "file": "4-home"
 },
 {
-"v": "nalkdoval",
-"pos": "n.",
-"m": "food for the road; what is wrapped up for a journey",
-"layer": "built",
-"reg": "common",
-"from": "nalk (road) + dovval (meal)",
-"note": "",
-"ex": "Ommal da ve' nalkdoval ve dalk se, dav grelth ge dekh kar ve dur!",
-"gl": "mother of me road-food PAST make AND two day for ten one PAST there.is",
-"en": "Mother made me food for the road, and it was two days' worth for ten men!",
-"file": "4-home"
-},
-{
 "v": "karanis",
 "pos": "n.",
 "m": "a helping; a share of the food",
@@ -5025,8 +4988,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Sa te gu summorm, me hullom ta silak. To ve' nu ve nallom ka?",
-"gl": "it COP much warmth by quiet ORDER sip you I NEG PAST hear Q",
+"ex": "Sa te gu summorm, me hullom ta silak. To ve' ve nu nallom ka?",
+"gl": "it COP much warmth by quiet ORDER sip you I PAST NEG hear Q",
 "en": "It's hot, sip it quietly. Didn't you hear me?",
 "file": "4-home"
 },
@@ -5110,8 +5073,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Ha hollurm ve' ge da to novdoval ve novvorm. Sa ve thunsh khe, ta dovval mo.",
-"gl": "this bread I for of you supper PAST bake it PAST fall BUT ORDER eat ASK",
+"ex": "Ve' ha hollurm ge da to novdoval ve novvorm. Sa ve thunsh khe, ta dovval mo.",
+"gl": "I this bread for of you supper PAST bake it PAST fall BUT ORDER eat ASK",
 "en": "I baked this bread for your supper. It fell in, but do eat it.",
 "file": "4-home"
 },
@@ -5298,7 +5261,14 @@
 "ex": "Va, ve' ma mullulm ve salumman! Ommal la ke dur ka? Du' sa nu telik, ne?",
 "gl": "pain I all milk PAST spill mother at where there.is Q we she NEG say no",
 "en": "Oh no, I've spilled all the milk! Where's Mother? We won't tell her, will we?",
-"file": "4-home"
+"file": "4-home",
+"more": [
+{
+"ex": "Sarisk ve do salumman ka? Ne, ne. Ke kar sa ve salumman ka?",
+"gl": "salt PAST UNDERGO spill Q no no which one it PAST spill Q",
+"en": "The salt got spilled? No, no. Who spilled it?"
+}
+]
 },
 {
 "v": "tilanis",
@@ -5519,8 +5489,8 @@
 "reg": "common",
 "from": "",
 "note": "Of a pot, a cup, a wall, dry skin. A man breaks by drath.",
-"ex": "Ve' ha kathrark ve noth nu ve velit. Sa su da ve' mithak na te gu.",
-"gl": "I this crack PAST night NEG PAST see it from of me finger NOW COP much",
+"ex": "Ve' ha kathrark ve noth ve nu velit. Sa su da ve' mithak na te gu.",
+"gl": "I this crack PAST night PAST NEG see it from of me finger NOW COP much",
 "en": "I didn't see this crack last night. It's longer than my finger now.",
 "file": "4-home",
 "more": [
@@ -5616,8 +5586,8 @@
 "reg": "common",
 "from": "",
 "note": "mavvul is the fire in it, kuln the hearth.",
-"ex": "Kogrelk na thu te glersh. Tullam, to la kogrelk ve nold se, to mavvul nu ve velit ka?",
-"gl": "stove NOW AGAIN COP cold child you at stove PAST sit AND you stove-fire NEG PAST see Q",
+"ex": "Kogrelk na thu te glersh. Tullam, to la kogrelk ve nold se, to mavvul ve nu velit ka?",
+"gl": "stove NOW AGAIN COP cold child you at stove PAST sit AND you stove-fire PAST NEG see Q",
 "en": "The stove's cold again. Child, you were sitting by it, and you didn't look at the fire?",
 "file": "4-home"
 },
@@ -5694,8 +5664,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Hesisk davvarm ma noth ve glenth trulk go, ve' en khem nu ve sommul.",
-"gl": "wind shutter all night PAST push pull BECAUSE I one moment NEG PAST sleep",
+"ex": "Hesisk davvarm ma noth ve glenth trulk go, ve' en khem ve nu sommul.",
+"gl": "wind shutter all night PAST push pull BECAUSE I one moment PAST NEG sleep",
 "en": "The wind pushed and pulled at the shutter all night, so I didn't sleep a moment.",
 "file": "4-home"
 },
@@ -5896,8 +5866,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Hudommon na te tu go, du' la en vuddal ma na sommul. Ve' ma kar gothrord nallom!",
-"gl": "fuel NOW COP few BECAUSE we at one room all NOW sleep I all one snore hear",
+"ex": "Hudommon na te tu go, du' la en vuddal ma na sommul. Ve' da ma kar gothrord nallom!",
+"gl": "fuel NOW COP few BECAUSE we at one room all NOW sleep I of all one snore hear",
 "en": "We're low on fuel, so we're all sleeping in one room. I hear everybody snoring!",
 "file": "4-home"
 },
@@ -5922,8 +5892,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Ma na sommul khe, hovunnum thu te kerimat. Ta nold mo, en mollan la mev to drok.",
-"gl": "all NOW sleep BUT embers AGAIN COP red ORDER sit ASK one drink at before you go",
+"ex": "Ma na sommul khe, hovunnum thu te kerimat. Ta nold mo. En mollan ta gath, la sul ta drok.",
+"gl": "all NOW sleep BUT embers AGAIN COP red ORDER sit ASK one drink ORDER take at after ORDER go",
 "en": "Everyone's asleep, but the embers are still red. Sit down, one drink before you go.",
 "file": "4-home"
 },
@@ -6387,8 +6357,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Ve' la da ve' vevis ve vesh se, ma katirit ve thunsh.",
-"gl": "I at of me hem PAST stand AND all stair PAST fall",
+"ex": "Ve' la da ve' vevis ve vesh se, su ma katirit ve thunsh.",
+"gl": "I at of me hem PAST stand AND from all stair PAST fall",
 "en": "I stood on my own hem and fell down all the stairs.",
 "file": "4-home",
 "was": "senis"
@@ -6440,8 +6410,8 @@
 "reg": "common",
 "from": "tisilak (to sew) + kar",
 "note": "",
-"ex": "Tisilakkar da ve' luggan ve rinat se, ve hakilik. To la marth nu ve dur, sa ve telik!",
-"gl": "tailor of me belly PAST count AND PAST laugh you at line NEG PAST there.is he PAST say",
+"ex": "Tisilakkar da ve' luggan ve rinat se, ve hakilik. To la marth ve nu dur, sa ve telik!",
+"gl": "tailor of me belly PAST count AND PAST laugh you at line PAST NEG there.is he PAST say",
 "en": "The tailor counted round my belly and laughed. You've not been on the line, he said!",
 "file": "4-home"
 },
@@ -6727,8 +6697,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Sa ve resethik go, da sa monnam sa nu ve krev se, ma novdoval ve mollum.",
-"gl": "he PAST shave BECAUSE of him baby he NEG PAST know AND all supper PAST weep",
+"ex": "Sa ve resethik go, da sa monnam sa ve nu krev se, ma novdoval ve mollum.",
+"gl": "he PAST shave BECAUSE of him baby he PAST NEG know AND all supper PAST weep",
 "en": "He'd shaved, so his own baby didn't know him and cried all through supper.",
 "file": "4-home"
 },
@@ -6753,8 +6723,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Monnam me da ve' mithak sommul go, ve' nu ga dral. Novdoval to ta kavvorm mo.",
-"gl": "baby by of me finger sleep BECAUSE I NEG CAN rise supper you ORDER cook ASK",
+"ex": "Monnam me da ve' mithak sommul go, ve' nu ga dral. To novdoval ta kavvorm mo.",
+"gl": "baby by of me finger sleep BECAUSE I NEG CAN rise you supper ORDER cook ASK",
 "en": "The baby's gone to sleep holding my finger, so I can't get up. You'll have to cook supper.",
 "file": "4-home"
 },
@@ -6805,8 +6775,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Sa ve dunnam ho! Dav thalk, la sul thunsh. To nu ve velit ka?",
-"gl": "she PAST toddle SEEN two foot at after fall you NEG PAST see Q",
+"ex": "Sa ve dunnam ho! Dav thalk, la sul thunsh. To ve nu velit ka?",
+"gl": "she PAST toddle SEEN two foot at after fall you PAST NEG see Q",
 "en": "She took a step, I saw it! Two feet, then down. You didn't see?",
 "file": "4-home"
 },
@@ -6925,7 +6895,14 @@
 "ex": "Ve' sa dolumman so, sa sommul. Ve' skar so, sa mollum. Ve' ma noth na dolumman.",
 "gl": "I he rock.a.baby IF he sleep I stop IF he weep I all night NOW rock.a.baby",
 "en": "If I rock him he sleeps. If I stop he cries. I've been rocking all night.",
-"file": "4-home"
+"file": "4-home",
+"more": [
+{
+"ex": "Ve' lamullan ma noth ve dolumman se, na grelth ve' sa nu dolumman so, ve' nu ga sommul.",
+"gl": "I cradle all night PAST rock AND NOW day I it NEG rock IF I NEG CAN sleep",
+"en": "I've rocked that cradle every night, and now if I'm not rocking it I can't sleep."
+}
+]
 },
 {
 "v": "muvvorm",
@@ -6977,7 +6954,14 @@
 "ex": "Ve' hikithik go, ve' nu ga... nu ga telik.",
 "gl": "I hiccup BECAUSE I NEG CAN NEG CAN say",
 "en": "I've got hiccups, so I can't... can't talk.",
-"file": "4-home"
+"file": "4-home",
+"more": [
+{
+"ex": "Ve' na hikithik, hikithik, ve' nu ga skar. Ta nu hakilik! Va, thu!",
+"gl": "I NOW hiccup hiccup I NEG CAN stop ORDER NEG laugh pain AGAIN",
+"en": "I've got the hiccups, the hiccups, and I can't stop. Don't laugh! Ow, there's another!"
+}
+]
 },
 {
 "v": "hatisist",
@@ -6987,14 +6971,14 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Sa la tathelik ve hatisist se, ma kullum te nalth. Skalkar ve vad velit se, sa ve tirik!",
-"gl": "he at flour PAST sneeze AND all kitchen COP white neighbour PAST come see AND he PAST run",
+"ex": "Sa la tathelik ve hatisist se, ma kullum te nalth. Skalkar ve vad velit se, ve tirik!",
+"gl": "he at flour PAST sneeze AND all kitchen COP white neighbour PAST come see AND PAST run",
 "en": "He sneezed into the flour, and the whole kitchen's white. The neighbour came to look, and she ran!",
 "file": "4-home",
 "more": [
 {
-"ex": "Du' me gu hullom ve visisk se, la da nhar krend mev sa ve hatisist.",
-"gl": "we by much quiet PAST sneak AND at of enemy door before he PAST sneeze",
+"ex": "Du' me gu hullom ve visisk se, la da da nhar krend rakat sa ve hatisist.",
+"gl": "we by much quiet PAST sneak AND at of of enemy door front he PAST sneeze",
 "en": "We were creeping along so quietly, and then right outside the enemy's gate he sneezed."
 }
 ]
@@ -7085,8 +7069,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Gonullalm ve' nu dreld. Ve' katirit dreld, ve' glersh dreld, ve' da to luggorm dreld!",
-"gl": "old.age I NEG fear I stair fear I cold fear I of you stew fear",
+"ex": "Ve' gonullalm nu dreld. Ve' katirit dreld, ve' glersh dreld, ve' da to luggorm dreld!",
+"gl": "I old.age NEG fear I stair fear I cold fear I of you stew fear",
 "en": "I'm not afraid of old age. I'm afraid of the stairs, I'm afraid of the cold, and I'm afraid of your stew!",
 "file": "4-home"
 },
@@ -7189,8 +7173,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Da to levithik ta velit mo. Sa te nalth! To da ve' tathelik ve levithik ko, sekivisk!",
-"gl": "of you tongue ORDER see ASK it COP white you of me flour PAST lick INFERRED pest",
+"ex": "Ve' da to levithik ta he ga velit mo. Sa te nalth! To da ve' tathelik ve levithik ko, sekivisk!",
+"gl": "me of you tongue ORDER CAUSE CAN see ASK it COP white you of me flour PAST lick INFERRED pest",
 "en": "Let me see your tongue. It's white! You've been licking my flour, you pest!",
 "file": "4-home"
 },
@@ -7241,8 +7225,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Gastelk vha ve' ta thend. Va, to te gu summorm! Ke stend to te gunnum ka?",
-"gl": "brow to me ORDER give pain you COP much warmth which watch you COP ill Q",
+"ex": "Gastelk vha ve' ta thend. Va, to te gu summorm! Ke gu stend to na te gunnum ka?",
+"gl": "brow to me ORDER give pain you COP much warmth which much watch you NOW COP ill Q",
 "en": "Give me your forehead. Oh, you're burning! How long have you been ill?",
 "file": "4-home"
 },
@@ -7306,8 +7290,8 @@
 "reg": "common",
 "from": "worn from stulth (head) + harn (bone)",
 "note": "",
-"ex": "Ha krend da ve' stulharn ma grelth skenth! Ke kar sa ve dalk ka? Te tu kar ko!",
-"gl": "this door of me skull all day find which one it PAST make Q COP few one INFERRED",
+"ex": "Ha krend da ve' stulharn ma grelth skenth! Ke kar sa ve dalk ka? Sa te gu mimit ko!",
+"gl": "this door of me skull all day find which one it PAST make Q he COP much small INFERRED",
 "en": "This door finds my skull every single day! Who built it? Somebody very small, I suppose!",
 "file": "4-home"
 },
@@ -7410,7 +7394,7 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Monnam da ve' mithak ve gath se, ve nu hesh. Kesh thern la marth ve dur se, ve' ve mollum!",
+"ex": "Monnam da ve' mithak ve gath se, ve nu lesik. Kesh thern la marth ve dur se, ve' ve mollum!",
 "gl": "baby of me finger PAST take AND PAST NEG leave five year at line PAST there.is AND I PAST weep",
 "en": "The baby took my finger and wouldn't leave go. Five years on the line, and I wept!",
 "file": "4-home"
@@ -7606,8 +7590,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Ta nold mo. Da to tathenis ve dumollulm se, to sa nu ve telik ka?",
-"gl": "ORDER sit ASK of you ankle PAST swell AND you it NEG PAST say Q",
+"ex": "Ta nold mo. Da to tathenis ve dumollulm se, to sa ve nu telik ka?",
+"gl": "ORDER sit ASK of you ankle PAST swell AND you it PAST NEG say Q",
 "en": "Sit down. Your ankle's swollen up, and you said nothing?",
 "file": "4-home"
 },
@@ -7658,8 +7642,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Lannumkar lohuddal me mithak ve glenth se, sa nu ve hakilik. Gathrelk ta nu thu mollan, sa ve telik.",
-"gl": "medic liver by finger PAST push AND he NEG PAST laugh strong.drink ORDER NEG AGAIN drink he PAST say",
+"ex": "Lannumkar lohuddal me mithak ve glenth se, sa ve nu hakilik. Gathrelk ta nu thu mollan, sa ve telik.",
+"gl": "medic liver by finger PAST push AND he PAST NEG laugh strong.drink ORDER NEG AGAIN drink he PAST say",
 "en": "The medic pressed on my liver, and he didn't laugh. No more strong drink, he said.",
 "file": "4-home"
 },
@@ -7710,8 +7694,8 @@
 "reg": "common",
 "from": "gan (blood) + nalk (road)",
 "note": "",
-"ex": "Gannalk ve' nu ga skenth, tovh. Mudronsh ta dalk mo. Sa na vad.",
-"gl": "vein I NEG CAN find friend fist ORDER make ASK it NOW come",
+"ex": "Ve' gannalk nu ga skenth, tovh. Mudronsh ta dalk mo. Sa na vad.",
+"gl": "I vein NEG CAN find friend fist ORDER make ASK it NOW come",
 "en": "I can't find a vein, friend. Make a fist for me. It's coming up.",
 "file": "4-home"
 },
@@ -7881,8 +7865,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Ta velit, da ve' thalk ve dumollulm se, doskork nu sho thu drok.",
-"gl": "ORDER see of me foot PAST swell AND boot NEG FUT AGAIN go",
+"ex": "Ta velit, da ve' thalk ve dumollulm se, doskork sho nu thu drok.",
+"gl": "ORDER see of me foot PAST swell AND boot FUT NEG AGAIN go",
 "en": "Look, my foot's swollen and the boot won't go on again.",
 "file": "4-home"
 },
@@ -7920,8 +7904,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "To na lovammon tha. Ve grelth to nu ve telik se, na grelth ma hanth sterk!",
-"gl": "you NOW recover yes PAST day you NEG PAST say AND NOW day all thing refuse",
+"ex": "To na lovammon tha. Ve grelth to ve nu telik se, na grelth ma hanth sterk!",
+"gl": "you NOW recover yes PAST day you PAST NEG say AND NOW day all thing refuse",
 "en": "You're getting better all right. Yesterday you wouldn't speak, and today you refuse everything!",
 "file": "4-home"
 },
@@ -8135,8 +8119,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Visinis te tu khe, da to mollum te gu! En, dav... Ho, sa na ve vad.",
-"gl": "splinter COP few BUT of you weep COP much one two SEEN it NOW PAST come",
+"ex": "Visinis te mimit khe, da to mollum te gu! En, dav... Ho, sa na ve vad.",
+"gl": "splinter COP small BUT of you weep COP much one two SEEN it NOW PAST come",
 "en": "The splinter's small, but your crying's big! One, two... There, it's out.",
 "file": "4-home"
 },
@@ -8494,8 +8478,8 @@
 "reg": "high",
 "from": "moln (spouse) + khar (kin)",
 "note": "",
-"ex": "Molnkhar sho grelth vad go, gaskensh, rasivisk, kavvorm! Ne, ta nu nold, ta gaskensh!",
-"gl": "in-laws FUT day come BECAUSE scrub sweep cook no ORDER NEG sit ORDER scrub",
+"ex": "Molnkhar sho grelth sho vad go, gaskensh, rasivisk, kavvorm! Ne, ta nu nold, ta gaskensh!",
+"gl": "in-laws FUT day FUT come BECAUSE scrub sweep cook no ORDER NEG sit ORDER scrub",
 "en": "The in-laws are coming tomorrow, so scrub, sweep, cook! No, don't sit down, scrub!",
 "file": "4-home"
 },
@@ -9023,7 +9007,7 @@
 "layer": "built",
 "reg": "common",
 "from": "`kaskenth`, dry, + `tunnorm`, a season, worn",
-"ex": "La kastunnorm vallon te gu keravis. En mollan ta gath se, tu ge da to sovvon ta hesh.",
+"ex": "La kastunnorm vallon te gu keravis. En mollan ta gath se, tu ge da to sovvon ta lesik.",
 "gl": "at dry.season water COP much price one drink ORDER take AND few for of you sibling ORDER abandon",
 "en": "In the dry season water costs a lot. Take one drink and leave a little for your brother.",
 "file": "5-world"
@@ -9059,7 +9043,7 @@
 "layer": "built",
 "reg": "common",
 "from": "`gothrunsh`, thunder, + `ovvulm`, a cloud, worn",
-"ex": "La da magrund kalsh gothrovvulm na nold. Sa vha ha vad so, drond ta hesh, ma to!",
+"ex": "La da magrund kalsh gothrovvulm na nold. Sa vha ha vad so, drond ta lesik, ma to!",
 "gl": "at of mountain top thundercloud NOW sit it to this come IF deck ORDER abandon all you",
 "en": "There's a thundercloud sitting on the mountain. If it comes this way, get off the deck, all of you!",
 "file": "5-world"
@@ -9155,8 +9139,8 @@
 "layer": "Second",
 "reg": "common",
 "from": "",
-"ex": "Namommal ha dulannun te mimit lo telik. Khe, du' krornkalsh mev ve drok se, kalsh thu nu velit!",
-"gl": "grandmother this hill COP small THAT say BUT we noon before PAST go AND top AGAIN NEG see",
+"ex": "Namommal ha dulannun te mimit lo telik. Khe, du' la da krornkalsh mev ve drok se, kalsh thu nu velit!",
+"gl": "grandmother this hill COP small THAT say BUT we at of noon before PAST go AND top AGAIN NEG see",
 "en": "Grandmother says this hill's a small one. Well, we set off before noon and I still can't see the top!",
 "file": "5-world"
 },
@@ -9659,7 +9643,7 @@
 "layer": "built",
 "reg": "common",
 "from": "`kalsh`, the top, + `tark`, the ground",
-"ex": "Storsh na lodrelsh! Tullam, lurth, goskald: ma vha kalshtark ta drok! Hunnal ta hesh.",
+"ex": "Storsh na lodrelsh! Tullam, lurth, goskald: ma vha kalshtark ta drok! Hunnal ta lesik.",
 "gl": "river NOW flood child elder animal all to high.ground ORDER go house ORDER abandon",
 "en": "The river's coming over! Children, old people, animals, everyone to the high ground! Leave the house.",
 "file": "5-world"
@@ -10085,8 +10069,8 @@
 "layer": "Second",
 "reg": "common",
 "from": "",
-"ex": "Ha gamannon du' ga dovval ka? To mev ta dovval se, ve' sho velit.",
-"gl": "this fungus we CAN eat Q you before ORDER eat AND I FUT see",
+"ex": "Du' ha gamannon ga dovval ka? To mev ta dovval se, ve' sho velit.",
+"gl": "we this fungus CAN eat Q you before ORDER eat AND I FUT see",
 "en": "Can we eat this mushroom? You eat it first, and I'll watch.",
 "file": "5-world"
 },
@@ -10631,8 +10615,8 @@
 "layer": "Third",
 "reg": "common",
 "from": "",
-"ex": "Va, va! Sa ve' ve ketik se, ve' ve thu ketik se, na hakilik tha!",
-"gl": "pain pain it I PAST sting AND I PAST AGAIN sting AND NOW laugh yes",
+"ex": "Va, va! Sa ve' ve ketik se, sa ve' ve thu ketik se, na hakilik tha!",
+"gl": "pain pain it I PAST sting AND it me PAST AGAIN sting AND NOW laugh yes",
 "en": "Ow, ow! It stung me, and it stung me again, and now it's laughing!",
 "file": "5-world"
 },
@@ -11207,8 +11191,8 @@
 "layer": "built",
 "reg": "common",
 "from": "`nalk`, a road, + `skar`, to stop",
-"ex": "Te nalkskar, te nalkskar! Ha skalhar ke kar ve dalk ka, nukrev ka?",
-"gl": "COP dead.end COP dead.end this city which soldier PAST make Q fool Q",
+"ex": "Te nalkskar, te nalkskar! Ke kar ha skalhar ve dalk ka, nukrev ka?",
+"gl": "COP dead.end COP dead.end which soldier this city PAST make Q fool Q",
 "en": "A dead end, it's a dead end! Who built this city, a fool?",
 "file": "5-world"
 },
@@ -11256,7 +11240,7 @@
 "reg": "common",
 "from": "",
 "note": "`mavvul` is the fire in a stove and `korth` the pyre.",
-"ex": "Tadrald na vad! Hollurm ta hesh, sikat ta hesh, tullam ta gath!",
+"ex": "Tadrald na vad! Hollurm ta lesik, sikat ta lesik, tullam ta gath!",
 "gl": "wildfire NOW come bread ORDER abandon coin ORDER abandon child ORDER take",
 "en": "The fire's coming! Leave the bread, leave the money, take the children!",
 "file": "5-world",
@@ -11294,7 +11278,7 @@
 "layer": "built",
 "reg": "common",
 "from": "`galth`, a field, + `herk`, an edge, worn",
-"ex": "La galherk tu madist ta hesh, moln. Tha, sa nu te hollurm. Ta hesh.",
+"ex": "La galherk tu madist ta lesik, moln. Tha, sa nu te hollurm. Ta lesik.",
 "gl": "at field.edge few flower ORDER abandon spouse yes they NEG COP bread ORDER abandon",
 "en": "Leave a few flowers at the edge of the field, husband. Yes, I know, they're not bread. Leave them.",
 "file": "5-world"
@@ -11354,7 +11338,7 @@
 "layer": "Third",
 "reg": "common",
 "from": "",
-"ex": "Keladis te solannan. Tarikit ta gath se, hollurm ta gath se, da to sovvon la hunnal ta hesh!",
+"ex": "Keladis te solannan. Tarikit ta gath se, hollurm ta gath se, da to sovvon la hunnal ta lesik!",
 "gl": "journey COP long dice ORDER take AND bread ORDER take AND of you sibling at house ORDER abandon",
 "en": "It's a long journey. Take dice, take bread, and leave your brother at home!",
 "file": "5-world"
@@ -11367,8 +11351,8 @@
 "reg": "common",
 "from": "`keladis`, a journey, + `-kar`, the one who, worn",
 "note": "The plain word for a stranger on the road, with no suspicion in it.",
-"ex": "Keladkar la kuln nold tho, ma tullam sterk sommul. Sa en tond telik se, sa hakilik.",
-"gl": "traveller at hearth sit WHEN all child refuse sleep he one word say AND they laugh",
+"ex": "Keladkar la kuln nold tho, ma tullam sterk sommul. Sa en tond telik se, ma tullam hakilik.",
+"gl": "traveller at hearth sit WHEN all child refuse sleep he one word say AND all child laugh",
 "en": "When there's a traveller at the hearth no child will go to sleep. He says one word and they laugh.",
 "file": "5-world"
 },
@@ -11427,8 +11411,8 @@
 "layer": "Second",
 "reg": "common",
 "from": "",
-"ex": "To te gu davalisk. Mo te onnun. Thu te onnun. Tha.",
-"gl": "you COP much far ASK COP near AGAIN COP near yes",
+"ex": "To te gu davalisk. Mo te onnun. Mo te gu onnun. Tha.",
+"gl": "you COP much far ASK COP near ASK COP much near yes",
 "en": "You're very far away. Come closer, please. Closer still. Yes.",
 "file": "5-world"
 },
@@ -11528,7 +11512,14 @@
 "ex": "Ommal naldovval ge dekh grelth ve dalk se, du' la krornkalsh ma ve dovval.",
 "gl": "mother road.food for ten day PAST make AND we at noon all PAST eat",
 "en": "Mother packed us food for ten days on the road, and by noon we'd eaten the lot.",
-"file": "5-world"
+"file": "5-world",
+"more": [
+{
+"ex": "Ommal da ve' naldovval ve dalk se, dav grelth ge dekh kar ve dur!",
+"gl": "mother of me road-food PAST make AND two day for ten one PAST there.is",
+"en": "Mother made me food for the road, and it was two days' worth for ten men!"
+}
+]
 },
 {
 "v": "soksevh",
@@ -11549,8 +11540,8 @@
 "layer": "built",
 "reg": "common",
 "from": "`grelth`, a day, + `nalk`, a road, worn",
-"ex": "Skalhar te vor grelnalk, ne dav! Da to tarlekelsh ke kar ve dalk ka, tullam ka?",
-"gl": "city COP four day's.march no two of you map which soldier PAST make Q child Q",
+"ex": "Skalhar te vor grelnalk, ne dav! Ke kar da to tarlekelsh ve dalk ka, tullam ka?",
+"gl": "city COP four day's.march no two which soldier of you map PAST make Q child Q",
 "en": "The city's four days' march, not two! Who made this map of yours, a child?",
 "file": "5-world"
 },
@@ -11792,8 +11783,8 @@
 "layer": "Third",
 "reg": "common",
 "from": "",
-"ex": "Da sa nelsh te mevilask. Ve' da sa neris nu krev khe, ha hanth ve' krev.",
-"gl": "of her eye COP blue I of her name NEG know BUT this thing I know",
+"ex": "Da sa nelsh te mevilask. Ve' da sa neris nu krev khe, ve' ha hanth krev.",
+"gl": "of her eye COP blue I of her name NEG know BUT I this thing know",
 "en": "Her eyes are blue. I don't know her name, but that much I know.",
 "file": "5-world"
 },
@@ -12040,7 +12031,7 @@
 "reg": "common",
 "from": "",
 "note": "Not light to see by, which is `rivask`.",
-"ex": "Gokrend te gu gu emist. Du' ke hanth ve hesh ka? Eth... Hollurm, ommal, hollurm!",
+"ex": "Gokrend te gu gu emist. Du' ke hanth ve lesik ka? Eth... Hollurm, ommal, hollurm!",
 "gl": "load COP much much light.weight we which thing PAST abandon Q breath bread mother bread",
 "en": "This load's too light. What did we leave behind? Oh... The bread, Mother, the bread!",
 "file": "5-world"
@@ -12302,7 +12293,7 @@
 "layer": "Second",
 "reg": "common",
 "from": "",
-"ex": "Ta skar! To te gu maggal se, kullum mu soggal lonnom. Thalarsh la denth ta hesh!",
+"ex": "Ta skar! To te gu maggal se, kullum mu soggal lonnom. Thalarsh la denth ta lesik!",
 "gl": "ORDER stop you COP much dirty AND kitchen none mud want shoe at outside ORDER abandon",
 "en": "Stop! You're filthy, and this kitchen doesn't want any mud. Leave your shoes outside!",
 "file": "5-world",
@@ -13070,7 +13061,7 @@
 "layer": "First",
 "reg": "common",
 "from": "",
-"ex": "Lothronth ta sevh, ta sevh! To hesh so, ve' la vallon thunsh.",
+"ex": "Lothronth ta sevh, ta sevh! To lesik so, ve' la vallon thunsh.",
 "gl": "rope ORDER hold ORDER hold you abandon IF I at water fall",
 "en": "Hold the rope, hold it! If you let go, I'm in the water.",
 "file": "6-work"
@@ -13102,7 +13093,7 @@
 {
 "v": "skork",
 "pos": "n.",
-"m": "a lock, a bolt on a door",
+"m": "a lock, or a bolt that locks",
 "layer": "First",
 "reg": "common",
 "from": "",
@@ -13517,8 +13508,8 @@
 "layer": "First",
 "reg": "common",
 "from": "",
-"ex": "Ha gusteld ke kar ve dalk ka? Sa ve sommul ko ne.",
-"gl": "this weld which one PAST make Q he PAST sleep INFERRED no",
+"ex": "Ke kar ha gusteld ve dalk ka? Sa ve sommul ko ne.",
+"gl": "which one this weld PAST make Q he PAST sleep INFERRED no",
 "en": "Who did this weld? He was asleep, I suppose.",
 "file": "6-work"
 },
@@ -13614,7 +13605,7 @@
 "layer": "built",
 "reg": "common",
 "from": "`krevgath` + `-kar`; the `th` closed into the `k`, as in `dekkar`",
-"ex": "Krevgakkar te gu tikirisk se, sa ma grelth en hanth krosh.",
+"ex": "Krevgakkar te gu rikist se, sa ma grelth en hanth krosh.",
 "gl": "apprentice COP much hurry AND he all day one thing break",
 "en": "The apprentice is always in a rush, and every day he breaks something.",
 "file": "6-work"
@@ -14106,8 +14097,8 @@
 "layer": "built",
 "reg": "common",
 "from": "`mev` + `thavis`, before-pay",
-"ex": "Mevthavis thend so, ve' sho grelth vad. Mu mevthavis dur so, ve' sommul.",
-"gl": "advance give IF I FUT day come none advance there.is IF I sleep",
+"ex": "Mevthavis thend so, ve' sho grelth sho vad. Mu mevthavis dur so, ve' sommul.",
+"gl": "advance give IF I FUT day FUT come none advance there.is IF I sleep",
 "en": "Give me an advance and I'll come tomorrow. No advance, and I'm staying asleep.",
 "file": "6-work"
 },
@@ -14743,18 +14734,6 @@
 "file": "6-work"
 },
 {
-"v": "tikirisk",
-"pos": "n., v.",
-"m": "hurry; to hurry",
-"layer": "Third",
-"reg": "common",
-"from": "",
-"ex": "Ta nu tikirisk! Storsh nu drok se, kelistark nu drok.",
-"gl": "ORDER NEG hurry river NEG go AND market NEG go",
-"en": "Don't rush! The river isn't going anywhere, and neither is the market.",
-"file": "6-work"
-},
-{
 "v": "ditask",
 "pos": "adv.",
 "m": "at once, right now",
@@ -15288,8 +15267,8 @@
 "layer": "built",
 "reg": "common",
 "from": "`lunth` + `vorth`, hide-fight; `th` lost before `v`",
-"ex": "Nalk te gu gu hullom. Ve' ha hanth nu lonnom. Te lunvorth ko!",
-"gl": "road COP much much quiet I this thing NEG want COP ambush INFERRED",
+"ex": "Nalk te gu gu hullom. Ve' ha hanth nu novvun. Te lunvorth ko!",
+"gl": "road COP much much quiet I this thing NEG like COP ambush INFERRED",
 "en": "The road's too quiet. I don't like it. It's an ambush, I think!",
 "file": "6-work"
 },
@@ -15381,7 +15360,7 @@
 "layer": "Second",
 "reg": "common",
 "from": "",
-"ex": "Saddulm te gu duskonth khe, ta nu hesh. La sa hollurm dur!",
+"ex": "Saddulm te gu duskonth khe, ta nu lesik. La sa hollurm dur!",
 "gl": "pack COP much weight BUT ORDER NEG abandon at it bread there.is",
 "en": "The pack's heavy, but don't leave it. The bread's in there!",
 "file": "6-work"
@@ -15648,18 +15627,6 @@
 "ex": "La stendenithist da ve' neris la ma noth dur! Ke thar ka?",
 "gl": "at roster of I name at all night there.is which ground Q",
 "en": "My name's on the roster for every single night! Why?",
-"file": "6-work"
-},
-{
-"v": "stendgath",
-"pos": "n., v.",
-"m": "to relieve someone on watch; the handover",
-"layer": "built",
-"reg": "common",
-"from": "`stend` + `gath`, watch-take",
-"ex": "To ve' la nothskar stendgath ka? Ve' la da ve' thalk na sommul.",
-"gl": "you I at dawn relieve Q I at of I foot NOW sleep",
-"en": "Are you relieving me at dawn? I'm asleep on my feet.",
 "file": "6-work"
 },
 {
@@ -15946,8 +15913,8 @@
 "layer": "built",
 "reg": "common",
 "from": "`skern` + `nalk`, ship-road; the two `n` made one",
-"ex": "Skernalk ke kar ve dalk ka? Ha nalk vha tilisat drok!",
-"gl": "course which one PAST make Q this road to star go",
+"ex": "Ke kar skernalk ve dalk ka? Ha nalk vha tilisat drok!",
+"gl": "which one course PAST make Q this road to star go",
 "en": "Who laid this course? It goes straight into a star!",
 "file": "6-work"
 },
@@ -16140,7 +16107,7 @@
 "reg": "common",
 "from": "",
 "note": "Private shame, for anything at all. Failing a duty still has its own words, nuvesh and the rest.",
-"ex": "Ve' la da ma kar grald to ve hakilik se, mugrolsh ve' thu nu hesh.",
+"ex": "Ve' la da ma kar grald to ve hakilik se, mugrolsh ve' thu nu lesik.",
 "gl": "I at of all one face you PAST laugh AND shame I AGAIN NEG abandon",
 "en": "I laughed at you in front of everyone, and the shame still hasn't let go of me.",
 "file": "7-mind"
@@ -16787,19 +16754,6 @@
 "file": "7-mind"
 },
 {
-"v": "tavvun",
-"pos": "v., n.",
-"m": "to invite, to make welcome; a welcome",
-"layer": "Second",
-"reg": "common",
-"from": "",
-"note": "",
-"ex": "Sa ve' ve nu tavvun khe, ve' ve drok. Ve' ve te naggul!",
-"gl": "they I PAST NEG invite BUT I PAST go I PAST COP hunger",
-"en": "They didn't invite me, but I went. I was hungry!",
-"file": "7-mind"
-},
-{
 "v": "noddam",
 "pos": "v., n.",
 "m": "to agree; agreement",
@@ -16942,7 +16896,14 @@
 "ex": "Ve' to honnurm. Ve' da to hakrurk honnurm, ve' da to norrvor honnurm, ma hanth.",
 "gl": "I you miss I of you racket miss I of you nonsense miss all thing",
 "en": "I miss you. I miss your racket, I miss your nonsense, all of it.",
-"file": "7-mind"
+"file": "7-mind",
+"more": [
+{
+"ex": "Ve' to ve honnurm. Ma grelth, ma noth. Da to lovollorm ve honnurm.",
+"gl": "I you PAST miss all day all night of you dawdling PAST miss",
+"en": "I missed you. Every day, every night. I even missed your dawdling."
+}
+]
 },
 {
 "v": "novvun",
@@ -17166,19 +17127,6 @@
 "file": "7-mind"
 },
 {
-"v": "kathuvvan",
-"pos": "v., n.",
-"m": "to make up after a quarrel; a making up",
-"layer": "Second",
-"reg": "common",
-"from": "",
-"note": "",
-"ex": "Du' ve togrorsh se, du' ve kathuvvan se, du' la kathuvvan ve thu togrorsh.",
-"gl": "we PAST quarrel AND we PAST make.up AND we at make.up PAST AGAIN quarrel",
-"en": "We quarrelled, and we made up, and while we were making up we quarrelled again.",
-"file": "7-mind"
-},
-{
 "v": "hamannarm",
 "pos": "v., n.",
 "m": "to beg, to plead; a plea",
@@ -17238,8 +17186,8 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Sa da sa neris ve telik se, ve' ve te nomoddum. Ve' kullum ve lannum.",
-"gl": "they of his name PAST speak AND I PAST COP numb I kitchen PAST tend",
+"ex": "Du sa da le neris ve telik se, ve' ve te nomoddum. Ve' kullum ve lannum.",
+"gl": "PL he of OTHER name PAST speak AND I PAST COP numb I kitchen PAST tend",
 "en": "They said his name, and I went numb. I tidied the kitchen.",
 "file": "7-mind"
 },
@@ -18294,7 +18242,7 @@
 "reg": "common",
 "from": "",
 "note": "",
-"ex": "Da sa lekh te gu mimit! Ta velit, sa da ve' lekh ve gath se, nu hesh!",
+"ex": "Da sa lekh te gu mimit! Ta velit, sa da ve' lekh ve gath se, nu lesik!",
 "gl": "of his hand COP much small ORDER look he of I hand PAST take AND NEG abandon",
 "en": "His hand's so small! Look, he's got hold of mine, and he won't let go!",
 "file": "7-mind",

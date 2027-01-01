@@ -26,11 +26,11 @@
   {
    "who": "Lamp-mender",
    "voice": "buttery",
-   "v": "Ha krend sketh krelk. Te nogrelsh. Ta vad, ta vad! Hesisk la denth ta hesh. Se, hidast ta nu velit.",
+   "v": "Ha krend sketh krelk. Te nogrelsh. Ta vad, ta vad! Hesisk la denth ta lesik. Se, hidast ta nu velit.",
    "en": "That door's always open. It's the hinge. Come in, come in! Leave the wind outside. And don't look at the dust.",
    "parts": [
     {
-     "v": "Ha krend sketh krelk. Te nogrelsh. Ta vad, ta vad! Hesisk la denth ta hesh. Se, hidast ta nu velit.",
+     "v": "Ha krend sketh krelk. Te nogrelsh. Ta vad, ta vad! Hesisk la denth ta lesik. Se, hidast ta nu velit.",
      "pace": 0.95,
      "gap": 300
     }

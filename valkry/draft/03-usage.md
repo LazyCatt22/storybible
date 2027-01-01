@@ -68,7 +68,7 @@ I know granny I know
 | | name | how they ask | how much is said |
 |---|---|---|---|
 | strangers | none asked, none offered | a reason first, then the question | whole sentences |
-| neighbours | the trade in front of the name, `Hollurm Maren` | `mo` | a good deal, round the edges |
+| neighbours | the trade in front of the name, `Hollurm Renth` | `mo` | a good deal, round the edges |
 | friends | a nickname | no `mo` | insults |
 | a family | the kin word | `ta ... mo` down, `mo` up | orders, and what was really meant a day later |
 | long married | none | half a sentence | less each year |
@@ -169,17 +169,17 @@ B: Thaddun ve' ma grelth ve he kodrulsh. Hudrond, hudrond, hudrond. Ve' hudrond 
 father me all day PAST CAUSE work roof roof roof I roof NEG AGAIN want see
 "Father had me working all day. Roof, roof, roof. I never want to see a roof again."
 
-A: Te thol. Khe, Maren la kho ve dur ho.
-COP void BUT Maren at there PAST there.is SEEN
-"Void. But Maren was there. I saw her."
+A: Te thol. Khe, Renth la kho ve dur ho.
+COP void BUT Renth at there PAST there.is SEEN
+"Void. But Renth was there. I saw her."
 
 B: Ko. Se ka?
 INFERRED AND Q
 "Oh. And?"
 
-A: Se ka! Sa ve hesit: Reskar la ke dur ka? Me hullom ve hesit khe, ve hesit.
-AND Q she PAST ask Reskar at which there.is Q by quiet PAST ask BUT PAST ask
-"And, he says! She asked, where's Reskar? She asked quietly, but she asked."
+A: Se ka! Sa ve hesit: Olvar la ke dur ka? Me hullom ve hesit khe, ve hesit.
+AND Q she PAST ask Olvar at which there.is Q by quiet PAST ask BUT PAST ask
+"And, he says! She asked, where's Olvar? She asked quietly, but she asked."
 
 B: To na kelivit. To nu na kelivit ka? Me tesh kransh ka?
 you NOW joke you NEG NOW joke Q by three tooth Q
@@ -499,9 +499,9 @@ O: Ve grelth Sevkar ve telik: sho grelth. Ve ve grelth ve telik: sho grelth.
 PAST day sergeant PAST speak FUT day PAST PAST day PAST speak FUT day
 "Yesterday the sergeant said tomorrow. The day before, she said tomorrow."
 
-R: Nhar nu te ullorm se, skond nu dur. Maren la ke dur ka?
-enemy NEG COP weary AND meat NEG there.is Maren at which there.is Q
-"The enemy isn't tired, and there's no meat. Where's Maren?"
+R: Nhar nu te ullorm se, skond nu dur. Renth la ke dur ka?
+enemy NEG COP weary AND meat NEG there.is Renth at which there.is Q
+"The enemy isn't tired, and there's no meat. Where's Renth?"
 
 O: La katirit. Ve' vha sa luggorm ve dorn se, sa gommon ve gath se, ve nu dovval.
 at stairs I to her stew PAST carry AND she bowl PAST take AND PAST NEG eat
@@ -528,7 +528,7 @@ good
 "Good."
 ```
 
-Nobody says what happened to Osari. One sentence says where Maren was standing, and the other man has it. The
+Nobody says what happened to Osari. One sentence says where Renth was standing, and the other man has it. The
 kindness is that they mean to lose.
 
 ### 5.8 A grieving house

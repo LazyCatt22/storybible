@@ -104,6 +104,8 @@ for a,b in pairs:
 for a,b in fix.items():
     newset[a]['v']=b; newset[a]['was']=a; rewrite(a,b)
 if __name__=='__main__':
+    if os.path.exists(os.path.join(D,'words-extra.json')) and '--again' not in sys.argv:
+        sys.exit('The merged list has been corrected by hand since (fixes.json, finish.py). Running this would undo that. Pass --again if you mean it.')
     print('from',len(E),'kept',len(keep),'| dropped for a double',len(DROP),'| held',list(HOLD),'| chains removed',len(GONE))
     print('pairs one sound apart before',len(pairs),'| words reshaped',len(changed))
     pool=base+[e['v'] for e in roots]; left=[(a,b) for a,b in itertools.combinations(sorted(set(pool)),2) if rules.twins(a,b) and not(a in base and b in base)]

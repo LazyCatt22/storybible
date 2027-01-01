@@ -243,11 +243,11 @@
   {
    "who": "Second soldier",
    "voice": "glassy",
-   "v": "La klurd ta hesh. Mu kar sa sho gath.",
+   "v": "La klurd ta lesik. Mu kar sa sho gath.",
    "en": "Leave them on the stone. Nobody will touch them.",
    "parts": [
     {
-     "v": "La klurd ta hesh.",
+     "v": "La klurd ta lesik.",
      "pace": 0.85,
      "gap": 700
     },

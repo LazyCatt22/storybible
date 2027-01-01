@@ -1,13 +1,13 @@
 {
  "id": "letter",
  "title": "Every word she wrote",
- "setting": "A street corner on a bright morning. An old man who cannot read has brought a letter to a young clerk who reads for a coin.",
+ "setting": "A street corner on a bright morning. An old man whose eyes have failed has brought a letter to a young clerk who reads for a coin.",
  "place": "street",
  "partner": {
   "name": "Old man",
   "label": "the old man with the letter",
   "voice": "buttery",
-  "brief": "An old roofer who never learned to read, with a letter from a daughter he threw out three years ago. A clerk read it to him kindly and he knew at once it was not her. Then she read him what was really there: every insult of it. He is overjoyed. He quotes the insults to anyone who will listen. The last line asked whether the roof still leaks. He knows he was wrong to shut that door and comes near to saying so, and then talks about the roof."
+  "brief": "An old roofer whose eyes have failed, with a letter from a daughter he threw out three years ago. A clerk read it to him kindly and he knew at once it was not her. Then she read him what was really there: every insult of it. He is overjoyed. He quotes the insults to anyone who will listen. The last line asked whether the roof still leaks. He knows he was wrong to shut that door and comes near to saying so, and then talks about the roof."
  },
  "lines": [
   {
@@ -132,11 +132,11 @@
   {
    "who": "Old man",
    "voice": "buttery",
-   "v": "Ve' kalisk nu krev khe, ve' nallom krev. Ha siritisk te gu solannan. To tu tond ve telik.",
-   "en": "I don't know how to read, but I know how to listen. This is a long paper. You've said very few words.",
+   "v": "Ve' nu thu ga kalisk khe, ve' ga nallom. Ha siritisk te gu solannan. To tu tond ve telik.",
+   "en": "I can't read any more, but I can hear. This is a long paper. You've said very few words.",
    "parts": [
     {
-     "v": "Ve' kalisk nu krev khe, ve' nallom krev. Ha siritisk te gu solannan. To tu tond ve telik.",
+     "v": "Ve' nu thu ga kalisk khe, ve' ga nallom. Ha siritisk te gu solannan. To tu tond ve telik.",
      "pace": 0.9,
      "gap": 500
     }
@@ -158,11 +158,11 @@
   {
    "who": "Old man",
    "voice": "buttery",
-   "v": "Ta kalisk. Sa ve skelsh lo ma tond.",
+   "v": "Ta kalisk. Sa ve savarit lo ma tond.",
    "en": "Read it. Every word she wrote.",
    "parts": [
     {
-     "v": "Ta kalisk. Sa ve skelsh lo ma tond.",
+     "v": "Ta kalisk. Sa ve savarit lo ma tond.",
      "pace": 0.88,
      "gap": 500
     }
@@ -293,11 +293,11 @@
   {
    "who": "Old man",
    "voice": "buttery",
-   "v": "Tha, sketh! To mev ve kalisk tho, ve' ve nerth: ha hanth rethast kar ve skelsh. Ve' ve nerth: sannul na ve dren se, rethast kar te mannarm.",
+   "v": "Tha, sketh! To mev ve kalisk tho, ve' ve nerth: ha hanth rethast kar ve savarit. Ve' ve nerth: sannul na ve dren se, rethast kar te mannarm.",
    "en": "Yes, she always does! When you read it the first time, I thought: somebody else wrote this. I thought: she's dead, and somebody else is being kind.",
    "parts": [
     {
-     "v": "Tha, sketh! To mev ve kalisk tho, ve' ve nerth: ha hanth rethast kar ve skelsh. Ve' ve nerth: sannul na ve dren se, rethast kar te mannarm.",
+     "v": "Tha, sketh! To mev ve kalisk tho, ve' ve nerth: ha hanth rethast kar ve savarit. Ve' ve nerth: sannul na ve dren se, rethast kar te mannarm.",
      "pace": 1.05,
      "gap": 200
     }
@@ -376,11 +376,11 @@
   {
    "who": "Old man",
    "voice": "buttery",
-   "v": "Ta skelsh: tha. Hudrond thu na hesivis. Ve' te gu lurth se, dralnalk te gu lethrond. So, sa ta vad, ta tathrend.",
+   "v": "Ta savarit: tha. Hudrond thu na hesivis. Ve' te gu lurth se, dralnalk te gu lethrond. So, sa ta vad, ta tathrend.",
    "en": "Write this: yes. The roof's still leaking. I'm very old, and the ladder's very tall. So let her come and mend it.",
    "parts": [
     {
-     "v": "Ta skelsh: tha. Hudrond thu na hesivis. Ve' te gu lurth se, dralnalk te gu lethrond.",
+     "v": "Ta savarit: tha. Hudrond thu na hesivis. Ve' te gu lurth se, dralnalk te gu lethrond.",
      "pace": 0.92,
      "gap": 600
     },
@@ -407,7 +407,7 @@
   {
    "who": "Old man",
    "voice": "buttery",
-   "v": "Se: la krend skork nu dur. Ne, ne, ne! Ta skelsh: krend te viladis. Ha hanth enik ta tathrend!",
+   "v": "Se: la krend skork nu dur. Ne, ne, ne! Ta savarit: krend te viladis. Ha hanth enik ta tathrend!",
    "en": "And: there's no lock on the door. No, no, no! Write this: the door's loose. Mend that too!",
    "parts": [
     {
@@ -416,7 +416,7 @@
      "gap": 700
     },
     {
-     "v": "Ne, ne, ne! Ta skelsh: krend te viladis. Ha hanth enik ta tathrend!",
+     "v": "Ne, ne, ne! Ta savarit: krend te viladis. Ha hanth enik ta tathrend!",
      "pace": 1.05,
      "gap": 600
     }

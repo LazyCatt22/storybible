@@ -266,9 +266,9 @@ To su ve' gu krev.
 you from me much know
 "You know more than I do."
 
-Reskar su ma kar ve gu vorth.
-Reskar from all one PAST much fight
-"Reskar fought hardest of anyone."
+Olvar su ma kar ve gu vorth.
+Olvar from all one PAST much fight
+"Olvar fought hardest of anyone."
 ```
 
 There is no *less*. The speaker turns it round and says who has more. **The same as** is `khu`,
@@ -437,9 +437,9 @@ soothe soothe pain NOW stop
 A name is called by saying it twice. It is never lengthened.
 
 ```vk
-Maren, Maren! Vha ha ta vad!
-Maren Maren to here ORDER come
-"Maren! Come here!"
+Renth, Renth! Vha ha ta vad!
+Renth Renth to here ORDER come
+"Renth! Come here!"
 
 Tullam, tullam! Ta skar!
 child child ORDER stop
@@ -545,9 +545,9 @@ Sa ve grelth, ne, ve ve grelth ve vad.
 he PAST day no PAST PAST day PAST come
 "He came yesterday, no, the day before."
 
-Reskar, ne, Osari ve telik.
-Reskar no Osari PAST speak
-"Reskar said so. No, Osari did."
+Olvar, ne, Osari ve telik.
+Olvar no Osari PAST speak
+"Olvar said so. No, Osari did."
 
 Tesh, ne, vor tullam ve vad.
 three no four child PAST come
@@ -601,21 +601,21 @@ at PAST day which thing PAST there.is Q
 sentence, until a name is said again. Neither shows whether the person is a man or a woman.
 
 ```vk
-Reskar Othen ve dorn.
-Reskar Othen PAST carry
-"Reskar carried Othen."
+Olvar Sarth ve dorn.
+Olvar Sarth PAST carry
+"Olvar carried Sarth."
 
 Le ve dren.
 OTHER PAST die
-"Othen died."
+"Sarth died."
 
 Sa le ve nu hesh.
 he OTHER PAST NEG abandon
-"Reskar did not leave him."
+"Olvar did not leave him."
 
 Sa da le sarn dorn.
 he of OTHER name carry
-"Reskar carries his name."
+"Olvar carries his name."
 ```
 
 The first person named is `sa`, and the second is `le`, in whatever role. *Sa sa* is still *himself*
@@ -680,9 +680,9 @@ Ha hunnal te da da to ommal hunnal ka?
 this house COP of of you mother house Q
 "Is this your mother's house?"
 
-Da da Reskar gavvom neris te ke hanth ka?
-of of Reskar son name COP which thing Q
-"What's Reskar's son's name?"
+Da da Olvar gavvom neris te ke hanth ka?
+of of Olvar son name COP which thing Q
+"What's Olvar's son's name?"
 ```
 
 ---
@@ -823,6 +823,9 @@ the functions stay.
 | `terisk` cord | what is tied: wood, stalks, cloth | one cord goes round one load |
 | `stulth` head | animals | a herd is counted by what shows above it |
 | `gummal` mouth | people to be fed | a household is counted by what it must find |
+| `tuggon` cup | liquids, by the cup | what is poured is counted by what it is poured in |
+| `dilist` pair | what comes in twos | boots, gloves, eyes |
+| `kevisk` slice | bread, meat, fruit | what is cut is counted by the cut |
 
 ```vk
 Dav lekh sarisk ta dorn vad.
@@ -1157,6 +1160,9 @@ I this thing to you seven time PAST speak
 "I've told you that seven times."
 ```
 
+**Ago and first.** `mev` after a length of time is *ago*: *dekh grelth mev*, ten days ago. At the head of a
+sentence with a stop it is *first*: *Mev, hamuvvarm ta thend.*
+
 `Vo.` may stand alone as `Ho.` and `Ko.` do: *So I was told.* `Silanak.` and `Nusilanak.`, always and
 never, may stand alone too.
 
@@ -1324,44 +1330,44 @@ in front of it. *Used to* is the past of *often*.
 
 ### 8.5 Only, also, enough
 
-The words themselves come with the vocabulary. This is where they sit.
+`rasit` is *only*, `enik` is *also* and `radak` is *enough*. This is where they sit.
 
-**[ONLY] and [ALSO] stand in front of the phrase they pick out,** outside everything else in it, or in
+**rasit and enik stand in front of the phrase they pick out,** outside everything else in it, or in
 front of the verb particles when they pick out the act. They follow the first law: what stands to the
 left reaches over what stands to the right.
 
 ```vk
-[ONLY] dav sikat la ve' dur.
-[ONLY] two coin at me there.is
+Rasit dav sikat la ve' dur.
+rasit two coin at me there.is
 "I've only got two coins."
 
-Ve' [ONLY] na velit.
-I [ONLY] NOW look
+Ve' rasit na velit.
+I rasit NOW look
 "I'm only looking."
 
-[ALSO] da ve' ommal ve vad.
-[ALSO] of me mother PAST come
+Enik da ve' ommal ve vad.
+enik of me mother PAST come
 "My mother came too."
 
-Sa la kelistark kelist se, [ALSO] krevend.
-she at trade.place trade AND [ALSO] teach
+Sa la kelistark kelist se, enik krevend.
+she at trade.place trade AND enik teach
 "She trades at the market, and she teaches as well."
 ```
 
-**[ENOUGH] is an amount, like `gu` and `tu`.** It stands in front of a noun, after `te`, or alone. With
+**radak is an amount, like `gu` and `tu`.** It stands in front of a noun, after `te`, or alone. With
 `de` in front of it, it is *enough to*.
 
 ```vk
-[ENOUGH] hollurm dur ka?
-[ENOUGH] bread there.is Q
+Radak hollurm dur ka?
+radak bread there.is Q
 "Is there enough bread?"
 
-Ha hunnal summorm sevh de, mavvul te [ENOUGH].
-this house warm hold SO.THAT stove COP [ENOUGH]
+Ha hunnal summorm sevh de, mavvul te radak.
+this house warm hold SO.THAT stove COP radak
 "The stove's enough to keep this house warm."
 
-[ENOUGH]! Ta skar!
-[ENOUGH] ORDER stop
+Radak! Ta skar!
+radak ORDER stop
 "That's enough! Stop it!"
 ```
 
@@ -1389,36 +1395,32 @@ which much count Q
 "What does the count come to?"
 ```
 
-**The tool: verb + `-lekh`** [SHAPE TO CONFIRM]. The thing the act is done with, where `-kar` is the
-one who does it. `lekh` is the hand: a tool is a hand for one job. The result is a common noun and is
-counted directly. *krelklekh*, a key; *mollanlekh*, a cup; *grunthlekh*, a spade. The first draft had
-`-darn`, and its root has gone.
+**The tool: verb + `-rel`.** The thing the act is done with, where `-kar` is the one who does it. It is
+`trelsh`, a tool, worn down; after a verb in `r` it keeps its old `t`. The result is a common noun and
+is counted directly. *skelshrel*, a knife; *grunthrel*, a spade; *skartrel*, a brake. Many everyday tools
+have words of their own, as a key is *kinis* and a cup is *tuggon*.
 
 ```vk
-Da ve' krelklekh la ke dur ka? Ve' sa la ha ve sevh.
-of me open.tool at which there.is Q I it at here PAST hold
-"Where's my key? I had it here."
+Da ve' skelshrel la ke dur ka? Ve' sa la ha ve sevh.
+of me cut.tool at which there.is Q I it at here PAST hold
+"Where's my knife? I had it here."
 
-Dav mollanlekh ta dorn vad se, khu ve' ta nold.
-two drink.tool ORDER carry come AND beside me ORDER sit
-"Bring two cups and sit with me."
-
-Ha grunthlekh te da skalkar khe, sa sa nusketh ve thu lonnom.
+Ha grunthrel te da skalkar khe, sa sa nusketh ve thu lonnom.
 this dig.tool COP of neighbour BUT he it never PAST AGAIN want
 "This spade is the neighbour's, but he has never once asked for it back."
 ```
 
-**The place: verb or noun + `-tark`** [SHAPE TO CONFIRM]. The ground where a thing goes on. `tark`
+**The place: verb or noun + `-tark`.** The ground where a thing goes on. `tark`
 is ordinary ground and `thar` is ground held, so `-tark` is a place where people do something and
 `-thar` stays an institution. *kelistark*, a market, from `kelist`, with the two `t` run into one;
-*sommultark*, a bed.
+*somtark*, a bed.
 
 ```vk
 Ve' vha kelistark na drok. To ke hanth lonnom ka?
 I to trade.place NOW go you which thing want Q
 "I'm going to the market. What do you want?"
 
-Tullam la sommultark dur khe, sa thu nu sommul.
+Tullam la somtark dur khe, sa thu nu sommul.
 child at sleep.place there.is BUT he AGAIN NEG sleep
 "The child's in bed, but he still isn't asleep."
 
@@ -1427,7 +1429,7 @@ trade.place NOW day NEG open
 "The market isn't open today."
 ```
 
-**The undoing: `su-` + verb** [SHAPE TO CONFIRM]. It takes an act back. `su`, out of, leans on the
+**The undoing: `su-` + verb.** It takes an act back. `su`, out of, leans on the
 verb and fuses, as `du` and `nu` did before it. `nu-` still means the thing is not so, and `su-`
 means it was so and has been undone. `or-` stays closed: it has one word, and the word is `ordren`.
 *suglonsh*, unfasten; *susommul*, wake.
@@ -1566,9 +1568,9 @@ A: Ta skar. To te ke kar ka?
 ORDER stop you COP which one Q
 "Stop. Who are you?"
 
-B: Ve' te Reskar. Da ve' dekkar la ha skalth vesh.
-I COP Reskar of me squad at this wall stand
-"I am Reskar. My squad stands on this wall."
+B: Ve' te Olvar. Da ve' dekkar la ha skalth vesh.
+I COP Olvar of me squad at this wall stand
+"I am Olvar. My squad stands on this wall."
 
 A: Ta vad.
 ORDER come
@@ -1781,7 +1783,7 @@ said today as *Ve' to ve gu hovvam*, I waited and waited for you.
 
 ### 11.2 Two friends at a door
 
-Maren has come to Osari's house with a borrowed tool.
+Renth has come to Osari's house with a borrowed tool.
 
 ```vk
 M: Osari, Osari! To la ha dur ka? Ve' la da to krend na hovvam se, hesisk te gu glersh.
@@ -1796,9 +1798,9 @@ M: Ve' nu ga gu hovvam. Da to trelsh thu thend de, ve' ve vad khe, ve' vha to en
 I NEG CAN much wait of you tool AGAIN give SO.THAT I PAST come BUT I to you one thing FUT speak
 "I can't stay long. I came to give you your tool back, but there's something I've got to tell you."
 
-O: Eth! Ve' sa tesh dekhnoth ve hovvam se, vha ma kar ve telik: Maren sa ve dovval.
-breath I it three ten.night PAST wait AND to all one PAST speak Maren it PAST eat
-"Ah! I've waited thirty nights for that, and I've been telling everyone Maren ate it."
+O: Eth! Ve' sa tesh dekhnoth ve hovvam se, vha ma kar ve telik: Renth sa ve dovval.
+breath I it three ten.night PAST wait AND to all one PAST speak Renth it PAST eat
+"Ah! I've waited thirty nights for that, and I've been telling everyone Renth ate it."
 
 M: Hu, hu. Sa ve do krosh se, ve' sa ve lannum sevh. Ve grelth thu ve... ne, ta velit mo.
 laugh laugh it PAST UNDERGO break AND I it PAST tend hold PAST day AGAIN PAST no ORDER look ASK
@@ -1930,8 +1932,8 @@ B: To sa ve nallom ka?
 you it PAST hear Q
 "Did you hear it?"
 
-A: Ve' hesisk ve nallom. Ve' vha ve' ve telik: sa te hesisk. Ve' sa tesh khem ve telik.
-I wind PAST hear I to me PAST speak it COP wind I it three moment PAST speak
+A: Ve' hesisk ve nallom. Ve' vha ve' ve telik: sa te hesisk. Ve' sa tesh arinak ve telik.
+I wind PAST hear I to me PAST speak it COP wind I it three time PAST speak
 "I heard wind. I told myself it was wind. I told myself that three times."
 
 B: So, vha Korvuun ta rethak. Sa thu nu vad tho, du' krend me terisk sho sevh.
@@ -2181,5 +2183,5 @@ particles now often follow.
 8. If `stulth`, `gummal`, `terisk`, `mollan`, `dovval` or `lekh` change again, the new words take over
    their places as measures. `mev` and `sul`, before and after, are marked high, and ordinary people
    need them every day.
-9. [ONLY], [ALSO] and [ENOUGH] have places (8.5) and wait for words. In `words/*.json` the checker reads
-   a `pos` of `adv` or `foc` as sitting where [ONLY] sits, and `quant` as sitting where [ENOUGH] sits.
+9. rasit, enik and radak have places (8.5) and wait for words. In `words/*.json` the checker reads
+   a `pos` of `adv` or `foc` as sitting where rasit sits, and `quant` as sitting where radak sits.

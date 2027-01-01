@@ -14,6 +14,9 @@ CORPUS.md and is kept for the carved hand and for testing the attested lines aga
 import re, sys, os
 H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [H, os.path.join(H, 'sound')]
 import base, lexicon, rules
+for _n in ('Renth','Sarth','Olvar','Devansh','Cindrel'): base.NAMES.add(_n) if isinstance(base.NAMES,set) else base.NAMES.append(_n)
+base.NAMES_LC={x.lower() for x in base.NAMES}
+FULL_TENSE={(),('ve',),('na',),('sho',),('na','ve'),('ve','na'),('na','sho'),('ve','sho'),('sho','ve'),('ve','na','ve'),('sho','na'),('sho','na','ve')}
 
 NEW   = {'ga','thu','le','khe','de','se','vhe','va','hu','lu','vhu'}
 OLDP  = set("da do du ge go gu ha he ho ka ke kha kho khu ko la lo ma me mo mu na ne nu "
@@ -25,7 +28,7 @@ EVID  = {'ho','vo','ko'}
 PRON  = {"ve'","du'",'to','sa','le'}
 TIMEN = {'grelth','noth','stend','dekhnoth','tunnorm','thern','nothskar','novhad','mev','sul',
          'korthnoth','khem','olknoth','denirask','nikisit','arinak'}
-ALWAYS= {'sketh','nusketh','silanak','nusilanak'}
+ALWAYS= {'sketh','nusketh','silanak','nusilanak','mevlast','rathest'}
 MEAS  = {'hanth','lekh','mollan','dovval','gummal','stulth','terisk','sarn'}
 GEN   = {'vaeleth','shurneth'}
 ORDER = {'ta':0,'mo':0,'kha':1,'ve':3,'na':3,'sho':3,'nu':4,'he':5,'do':5,'ga':6,'thu':7,'gu':8}
@@ -231,7 +234,7 @@ class Clause:
         for f in (s.np,s.pp,s.timep):
             for j in f(i):
                 r=w[j:]
-                if r in ([],['ka'],['tha'],['ne'],['ne','ka'],['tha','ka']): return 'phrase'
+                if r in ([],['ka'],['tha'],['ne'],['ne','ka'],['tha','ka'],['ho'],['vo'],['ko'],['ko','ne'],['vo','ne']): return 'phrase'
         return None
 
 def matched(t):
@@ -301,6 +304,13 @@ def validate(text, register='talk', show=False):
         if p is None:
             if not (fr and register!='cant' or fr=='phrase' and len(u)==1): f.append(f"NO PARSE: '{' '.join(u)}'")
         else:
+            ten=tuple(x for x in p[1] if x in TENSE)
+            if ten not in FULL_TENSE: f.append(f"TENSE: '{' '.join(ten)}' is no stack")
+            if 'ta' in p[1] and 've' in ten: f.append('TENSE: an order in the past')
+            lo=[x.lower() for x in u]
+            when={lo[i] for i in range(len(lo)-1) if lo[i] in ('ve','sho') and lo[i+1] in TIMEN and (i==0 or lo[i-1] not in REL|{'da'})}
+            if when=={'sho'} and ten==('ve',): f.append('TENSE: tomorrow, with a past verb')
+            if when=={'ve'} and ten==('sho',): f.append('TENSE: yesterday, with a coming verb')
             core=[ORDER[x] for x in p[1] if x!='thu']
             if core!=sorted(core): f.append(f"note: '{' '.join(p[1])}' is a scope reading (3.1), not an error")
     return f+(heavy(text) if register=='talk' else [])
