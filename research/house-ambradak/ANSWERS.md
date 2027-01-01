@@ -22,4 +22,6 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 
 5. **Where does it first enter the saga?** Left open, by his choice.
 
-6. **How are land and sea laid out?** His own answer, settled while talking it over: the belt is a ring round the planet's middle, with ice on both sides. Meltwater runs into one long, narrow sea (or a chain of big lakes) down the middle, with land on either side. A traveller could go all the way round and would always have ice to the north and south. The width he was told was "a few hundred miles"; the planet research has about 3,000 miles. Width still to be settled.
+6. **How are land and sea laid out?** His own answer, settled while talking it over: the belt is a ring round the planet's middle, with ice on both sides. Meltwater runs into one long, narrow sea (or a chain of big lakes) down the middle, with land on either side. A traveller could go all the way round and would always have ice to the north and south.
+
+   **6b. How wide is the belt?** B. About three thousand miles.
