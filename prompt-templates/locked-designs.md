@@ -173,7 +173,7 @@ Human anchor sref (see midjourney-template.md), painterly-realistic, matched to 
 
 ## THE DRAG LINE WIELDER (name not decided)
 
-**Role:** a Relic wielder. Her power is Drag Line (see `shortlisted-powers.md`). Name, House and history are the author's to decide.
+**Role:** a Relic wielder. Her power is Drag Line (see `shortlisted-powers.md`). She is from **House Virell**. Her name and history are the author's to decide.
 
 **Reference image:** `concept-images/drag-line-wielder-REFERENCE.png`. Every new image of her starts from this one.
 

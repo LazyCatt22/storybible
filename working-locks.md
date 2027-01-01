@@ -877,3 +877,13 @@ The apex of the Inquisition — answers to Saa and the Sevhar (Saa the final say
 - Local Watch variation across Full vs Ward worlds; the Enforcement-Arm/Inquisition jurisdiction rules; how the three intelligence directorates coordinate; where Vesren sits exactly.
 - Inquisition: further uniform detail as desired; whether Judge-Inquisitors carry a rod/blade of office; the Register's and seal's mechanics.
 - The geared/armed Judge-Inquisitor variant (field kit) — started, never finalized; open question whether it's wanted given the Enforcer already IS the armed field rank.
+
+---
+
+## 15. The Relic wielders and their Houses (agreed in conversation, not yet in the bible)
+
+- **The Drag Line wielder is from House Virell.** Virell's Relic is hers. Her power is in `shortlisted-powers.md` and her look is in `prompt-templates/locked-designs.md`.
+
+### Open
+- Her name, her history, and how a House that is born for war sees her.
+- The Dead Stop wielder's House.
