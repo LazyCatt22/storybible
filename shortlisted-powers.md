@@ -44,12 +44,11 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 - **Haul has a speed.** Nobody is dragged back faster than they came.
 - **Crowds make it harder.** In a busy place the ropes lie on top of each other, and finding one person's takes longer. The same crowd gives the wielder more people to tie.
 - **A knot can be beaten from inside,** but only if everyone in it steps the same way at the same moment.
-- **A knot does not last.** The wielder can untie it whenever they choose. Otherwise it comes undone by itself after twenty-four hours, and sooner the more people are tied in it.
+- **A knot does not last.** The wielder can untie it whenever they choose. Otherwise it comes undone by itself, and sooner the more people are tied in it: twenty-four hours for two people, about one hour for a whole army.
 - **The rope can be broken** by faster-than-light travel, or by one of Devansh's jumps.
 - **A Splice needs a real path.** Somebody must have walked it.
 
 **Still open**
-- How quickly a knot of thousands comes undone.
 - Whether the wielder leaves a rope too.
 
 ---
@@ -64,7 +63,7 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 - **They choose what it stops against,** and there are two choices.
   - **Against the ground.** The thing stays exactly where it is, as if fixed in the air. It does not fall, and it cannot be pushed aside.
   - **Against the star.** The thing stops moving with the planet. The planet rushes on without it, so to anyone standing there it seems to shoot away at enormous speed.
-- **It works on anything, living or not.** The wielder can stop a human being.
+- **It works on anything, living or not.** The wielder can stop a human being. Everything in them stops too: organs, blood and bones.
 - **Letting go gives the movement back.** When the wielder releases a thing, it goes on with whatever it was doing before.
 
 **The abilities**
@@ -75,7 +74,6 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 
 **What it looks like**
 - A thing held against the ground is perfectly steady, with nothing holding it up.
-- A thing left behind is gone at once. There is a white line in the air, then a clap.
 - When much power is being used, the wielder stands among many hanging objects.
 
 **Limits**
@@ -85,4 +83,41 @@ says how the power works. It does not say who has it, how a fight goes, or what 
 - **Thirty things at once.** There is no limit on size. They can stop a planet. A planet stopped against its star has nothing keeping it in orbit, and it falls into the star.
 
 **Still open**
-- Whether a person held against the ground can still breathe, think and speak.
+- Whether a person who is stopped comes back alive and unharmed when they are released.
+
+---
+
+## 3. Tidemarks (being worked on)
+
+**In one line.** Anything that repeats the same action gets better at it, and then wears out and breaks. This wielder makes that happen in minutes.
+
+**How it works**
+- **Practice and wear are the same thing.** Repeating an action makes a person or a thing better at it. Repeating it too much wears them out. Normally this takes years.
+- **The wielder speeds it up by counting.** They watch an action being repeated and count each one aloud. Every repeat they count does the work of many.
+- **It always goes in the same order.** First better, then worse, then broken. The target is at its best at about a hundred and breaks at about three hundred. The wielder cannot skip to the end.
+- **It has to be the same action.** If the target does something different, the count starts again.
+- **It works on people and on things:** a body, a weapon, a machine, a building.
+- **One count can cover many.** When a large number of them make the same action together, they are all counted at once.
+
+**The abilities**
+- **Drill.** They count an action and stop at its best. The target has years of practice in a short time.
+- **Tire.** They keep counting past the best. The target gets worse, cracks, and breaks.
+- **Leave it on its last.** They stop one short of breaking and walk away. It looks sound, and it breaks the next time it is used.
+- **Finish.** They touch someone who has begun a well-practised action, and that person's body carries on and completes it, whether they want to or not.
+- **Soften.** They hold a hand on a person or a thing and wipe the repeats away. The damage goes, and so does the skill.
+
+**What it looks like**
+- Pale curved lines spread across whatever is being counted, one after another, like the marks a tide leaves on a beach. The more lines there are, the closer it is to breaking.
+- The wielder can be heard counting.
+
+**Limits**
+- **They must see the action and be able to count it.** Anything that repeats too fast to count is out of reach.
+- **They have to get past the target's best.** Before it breaks, it is better than it has ever been.
+- **It needs repetition.** Something done only once cannot be counted.
+- **It works only on what has been learnt.** It cannot be used on a heartbeat or a breath.
+- **Sleep clears a living body.** A full night's sleep removes both the damage and the improvement. A person keeps what they gained only if they were stopped at their best, and only in one action.
+- **Soften takes time.** They have to keep their hand there for ten slow breaths.
+
+**Still open**
+- How large it can go.
+- Whether Finish belongs in this power.
