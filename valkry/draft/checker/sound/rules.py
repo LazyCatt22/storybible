@@ -1,45 +1,5 @@
 import json, re
-RULES = json.loads(r'''
-{
- "digraphs": ["kh","th","sh","vh","nh","rr","ae","uu"],
- "vowels": ["a","e","i","o","u","ae","uu"],
- "shares": ["3 Verbs","4 Home","5 World","6 Work","7 Mind"],
- "High": {
-   "begin": ["","d","dr","g","h","k","kh","kr","l","m","n","nh","s","sk","t","th","v","vh"],
-   "begin_closed": {"sh":["shurn"], "nh":["nhar"]},
-   "vowels": ["a","e","o","u"],
-   "vowels_closed": {"ae":["vael"], "uu":["thuun","korvuun"]},
-   "end": ["r","n","l","d","k","kh","th","sh","v","vh","rn","ln","rth"],
-   "end_closed": {"rr":["norr"], "nn":["drenn"]},
-   "shape": "B V E"
- },
- "First": {
-   "begin": ["","t","k","d","g","h","s","n","l","th"],
-   "begin_cluster": ["gr","kr","dr","tr","thr","kl","gl","sk","st"],
-   "light": ["t","k","d","g","h","s","n","l","m"],
-   "vowels": ["a","e","o","u"],
-   "end": ["lk","rk","ld","rd","nd","lth","nth","lsh","rsh","nsh"],
-   "shape": "B V E | light V cluster V E"
- },
- "Second": {
-   "begin": ["","m","n","l","d","g","h","k","t","v","s","th"],
-   "light": ["t","k","d","g","h","s","n","l","m"],
-   "middle": ["mm","nn","ll","vv","dd","gg"],
-   "vowels": ["a","o","u"],
-   "end": ["m","n","l","rm","lm"],
-   "shape": "B V middle V E | light V B V middle V E"
- },
- "Third": {
-   "begin": ["","r","t","k","s","v","l","n","d","h","m","th"],
-   "middle": ["t","k","s","v","l","r","n","d","m","th"],
-   "vowels": ["i","e","a"],
-   "end": ["s","t","k","sk","st"],
-   "needs": "an i somewhere, or r at the front",
-   "shape": "B V middle V E | B V middle V middle V E",
-   "one_syllable_exception": ["rulth"]
- }
-}
-''')
+RULES = json.load(open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)),"rules.json")))
 V = set(RULES["vowels"])
 HI, FI, SE, TH = (RULES[x] for x in ("High","First","Second","Third"))
 

@@ -126,7 +126,7 @@ An English voice will read these wrongly. The checker in Part 8 refuses them in 
 
 Also avoid: words that spell or sound like English ones, and anything close to a rude word in a
 language readers are likely to know. Hindi and Urdu are on that list with English: no `lund`, `gand`,
-`rand` or `chut` anywhere in a word. Say each word aloud in an English accent before keeping it.
+`rand`, `hagg` or `chut` anywhere in a word. Say each word aloud in an English accent before keeping it.
 
 ---
 
@@ -203,7 +203,7 @@ like tools.
 | `kland` * | metal, iron | `storsh` * | a river |
 | `trelsh` * | a tool | `grunth` * | to dig |
 | `tark` | the ground underfoot | `thunsh` * | to fall |
-| `trand` * | a day | `magrund` † | a mountain |
+| `grelth` * | a day | `magrund` † | a mountain |
 | `thalk` | the foot | `dakrulk` † | a hammer |
 | `kransh` * | a tooth | `kodrelth` † | an anvil |
 | `gulsh` * | the throat | `gothrunsh` † | thunder |
@@ -250,7 +250,7 @@ people in it.
 | `mavvul` * | fire in a stove | `lamullan` † | a cradle |
 | `vallon` * | water | `hollurm` † | bread |
 | `dovval` * | to eat, a meal | `luggorm` † | a stew |
-| `mollan` * | to drink, a drink | `haggulm` * | weariness |
+| `mollan` * | to drink, a drink | `ullorm` * | weariness |
 | `naggul` * | hunger | `tovvan` † | a companion |
 | `sommul` * | sleep, to sleep |  |  |
 
@@ -547,7 +547,7 @@ fall much further. (The earlier report gave 95% for the old set. It counted a sl
 | `gond` | `hanth` | a thing, a matter | `skath` | `skelsh` | to cut, to inscribe |
 | `gurkh` | `dreld` | fear, to fear | `thand` | `glersh` | cold |
 | `gurth` | `skalth` | a wall | `thokh` | `glonsh` | to shut |
-| `dorth` | `trand` | a day | `thurd` | `drunsh` | a hull |
+| `dorth` | `grelth` | a day | `thurd` | `drunsh` | a hull |
 | `helth` | `stend` | a watch, a shift | `torkh` | `stalsh` | to throw |
 | `kend` | `krend` | a door, a gate | `tulk` | `trulk` | to pull |
 | `kheld` | `lunth` | to hide | `vand` | `drond` | a deck |
@@ -566,7 +566,7 @@ fall much further. (The earlier report gave 95% for the old set. It counted a sl
 | old | new | meaning | old | new | meaning |
 |---|---|---|---|---|---|
 | `daln` | `lonnul` | an orphan | `molth` | `mollum` | grief, to weep |
-| `dolth` | `haggulm` | weariness | `mulk` | `nallom` | to hear |
+| `dolth` | `ullorm` | weariness | `mulk` | `nallom` | to hear |
 | `galk` | `gavvom` | a son | `murth` | `gummal` | the mouth |
 | `gorn` | `thaddun` | father | `nulth` | `naggul` | hunger |
 | `helk` | `hunnal` | a house | `soth` | `lannum` | to heal, to tend |
@@ -634,7 +634,7 @@ Every other coined compound keeps its form, because its parts did.
 - **`gond` → `hanth`, a thing.** `ke gond` is how the language asks *what*, so it becomes `ke hanth`. The old form
   is the name of a real people of India, and it sat one sound from `tond`, a word.
 - **`nek` → `sterk`, to refuse.** The flat refusal is now `Sterk.` The old form is the English word *neck*.
-- **`dorth` → `trand`, a day.** Yesterday is `ve trand`, tomorrow `sho trand`.
+- **`dorth` → `grelth`, a day.** Yesterday is `ve grelth`, tomorrow `sho grelth`.
 
 Others went for the same reason: `kurd` is a real people; `thand` is the Hindi word for cold, meaning
 cold; `vond` is the Dutch for *found*, meaning find; `sulk`, `mesh` and `darn` are English words.
@@ -767,7 +767,7 @@ One-syllable endings and longer ones together. **Full, add nothing:** -alk (dalk
 
 ### 7.5 Words already taken
 
-da, dakh, dakrulk, dalk, dannom, dansevh, dav, davvekh, deddav, deddekh, dekh, dekhnoth, dekkar, dekken, dettesh, do, dorn, dornkar, dorsh, doth, dovval, dral, drath, Drathskar, dreld, dremmol, dren, drendorn, drenharn, drenkhar, drenlurth, Drennar, Drennvar, Drennvurn, drensevh, drenthar, drenvad, drenvhen, Drevath, Drevathar, Drevhar, drok, drond, drostend, drud, drunsh, du, du', Dukhar, dulk, dur, en, eth, Ethvurn, galth, gan, gandrath, ganhar, gankar, gankherth, gansarn, gath, gathkhar, gathvhen, gavvom, ge, glenth, glersh, glonsh, go, gothrunsh, grald, grunth, gu, gulsh, gummal, ha, haggulm, hakilik, halk, halunnom, Halvethun, hanth, harn, havisat, he, hekh, hesh, heshkar, hesisk, ho, hollurm, hov, hov-hov, hovvam, hullom, huln, hulsh, hunnal, ka, kadrunth, kalisk, kar, Karvurn, ke, kelist, keravis, kerimat, kesh, kha, khar, Kharthar, Kharvurn, Kharvurn-en, Kharvurn-thuun, khem, kherth, kho, khu, kland, klonth, klorsh, klurd, ko, kodrelth, korth, korthnoth, Korven, Korvuun, Korvuun-en, kransh, krelk, krend, kretark, krev, krevend, krevgath, krosh, kullum, kuln, la, lamullan, lan, Lan-kar, Lan-kary, lannum, lannumkar, larsh, lavvam, lekelsh, lekh, lo, lonhar, lonnom, lonnul, loskalth, luggorm, lunth, lurth, ma, magrund, marth, Marthar, Marthar-en, Marthar-kar, Marthar-thuun, Marthar-vurn, Marthuun, Marthuunvurn, mavvul, me, mev, mo, mollan, mollum, moln, motrelsh, mu, mun, na, naggul, nal, nalk, nallom, nalth, namommal, naskorsh, ne, nelsh, neris, nerth, nhar, nhargan, nharvhen, nharvol, nimmol, nold, norr, norrvor, noth, Nothkar, Nothkhar, nothskar, Nothvurn, novhad, nu, nugan, nukhar, nukharvhen, nukrend, nukrev, nulekh, nusarn, nusketh, nutivast, nutond, nuvelit, nuvesh, nuvvom, olknoth, ommal, ordren, resinak, rethak, rilithat, rinat, rinisk, rivask, rulth, sa, sald, salidak, salkar, sannul, sarisk, sarn, sarnkorth, sarnthar, sarnvesh, sav, savik, sekh, selikast, selk, Sev, sevh, Sevhar, Sevkar, Sevthuun, Sevthuunvurn, Sevvurn, sho, shurn, shurneth, Shurnhesh, shurnkar, shurnsald, shurnvhen, sikat, skalhar, skalkar, skalth, skar, skarsh, skelsh, skenth, skern, skernkhar, sketh, skov, skurth, so, soln, sommul, sovvon, stalsh, stend, sterk, storsh, stulth, su, sul, summorm, ta, tarikit, tark, te, telik, terisk, tesh, tha, thaddun, thalarsh, thalk, thar, Tharen, Tharven, Tharvurn, thend, thern, thersh, theshkar, tho, thol, thrund, thunsh, thurk, thush, tilisat, tirik, tirivis, tivast, tivastvhen, to, tolsh, tond, tor, Torvurn, tovh, tovvan, tovveth, trand, trelsh, tronth, trulk, tu, tullam, tunnorm, vad, vael, Vaeleth, Vaelkar, vaellekh, Vaeltharn, Vaelthuun, vaelvesh, vakkar, Valkar, Valkry, vallon, ve, ve', Velakhar, velit, velitkar, veln, Velnvurn, vesh, vesh-en-vesh, veshkrend, Veshvurn, vha, vhen, vikask, visanat, vo, vol, vor, vorth, vos, vurn
+da, dakh, dakrulk, dalk, dannom, dansevh, dav, davvekh, deddav, deddekh, dekh, dekhnoth, dekkar, dekken, dettesh, do, dorn, dornkar, dorsh, doth, dovval, dral, drath, Drathskar, dreld, dremmol, dren, drendorn, drenharn, drenkhar, drenlurth, Drennar, Drennvar, Drennvurn, drensevh, drenthar, drenvad, drenvhen, Drevath, Drevathar, Drevhar, drok, drond, drostend, drud, drunsh, du, du', Dukhar, dulk, dur, en, eth, Ethvurn, galth, gan, gandrath, ganhar, gankar, gankherth, gansarn, gath, gathkhar, gathvhen, gavvom, ge, glenth, glersh, glonsh, go, gothrunsh, grald, grunth, gu, gulsh, gummal, ha, ullorm, hakilik, halk, halunnom, Halvethun, hanth, harn, havisat, he, hekh, hesh, heshkar, hesisk, ho, hollurm, hov, hov-hov, hovvam, hullom, huln, hulsh, hunnal, ka, kadrunth, kalisk, kar, Karvurn, ke, kelist, keravis, kerimat, kesh, kha, khar, Kharthar, Kharvurn, Kharvurn-en, Kharvurn-thuun, khem, kherth, kho, khu, kland, klonth, klorsh, klurd, ko, kodrelth, korth, korthnoth, Korven, Korvuun, Korvuun-en, kransh, krelk, krend, kretark, krev, krevend, krevgath, krosh, kullum, kuln, la, lamullan, lan, Lan-kar, Lan-kary, lannum, lannumkar, larsh, lavvam, lekelsh, lekh, lo, lonhar, lonnom, lonnul, loskalth, luggorm, lunth, lurth, ma, magrund, marth, Marthar, Marthar-en, Marthar-kar, Marthar-thuun, Marthar-vurn, Marthuun, Marthuunvurn, mavvul, me, mev, mo, mollan, mollum, moln, motrelsh, mu, mun, na, naggul, nal, nalk, nallom, nalth, namommal, naskorsh, ne, nelsh, neris, nerth, nhar, nhargan, nharvhen, nharvol, nimmol, nold, norr, norrvor, noth, Nothkar, Nothkhar, nothskar, Nothvurn, novhad, nu, nugan, nukhar, nukharvhen, nukrend, nukrev, nulekh, nusarn, nusketh, nutivast, nutond, nuvelit, nuvesh, nuvvom, olknoth, ommal, ordren, resinak, rethak, rilithat, rinat, rinisk, rivask, rulth, sa, sald, salidak, salkar, sannul, sarisk, sarn, sarnkorth, sarnthar, sarnvesh, sav, savik, sekh, selikast, selk, Sev, sevh, Sevhar, Sevkar, Sevthuun, Sevthuunvurn, Sevvurn, sho, shurn, shurneth, Shurnhesh, shurnkar, shurnsald, shurnvhen, sikat, skalhar, skalkar, skalth, skar, skarsh, skelsh, skenth, skern, skernkhar, sketh, skov, skurth, so, soln, sommul, sovvon, stalsh, stend, sterk, storsh, stulth, su, sul, summorm, ta, tarikit, tark, te, telik, terisk, tesh, tha, thaddun, thalarsh, thalk, thar, Tharen, Tharven, Tharvurn, thend, thern, thersh, theshkar, tho, thol, thrund, thunsh, thurk, thush, tilisat, tirik, tirivis, tivast, tivastvhen, to, tolsh, tond, tor, Torvurn, tovh, tovvan, tovveth, grelth, trelsh, tronth, trulk, tu, tullam, tunnorm, vad, vael, Vaeleth, Vaelkar, vaellekh, Vaeltharn, Vaelthuun, vaelvesh, vakkar, Valkar, Valkry, vallon, ve, ve', Velakhar, velit, velitkar, veln, Velnvurn, vesh, vesh-en-vesh, veshkrend, Veshvurn, vha, vhen, vikask, visanat, vo, vol, vor, vorth, vos, vurn
 
 **New here and not in the tables above:** `summorm` warm (Second); `rinisk` a needle, `resinak` a rumour (Third).
 
