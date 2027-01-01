@@ -882,7 +882,7 @@ The apex of the Inquisition — answers to Saa and the Sevhar (Saa the final say
 
 ## 15. The Relic wielders and their Houses (agreed in conversation, not yet in the bible)
 
-- **The Drag Line wielder is from House Virell.** Virell's Relic is hers. Her power is in `shortlisted-powers.md` and her look is in `prompt-templates/locked-designs.md`.
+- **The Drag Line wielder is from House Virell.** Her power is in `shortlisted-powers.md` and her look is in `prompt-templates/locked-designs.md`.
 
 ### Open
 - Her name, her history, and how a House that is born for war sees her.
