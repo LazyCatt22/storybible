@@ -53,3 +53,5 @@ The numbers are those in `QUESTIONS.md`. Each answer goes into the bible when it
 19. **Who else has red hands?** Only people raised near the ice.
 
 20. **Who rules now?** Settled by 3: one man, the paralysed ruler, with his son-in-law in his place.
+
+21. **How does the rule pass on?** The ruler names someone. This one was paralysed before he could.
