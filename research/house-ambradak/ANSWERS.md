@@ -80,5 +80,6 @@ What he answered before he asked for the questions to be deleted. He found them 
 - **Systems: approved and in the bible.** 41,000 systems and 12 trillion people are right. The outer systems were lost in the fighting, and most of the people there were killed. Azumander has been paralysed for about eight years.
 - **Messages between the stars are instant or nearly so.** His ruling. The bible had not said it before; it is now in the Andromeda entry. The agent's "late news" was taken out.
 - **Army: in the bible.** Taking a town by thinning its air is right. By law Coriff has most of the soldiers; the local families hold them informally at present. Azumander cannot speak.
-- **Dress and culture:** still waiting for his word.
+- **Dress: in the bible.** The ruling family dresses plainly most of the time, and even its casual clothes look stylish, because it is one of the richest. Court clothes are expensive. The shared town coats and the racks are dropped: a local family holds whole star systems, so they mean nothing. How the court takes Tembren's coat is left open.
+- **Culture:** still waiting for his word.
 - **How instant messages work:** under discussion. The bible has no explanation. Offered: paired stones, joined two by two. Not decided.
