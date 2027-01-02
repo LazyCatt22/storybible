@@ -77,3 +77,6 @@ What he answered before he asked for the questions to be deleted. He found them 
 - **Coriff** is being built into the antagonist for this House.
 - **What kind of antagonist Coriff is:** undecided, and it stays hidden until he writes the story. Do not ask.
 - **Next, by his request:** the soldiers and army, what Ambradaks wear, the culture, and how many systems the House has.
+- **Systems: approved and in the bible.** 41,000 systems and 12 trillion people are right. The outer systems were lost in the fighting, and most of the people there were killed. Azumander has been paralysed for about eight years.
+- **Messages between the stars are instant or nearly so.** His ruling. The bible had not said it before; it is now in the Andromeda entry. The agent's "late news" was taken out.
+- **Army, dress and culture:** still waiting for his word.
