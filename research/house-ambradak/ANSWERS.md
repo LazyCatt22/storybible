@@ -72,3 +72,4 @@ What he answered before he asked for the questions to be deleted. He found them 
 - **Coriff:** part Ambradak. One parent was an Ambradak; the other was a cousin of the ruler of a low house under Korrath. It makes friction in the ruling family and the families of the House. All still in development; he wants to build it together.
 - **Azumander:** a very competent leader, as his father was before him. He built up the mineral and asteroid industry. He lost two sons on the border. How they died is TBD; nothing is definitive. Yusheva is the only child left.
 - **In the Empire:** the Houses fight among themselves at times. Many battles and many wars. (In the Andromeda entry.)
+- **Tembren:** a distant cousin. He has been a Relic wielder for a very long time, he has seen everything, and he is loyal to House Ambradak. The House has one Relic, and he carries it (checked in the Relics entry).
