@@ -81,5 +81,8 @@ What he answered before he asked for the questions to be deleted. He found them 
 - **Messages between the stars are instant or nearly so.** His ruling. The bible had not said it before; it is now in the Andromeda entry. The agent's "late news" was taken out.
 - **Army: in the bible.** Taking a town by thinning its air is right. By law Coriff has most of the soldiers; the local families hold them informally at present. Azumander cannot speak.
 - **Dress: in the bible.** The ruling family dresses plainly most of the time, and even its casual clothes look stylish, because it is one of the richest. Court clothes are expensive. The shared town coats and the racks are dropped: a local family holds whole star systems, so they mean nothing. How the court takes Tembren's coat is left open.
-- **Culture:** still waiting for his word.
+- **Culture: in the bible,** without anything about the old wars.
+- **The last war inside the House** was thousands of years ago, and people have forgotten the damage it truly did. He will build this himself. NO ASSUMPTIONS HERE: the agent's signed false accounts, and the questions about which side a family fought on, are left out.
+- **Ordinary people do not believe the ruler was ill.** "It's a conspiracy though."
+- **Coriff** grew up on Lom Hazai only partly: from his teens, when his family moved to his mother's home. So his mother is the Ambradak parent. Nothing more about him until the author is sure of the story.
 - **How instant messages work:** under discussion. The bible has no explanation. Offered: paired stones, joined two by two. Not decided.
