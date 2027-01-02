@@ -73,4 +73,5 @@ What he answered before he asked for the questions to be deleted. He found them 
 - **Azumander:** a very competent leader, as his father was before him. He built up the mineral and asteroid industry. He lost two sons on the border. How they died is TBD; nothing is definitive. Yusheva is the only child left.
 - **In the Empire:** the Houses fight among themselves at times. Many battles and many wars. (In the Andromeda entry.)
 - **Tembren:** a distant cousin. He has been a Relic wielder for a very long time, he has seen everything, and he is loyal to House Ambradak. The House has one Relic, and he carries it (checked in the Relics entry).
-- **Tembren's loyalty** is to the House itself, and to no one person.
+- **Tembren's loyalty** is to the House and to Yusheva. (He first said "to no one person", then changed it.) He had a thing for her; it could not be, she was married to Coriff, and it fizzled out between them. He is still loyal to her, and he does not like Coriff.
+- **Coriff** is being built into the antagonist for this House.
