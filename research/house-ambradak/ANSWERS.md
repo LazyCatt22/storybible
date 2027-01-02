@@ -75,3 +75,5 @@ What he answered before he asked for the questions to be deleted. He found them 
 - **Tembren:** a distant cousin. He has been a Relic wielder for a very long time, he has seen everything, and he is loyal to House Ambradak. The House has one Relic, and he carries it (checked in the Relics entry).
 - **Tembren's loyalty** is to the House and to Yusheva. (He first said "to no one person", then changed it.) He had a thing for her; it could not be, she was married to Coriff, and it fizzled out between them. He is still loyal to her, and he does not like Coriff.
 - **Coriff** is being built into the antagonist for this House.
+- **What kind of antagonist Coriff is:** undecided, and it stays hidden until he writes the story. Do not ask.
+- **Next, by his request:** the soldiers and army, what Ambradaks wear, the culture, and how many systems the House has.
