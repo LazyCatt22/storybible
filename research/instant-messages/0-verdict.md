@@ -1,6 +1,6 @@
 # How messages cross the stars: the verdict
 
-Three agents each found an answer alone. Three more judged them: a canon keeper, a sceptical reader and a novelist. All three judges chose the third answer, separately, and mended it. **Not decided. The author has to say yes.**
+Three agents each found an answer alone. Three more judged them: a canon keeper, a sceptical reader and a novelist. All three judges chose the third answer, separately, and mended it. **REJECTED BY THE AUTHOR, all of it.** He wants a technology grounded in real science.
 
 | | Canon keeper | Sceptical reader | Novelist |
 |---|---|---|---|
